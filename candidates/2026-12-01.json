@@ -1,0 +1,862 @@
+{
+  "meta": {
+    "run_at": "2026-12-01T02:12:45.923378+09:00",
+    "window_start": "2026-11-27T20:12:45.923378+09:00",
+    "sources": {
+      "환율": "1일 추가 (최신 2026-11-30)",
+      "OpenDART 상세": "3건 성공, 2건 실패",
+      "OpenDART": "16건",
+      "WSJ Markets": "2/61",
+      "WSJ U.S. Business": "10/85",
+      "PR Newswire M&A": "13/20",
+      "한경 증권": "1/50",
+      "인베스트조선": "10/50",
+      "연합뉴스 마켓+": "26/120",
+      "매일경제 증권": "14/50",
+      "조선비즈": "0/100",
+      "FT M&A": "3/25",
+      "CNBC Business": "0/30",
+      "WSJ World News": "11/74",
+      "WSJ Economy": "3/36",
+      "한경 경제": "2/50",
+      "한경 국제": "3/50"
+    },
+    "gemini": "실패: ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest feature",
+    "gemini_tries": 20,
+    "counts": {
+      "deal": 40,
+      "macro": 12,
+      "dropped": 54
+    }
+  },
+  "items": [
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(SK) 주요사항보고서(주식교환ㆍ이전결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001597",
+      "published": "2026-11-30T00:00:00+09:00",
+      "keywords": [
+        "주식교환ㆍ이전결정"
+      ],
+      "dart_details": {
+        "corp_name": "SK",
+        "bddd": "2026년 11월 30일",
+        "od_a_at_t": "5",
+        "od_a_at_b": "0",
+        "rs_sm_atn": "아니오",
+        "ex_sm_r": "SK(주)는 본건 주식교환시 신주 발행에 갈음하여 현금을 교부하고 증권의 모집 또는 매출을 하지 않기 때문에 증권신고서 제출 대상이 아닙니다.",
+        "exevl_atn": "예",
+        "exevl_bs_rs": "「자본시장과 금융투자업에 관한 법률」 제165조의4 제2항 및 동법 시행령 제176조의6 제4항에 따라, 본건 주식교환시 교환가액 및 교환비율의 적정성에 대하여 외부평가를 실시하였습니다.",
+        "exevl_intn": "안진회계법인",
+        "exevl_pd": "2026년 10월 22일 ~ 2026년 11월 30일",
+        "exevl_op": "적정",
+        "bdlst_atn": "아니오",
+        "otcpr_bdlst_sf_atn": "아니오",
+        "popt_ctr_atn": "아니오",
+        "rbsnfdtl_tast": "18,008,770,674,089",
+        "rbsnfdtl_tdbt": "11,841,070,242,812",
+        "rbsnfdtl_teqt": "6,167,700,431,277",
+        "rbsnfdtl_cpt": "327,998,740,000",
+        "extr_sen": "주식교환",
+        "extr_stn": "소규모",
+        "extr_tgcmp_cmpnm": "에스케이에코플랜트 주식회사 (SK ecoplant Co., Ltd.)",
+        "extr_tgcmp_rp": "김영식",
+        "extr_tgcmp_mbsn": "AI Infra 구축, 반도체 소재 제조, 건설업",
+        "extr_tgcmp_rl_cmpn": "자회사",
+        "extr_tgcmp_tisstk_ostk": "63,326,414",
+        "extr_tgcmp_tisstk_cstk": "2,273,334",
+        "extr_rt": "SK(주) : SK에코플랜트(주) = 1 : 0.1876108\n\n주식교환일 현재 SK(주)를 제외한 나머지 SK에코플랜트(주) 주주가 소유한 SK에코플랜트(주) 주식은 주식교환일에 SK(주)에 이전되고, SK(주)는 그 대가로 주식교환 대상주주에게 주당 현금 88,000원을 교부할 예정입니다.",
+        "extr_rt_bs": "본건 주식교환은 유가증권시장 주권상장법인인 SK(주)와 주권비상장법인인 SK에코플랜트(주) 간의 주식교환입니다. SK에코플랜트(주)는 「독점규제 및 공정거래에 관한 법률」 제2조 제12호에 따른 SK(주)의 계열회사에 해당하므로, 본건 주식교환의 교환가액은 「자본시장과 금융투자업에 관한 법률」(이하 \"자본시장법\") 제165조의4 제1항, 동법 시행령 제176조의6 제2항 및 제176조의5 제1항 제2호에 따라 산정하였습니다.\n(1) 완전모회사가 되는 회사(SK(주)) 보통주 교환가액\n\n주권상장법인인 SK(주)의 교환가액은 자본시장법 시행령 제176조의5 제1항 제2호 가목 및 같은 항 제1호에 따라 주식교환을 위한 이사회 결의일과 주식교환계약을 체결한 날 중 앞서는 날의 전일을 기산일로 최근 1개월간의 거래량 가중산술평균종가, 최근 1주일간의 거래량 가중산술평균종가, 최근일의 종가를 산술평균한 가액(이하 \"기준시가\")으로 산정하였습니다.\n\n자본시장법 시행령 제176조의6 제2항 및 제176조의5 제1항 제1호에 따르면, 계열회사 간 주식교환의 경우 주권상장법인의 교환가액은 상기 기준시가를 기준으로 100분의 10의 범위에서 할인 또는 할증한 가액을 적용할 수 있으나, 본건 주식교환은 교환당사회사들이 각자의 이사회에서 검토하고 상호 협의하여 합의한 바에 따라 SK(주)의 경우 할인 또는 할증 없이 기준시가를 교환가액으로 적용하였습니다.\n\n- 최근 1개월 가중산술평균종가(2026.10.30~2026.11.27) : 478,287원\n- 최근 1주일 가중산술평균종가(2026.11.23~2026.11.27) : 451,883원\n- 최근일 종가(2026.11.27) : 477,000원\n- 산술평균가액 : 469,056원\n- 교환가액 : 469,056원 (할인ㆍ할증률 미적용)(2) 완전자회사가 되는 회사(SK에코플랜트(주)) 보통주 교환가액\n\n주권비상장법인인 SK에코플랜트(주)의 교환가액은 자본시장법 시행령 제176조의5 제1항 제2호 나목과 「증권의 발행 및 공시 등에 관한 규정」 제5-13조 및 동 규정 시행세칙 제4조 내지 제6조에 따라 자산가치와 수익가치를 각각 1과 1.5로 하여 가중산술평균한 가액(이하 \"본질가치\")을 기초로 산정하였습니다.\n\n- 자산가치 : 51,935원\n- 수익가치 : 112,043원\n- 본질가치 : 88,000원\n- 교환가액 : 88,000원\n\n※SK에코플랜트(주)의 교환가액은 SK에코플랜트(주)의 최대주주이자 본건 주식교환의 완전모회사인 SK(주)가 SK에코플랜트(주) 보통주식에 대하여 2026년 11월 05일부터 2026년 11월 24일까지 진행한 장외매수(이하 \"선행 장외매수\")의 매수가격(주당 88,000원)과 동일합니다.\n\n(3) 완전자회사가 되는 회사(SK에코플랜트(주)) 상환전환우선주 교환가액\nSK에코플랜트(주)가 현재 발행한 상환전환우선주식 940,000주는 2026년 11월 30일 SK(주)의 이사회 결의에 따라 SK(주)가 교환기일 전 매입하여 주식교환 대상에서 제외될 예정이므로, 상환전환우선주의 교환가액과 교환비율은 별도로 산정하지 않았습니다. 자세한 사항은 첨부된 주식교환계약서와 '17. 기타 투자판단과 관련한 중요사항 - (6)'에 기재된 내용을 참조하시기 바랍니다.\n(4) 완전자회사가 되는 회사(SK에코플랜트(주)) 전환우선주 교환가액\nSK에코플랜트(주)가 현재 발행한 전환우선주식 1,333,334주 중 SK(주)가 소유하고 있는 315,386주는 주식교환 대상에서 제외되고, SK에코플랜트(주)가 자기주식으로 소유한 나머지 1,017,948주는 교환기일 전 소각될 예정이므로, 전환우선주의 교환가액과 교환비율은 별도로 산정하지 않았습니다. 자세한 사항은 첨부된 주식교환계약서와 '17. 기타 투자판단과 관련한 중요사항 - (5)'에 기재된 내용을 참조하시기 바랍니다.\n(5) 교환비율 산출\n\n상기 교환가액 산출근거에 따라 본건 주식교환의 교환비율은 SK(주) : SK에코플랜트(주) = 1 : 0.1876108로 산출되었습니다.\n\nSK(주)는 신주발행에 갈음하여 SK(주)를 제외한 나머지 SK에코플랜트(주) 주주에게 주당 현금 88,000원을 교부할 예정입니다.",
+        "extr_pp": "SK(주)는 SK에코플랜트(주)를 완전자회사로 편입함으로써 책임경영을 강화하고, 출자구조 단순화와 의사결정 절차의 효율화를 달성하고 이를 통해 중장기 기업가치와 주주가치를 제고하고자 본건 주식교환을 추진하기로 결정하였습니다.\n\nSK에코플랜트(주)는 기존 건설ㆍ환경ㆍ에너지 중심의 사업구조를 전환하는 과정에 있으며, 이러한 사업구조 전환 과정에는 대규모 투자와 사업 재편이 수반되므로 투자, 자본 조달 및 사업 재편에 관한 의사결정을 적시에 일관되게 수행할 수 있는 체계를 갖추는 것이 중요하다고 판단됩니다. 본건 주식교환을 통해 SK에코플랜트(주)는 SK(주)의 완전자회사로 편입됨으로써 지배구조를 단순화하고 SK(주)와의 사업 및 투자전략의 일관성을 제고하여 SK에코플랜트(주)의 경영 효율성과 사업 경쟁력을 강화하고자 합니다.",
+        "extrsc_extrctrd": "2026년 12월 03일",
+        "extrsc_shddstd": "2026년 12월 17일",
+        "extrsc_extrop_rcpd_bgd": "2026년 12월 17일",
+        "extrsc_extrop_rcpd_edd": "2026년 12월 31일",
+        "extrsc_gmtsck_prd": "2027년 01월 04일",
+        "extrsc_extrdt": "2027년 02월 05일",
+        "atextr_cpcmpnm": "SK 주식회사 (SK Inc.)"
+      },
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "SK그룹 지배구조 개편 관련 핵심 포괄적 주식교환"
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Clariant Agrees to $4.7 Billion Acquisition of New-York Listed Ashland",
+      "link": "https://www.wsj.com/business/deals/clariant-agrees-to-4-7-billion-acquisition-of-new-york-listed-ashland-b0897809?mod=pls_whats_news_us_business_f",
+      "published": "2026-11-30T16:50:00+09:00",
+      "keywords": [
+        "acquisition",
+        "deal"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "47억 달러 규모 글로벌 대형 화학업계 빅딜"
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "Private Equity Ate Up the Accounting Industry. Now It’s Circling Big Law.",
+      "link": "https://www.wsj.com/finance/investing/private-equity-ate-up-the-accounting-industry-now-its-circling-big-law-80d75361?mod=rss_markets_main",
+      "published": "2026-11-30T19:30:00+09:00",
+      "keywords": [
+        "private equity"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "PE의 로펌 투자 진출이라는 글로벌 산업 트렌드"
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Condé Nast Owner Strikes $2.7 Billion Deal for Cruise Operator Lindblad",
+      "link": "https://www.wsj.com/business/deals/conde-nast-owner-near-2-7-billion-deal-for-cruise-operator-lindblad-0b1267af?mod=pls_whats_news_us_business_f",
+      "published": "2026-11-30T21:33:00+09:00",
+      "keywords": [
+        "deal"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "27억 달러 규모 글로벌 미디어 그룹의 M&A"
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "ArcelorMittal to Sell Majority Stake in South African Unit to State-Owned IDC",
+      "link": "https://www.wsj.com/finance/investing/arcelormittal-to-sell-majority-stake-in-south-african-unit-to-state-owned-idc-1468695c?mod=pls_whats_news_us_business_f",
+      "published": "2026-11-30T16:48:00+09:00",
+      "keywords": [
+        "stake"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "아르셀로미탈의 남아공 법인 지분 매각 구조조정"
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(HLB바이오스텝) 주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001271",
+      "published": "2026-11-30T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details": {
+        "corp_name": "HLB바이오스텝",
+        "bddd": "2026년 11월 30일",
+        "od_a_at_t": "2",
+        "adt_a_atn": "참석",
+        "rs_sm_atn": "아니오",
+        "ex_sm_r": "본 건 합병에 따른 쳥약의 권유자가 50인 미만이고, 「증권의 발행 및 공시 등에 관한 규정」 제2-2조 제2항 제1호에 따라 합병신주는 1년간 보호예수를 실시할 예정이므로 증권신고서 제출 의무가 면제됩니다.",
+        "exevl_atn": "예",
+        "exevl_bs_rs": "「자본시장과 금융투자업에 관한 법률 시행령」 제176조의5 제8항 제2호 나목에 의거하여 주권상장법인이 그 계열회사인 주권비상장법인과 합병하는 경우로서, 동 시행령 제176조의5 제4항에 따라 주권상장법인이 주권비상장법인과 합병하여 주권상장법인이 되는 경우이므로 합병가액의 적정성에 대하여 외부평가기관의 평가를 받았습니다.",
+        "exevl_intn": "삼도회계법인",
+        "exevl_pd": "2026년 11월 04일 ~ 2026년 11월 29일",
+        "exevl_op": "삼도회계법인(이하 \"본 평가인\")은 코스닥시장 주권상장법인인 에이치엘비바이오스텝㈜(이하 \"에이치엘비바이오스텝\" 또는 \"합병법인\")과 주권비상장법인인 에이치엘비바이오코드㈜(이하 \"에이치엘비바이오코드\" 또는 \"피합병법인\")이 합병을 함에 있어 에이치엘비바이오스텝과 에이치엘비바이오코드(이하 \"합병 당사회사\") 간 합병비율의 적정성을 검토하였습니다.본 평가인은 합병비율의 적정성을 검토함에 있어, 합병가액이 자본시장과 금융투자업에 관한 법률 시행령 제176조의5, 증권의 발행 및 공시 등에 관한 규정 제5-13조 및 동 규정 시행세칙 제4조 내지 제8조에서 규정하고 있는 합병가액 산정방법에 따라 산정되었는지를 검토하였으며, 동법 시행령 제176조의5 제1항 제1호에 의거한 기준시가가 합병법인 주식의 기초적인 경제적 가치를 합리적으로 반영하고 있는지를 확인하기 위하여 현금흐름할인법(DCF: Discounted Cash Flow Method)에 따른 내재가치 분석을 보충적으로 수행하였습니다. 이를 위하여, 본 평가인은 합병법인의 2025년 12월 31일 현재 한국채택국제회계기준(K-IFRS)에 의하여 작성된 감사받은 별도재무제표, 2026년 9월 30일 현재 별도재무제표 및 주가자료, 피합병법인의 2025년 12월 31일 현재 한국채택국제회계기준(K-IFRS)에 의하여 작성된 감사받은 재무제표, 2026년 9월 30일 현재 재무제표 및 각 사의 사업계획 등을 검토하였습니다.본 평가인은 평가업무를 수행함에 있어 금융감독원이 제정한 \"외부평가업무 가이드라인(2009.6)\"과 한국공인회계사회가 제정한 \"자본시장법에 따른 외부평가업무 수행기준(2024.11)\"을 준수하였습니다. 또한, 본 평가인은 공인회계사 윤리기준의 공정 강령 요구사항을 포함한 관련 윤리적 요구사항을 준수하였습니다.본 평가인의 평가 결과 합병법인이 피합병법인을 합병함에 있어서 합병비율의 기준이 되는 주당 평가액은 합병법인 3,972원(주당 액면가액 500원), 피합병법인 1,742원(주당 액면가액 500원)으로 평가되었으며, 이에 따른 합병비율은 1 : 0.4385700으로 평가되었습니다. 또한, 본 평가인이 보충적으로 수행한 수익가치 분석 결과 할인율 및 영구성장률의 민감도를 반영한 주당 평가액은 합병법인 3,926원 ~ 4,020원(주당 액면가액 500원), 피합병법인 1,570원 ~ 1,950원(주당 액면가액 500원)의 범위로 평가되었으며, 이에 따른 합병비율은 1 : 0.3905473 ~ 1 : 0.4966887로 평가되었습니다. 합병법인의 기준시가 3,972원과 합병 당사회사 간 합의한 합병비율 1 : 0.4385700은 각각 상기 민감도 분석에 따른 평가액 및 합병비율의 범위 내에 있습니다. 따라서 합병 당사회사 간 합의한 합병비율 1 : 0.4385700은 적정한 것으로 판단됩니다.본 평가인의 검토 결과 이러한 합병비율은 중요성의 관점에서 자본시장과 금융투자업에 관한 법률 제165조의4 및 동법 시행령 제176조의5 제1항 제2호, 증권의 발행 및 공시 등에 관한 규정 제5-13조 및 동 규정 시행세칙 제4조 내지 제8조에서 규정하고 있는 합병가액 산정방법에 위배되어 산정되었다는 점이 발견되지 아니하였으며, 보충적으로 수행한 수익가치 분석에 따른 검토 결과 또한 중요성 관점에서 유의미한 차이가 발견되지 아니하였습니다.",
+        "bdlst_atn": "아니오",
+        "otcpr_bdlst_sf_atn": "해당사항없음",
+        "popt_ctr_atn": "아니오",
+        "mg_mth": "에이치엘비바이오스텝(주)가 에이치엘비바이오코드(주)를 흡수합병- 존속회사(합병회사) : 에이치엘비바이오스텝(주)(코스닥시장상장법인)- 소멸회사(피합병회사) : 에이치엘비바이오코드(주)(주권비상장법인)※ 합병 후 존속회사의 상호 : 에이치엘비바이오스텝(주)(변경 없음)",
+        "mg_stn": "소규모합병",
+        "mg_pp": "비임상 CRO 사업 시너지 창출(독성시험·유효성평가 원스톱 서비스, 비용 절감 및 수주 시너지) 및 경영 효율성 증대를 통한 기업가치 제고",
+        "mg_rt": "에이치엘비바이오스텝(주) : 에이치엘비바이오코드(주)\n1 : 0.4385700",
+        "mg_rt_bs": "상장법인인 합병법인은 「자본시장법 시행령」 제176조의5 제1항 제1호 가목의 기준시가(최근 1개월·1주일 거래량가중평균종가 및 최근일 종가의 산술평균)로, 비상장법인인 피합병법인은 같은 항 제2호 나목의 본질가치(1)와 수익가치(1.5)의 가중산술평균으로 합병가액을 산정하였습니다.가. 존속회사 에이치엘비바이오스텝(주)의 합병가액 산정코스닥시장 상장법인인 에이치엘비바이오스텝(주)의 보통주 기준시가는 자본시장법 시행령 제176조의5 제1항 제1호에 따라 합병을 위한 이사회결의일(2026년 11월 30일)과 합병계약을 체결한 날(2026년 12월 1일) 중 앞서는 날의 전일(2026년 11월 27일)을 기산일로 하여, 최근 1개월간의 거래량 가중산술평균종가, 최근 1주일간의 거래량 가중산술평균종가, 최근일의 종가를 산술평균한 가액으로 산정하였습니다. 합병가액 산정 시, 산술평균가액에 할인 또는 할증을 적용하지 않았습니다.- 최근 1개월 거래량 가중산술평균종가(2026년 10월 28일 ~ 2026년 11월 27일) : 5,304원- 최근 1주일 가중산술평균종가(2026년 11월 21일~ 2026년 11월 27일) : 3,190원- 최근일 종가(2026년 11월 27일) : 3,425원- 기준시가(산술평균가액) : 3,972원- 합병가액 : 3,972원/주나. 소멸회사 에이치엘비바이오코드(주)의 합병가액 산정「자본시장과 금융투자업에 관한 법률 시행령」  제176조의5 및 「증권의 발행 및 공시 등에 관한 규정」 제5-13조와 동 규정 시행세칙 제4조에 의하여 비상장법인인 에이치엘비바이오코드(주) 합병가액은 자산가치와 수익가치를 각각 1과 1.5의 비율로 가중산술평균한 가액(이하 \"본질가치\")으로 산정하였습니다.가. 본질가치 : 1,742원/주  A. 자산가치 : 551원/주  B. 수익가치 : 2,536원/주나. 합병가액 : 1,742원/주다. 산출결과에이치엘비바이오스텝(주)와 에이치엘비바이오코드(주) 간 합병비율은 1 : 0.4385700으로 산정되었으며, 합병비율의 기준이 되는 양 합병당사회사의 보통주 주당 평가액은 각각 3,972원과 1,742원으로 산정되었습니다.",
+        "mgnstk_ostk_cnt": "614,360",
+        "mgptncmp_cmpnm": "에이치엘비바이오코드(주)",
+        "mgptncmp_mbsn": "비임상시험(GLP 독성시험) 및 컨설팅",
+        "mgptncmp_rl_cmpn": "자회사",
+        "rbsnfdtl_tast": "13,280,883,307",
+        "rbsnfdtl_tdbt": "11,239,555,288",
+        "rbsnfdtl_teqt": "2,041,328,019",
+        "rbsnfdtl_cpt": "2,161,082,500",
+        "rbsnfdtl_sl": "8,687,551,930",
+        "rbsnfdtl_nic": "-2,817,822,299",
+        "eadtat_intn": "삼정회계법인",
+        "eadtat_op": "적정",
+        "nmgcmp_rlst_atn": "해당사항없음",
+        "mgsc_mgctrd": "2026년 12월 01일",
+        "mgsc_shddstd": "2026년 12월 15일",
+        "mgsc_mgop_rcpd_bgd": "2026년 12월 15일",
+        "mgsc_mgop_rcpd_edd": "2026년 12월 29일",
+        "mgsc_cdobprpd_bgd": "2026년 12월 31일",
+        "mgsc_cdobprpd_edd": "2027년 02월 01일",
+        "mgsc_mgdt": "2027년 02월 02일",
+        "mgsc_ergmd": "2027년 02월 03일",
+        "mgsc_mgrgsprd": "2027년 02월 05일",
+        "mgsc_nstklstprd": "2027년 02월 23일"
+      },
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "HLB그룹 내 계열사 합병 통한 사업 재편"
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(젬백스) 주요사항보고서(영업양도결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001701",
+      "published": "2026-11-30T00:00:00+09:00",
+      "keywords": [
+        "영업양도결정"
+      ],
+      "dart_details": {
+        "corp_name": "젬백스",
+        "bddd": "2026년 11월 30일",
+        "od_a_at_t": "1",
+        "od_a_at_b": "0",
+        "adt_a_atn": "참석",
+        "ftc_stt_atn": "미해당",
+        "ast_cmp_all": "158,874,710,036",
+        "ast_rt": "43.91",
+        "sl_cmp_all": "81,530,820,294",
+        "sl_rt": "85.89",
+        "dlptn_cmpnm": "주식회사 카엘",
+        "dlptn_cpt": "5,000",
+        "dlptn_mbsn": "환경오염제어사업",
+        "dlptn_hoadd": "대전광역시 유성구 테크노11로 57",
+        "exevl_atn": "예",
+        "exevl_bs_rs": "자본시장과 금융투자업에 관한 법률 제165조의4 제1항 제2호 및 제2항, 동법 시행령 제176조의6 제4항에 의한 적정성 평가 ",
+        "exevl_intn": "대주회계법인",
+        "exevl_pd": "2026년 10월 20일 ~ 2026년 11월 30일",
+        "exevl_op": "대주회계법인(이하 \"본 평가인\")은 주식회사 젬백스앤카엘(이하 \"회사\" 또는 \"양도인\")과 체결한 용역계약에 따라, 회사의 환경오염제어사업부문(이하 \"평가대상사업부\")을 주식회사 카엘(이하 \"양수인\")에 양도하는 거래(이하 \"영업양수도\")와 관련하여 2026년 9월 30일을 기준일(이하 \"평가기준일\")로 하여 양도가액에 대한 적정성을 평가하는 업무를 수행하였습니다.\n\n평가인이 평가대상 자산이나 영업의 특성, 거래의 특성 등을 종합적으로 고려하고 이익기준 평가접근법, 자산기준/원가기준 평가접근법, 시장기준 평가접근법 중 하나 이상의 적합한 외부평가 방법을 적용하여 평가대상사업부의 가치를 평가한 결과의 범위 내에 회사가 제시한 영업양수도가액이 포함되는 경우, 그러한 영업양수도가액은 '적정'하다고 평가합니다.\n\n본 의견서는 상기 영업양수도와 관련하여 자본시장과 금융투자업에 관한 법률의 규정에 따라 제출하는 주요사항보고서의 첨부서류로 이용되기 위하여 작성되었습니다.\n따라서 평가대상사업부에 대한 본 평가인의 외부평가 결과는 본 의견서에 명시된 목적 이외의 용도로는 사용할 수 없으며, 본 의견서에 명시된 이외의 자는 어떠한 용도에도 본 의견서를 이용할 수 없습니다.\n\n본 평가인은 평가업무를 수행함에 있어 한국공인회계사회가 제정한 \"자본시장법에 따른 외부평가업무 수행기준(2024.11)\"을 준수하였습니다. 또한 본 평가인은 대주회계법인의 \"자본시장법에 따른 외부평가업무 품질관리규정\"을 준수하였으며 공인회계사 윤리기준의 공정 강령 요구사항을 포함한 관련 윤리적 요구사항을 준수하였습니다.\n\n본 평가인은 평가대상사업부의 가치를 평가하기 위하여 현금흐름할인법(DCF: Disco unted Cash Flow Approach)을 적용하였습니다. 평가기준일 현재 평가대상사업부의 가치는 284,167백만원에서 347,316백만원의 범위로 산출됩니다. 이에 따라 회사와 양수인 간에합의된평가대상사업부의 양수도 예정가액인 333,984백만원(Earn-out 13,984백만원 포함)은 평가기준일 현재 상기 평가금액 범위를 고려할때, 중요성의 관점에서 부적정하다고 판단할 만한 근거가 발견되지 아니하였습니다.",
+        "gmtsck_spd_atn": "예",
+        "gmtsck_prd": "2027년 01월 08일",
+        "aprskh_plnprc": "8,664",
+        "aprskh_pym_plpd_mth": "(1) 주식매수대금의 지급예정시기: 주식매수청구기간 종료일로부터 1개월 이내에 지급할 예정입니다.\n(2) 주식매수대금의 지급방법\n① 명부주주: 주주의 신고계좌로 이체\n② 실질주주: 해당 거래 증권회사 본인계좌로 이체",
+        "aprskh_lmt": "(1) 본건 영업양도 계약 체결 승인을 위한 주주총회에서 영업양도에 대한 승인이 부결되면 주식매수청구권은 발생하지 않으며, 영업양수도 계약서에서 정한 해제권이 발생할 수 있습니다.\n\n(2) 주식매수청구권이 부여된 주주가 주식매수청구권 행사이전에 해당 주식을 매각하는 경우 주식매수청구권이 상실되며 해당 주식을 재취득하더라도 주식매수청구권은 부여되지 않습니다.\n\n(3) 주식매수청구권을 행사한 이후에는 이를 취소할 수 없으며, 사전에 서면으로 영업양도의 이사회 결의에 반대하는 의사를 통지한 주주가 주주총회에서 영업양도에 찬성한경우에는 주식매수청구권을 행사할수 없습니다. ",
+        "aprskh_ctref": "주식매수청구권 행사 가격 총액이 금 육백사십억원(\\64,000,000,000)을 초과하는 경우, 양도인은 본 계약을 해제할 수 있습니다. 다만, 본 사유에 해당하더라도 양도인은 경영환경 등 제반사항을 고려하여 이사회 결의에 따라 본건 거래를 계속 진행할 수 있습니다. 또한 해당 사유로 양도인이 본 계약을 해제 하는 경우 양수인측 자문비용(양수인이 본건 거래와 관련하여 법무법인, 회계법인, 실사자문사 및 인수금융 관련 자문사 등에 지급하여야 하는 합리적 수준의 자문비용)은 당사가 부담합니다.",
+        "popt_ctr_atn": "아니오",
+        "popt_ctr_cn": "해당사항 없음",
+        "trf_bsn": "환경오염제어사업부문",
+        "trf_bsn_mc": "당사가 영위하는 환경오염제어사업부문(반도체·디스플레이 공정용 케미컬 필터 제조·판매)의 자산, 부채, 계약 및 인력 일체",
+        "trf_prc": "320,000,000,000",
+        "ast_trf_bsn": "69,767,652,269",
+        "sl_trf_bsn": "70,030,820,294",
+        "trf_pp": "임상시험 재원 확보, 신규사업 인수 및 재무구조 개선",
+        "trf_af": "임상 핵심파이프라인의 개발 재원 확보,\n 안정적인 매출 및 이익 기반 확보,\n재무구조 개선 및 유동성 확보.",
+        "trf_prd_ctr_cnsd": "2026년 11월 30일",
+        "trf_prd_trf_std": "2027년 02월 17일",
+        "trf_pym": "(1) 지급형태\n본건 거래에 따른 양수도대금은 320,000백만원이며, 현금수령 예정입니다.\n\n(2) 지급일정\n- 확정대금 3,200억원: 거래종결일에 양도인이 지정하는 계좌로 수령.\n- 정산대금: 미정\n2027사업연도부터 2029사업연도까지의 합산 EBITDA를 기준으로 산정된 정산대금의 합산액으로, 정산대금 확정일로부터 10영업일 이내 수령.\n\n(3) 기타\n 영업양수도계약에 따라 양수인의 2027사업연도부터 2029사업연도까지의 합산 EBITDA 실적을 기준으로 산정되는 정산대금(최대 200억원)이 별도로 지급될 수 있습니다.\n\n(4) 상기 양도가액 및 대금지급일정은 향후 거래 진행 상황에 따라 변동될 수 있습니다."
+      },
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "상장사 영업양도 공시로 구조조정 파악에 유의미"
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(한국철강) [기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001157",
+      "published": "2026-11-27T00:00:00+09:00",
+      "keywords": [
+        "주식교환ㆍ이전결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "한국철강의 지배구조 정리를 위한 주식교환 정정"
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(KISCO홀딩스) [기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001124",
+      "published": "2026-11-27T00:00:00+09:00",
+      "keywords": [
+        "주식교환ㆍ이전결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "지주사 KISCO홀딩스의 주식교환 정정 공시"
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(육일씨엔에쓰) 최대주주변경을수반하는주식양수도계약체결",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901255",
+      "published": "2026-11-30T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "상장사 경영권 매각 주식양수도 계약 체결"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "부산EP, 넥스플렉스 계약금 납입 완료…잔여 대금 조달은 유동적",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/11/30/2026113080169.html",
+      "published": "2026-11-30T16:47:43+09:00",
+      "keywords": [
+        "인수",
+        "지분",
+        "경영권",
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "기업 지배엔 예외, 실물 투자엔 규제…공정위의 뒤틀린 PEF 잣대",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/11/28/2026112880042.html",
+      "published": "2026-11-30T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "경영권",
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "램리서치 협력사 일신정밀 2년 만에 다시 매물로 나와",
+      "link": "https://www.mk.co.kr/news/stock/12221967",
+      "published": "2026-11-30T17:40:08+09:00",
+      "keywords": [
+        "인수",
+        "합병",
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "韓 축소, 日 확장 … MBK 日투자 역대최대",
+      "link": "https://www.mk.co.kr/news/stock/12221962",
+      "published": "2026-11-30T17:40:05+09:00",
+      "keywords": [
+        "인수",
+        "합병",
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Private equity industry ‘grew too fast’ on low rates, says GTCR’s Roche",
+      "link": "https://www.ft.com/content/eda79566-017a-479b-aef5-e9c60104d05e?syn-25a6b1a6=1",
+      "published": "2026-11-30T14:00:26+09:00",
+      "keywords": [
+        "buyout",
+        "private equity",
+        "deal"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+      "link": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=pls_whats_news_us_business_f",
+      "published": "2026-11-30T06:38:00+09:00",
+      "keywords": [
+        "merger",
+        "deal"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
+      "link": "https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015?mod=pls_whats_news_us_business_f",
+      "published": "2026-11-30T20:37:00+09:00",
+      "keywords": [
+        "acquire",
+        "deal"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "찬바람 부는 PEF 회수 시장…올해 매각 한 건도 못한 곳 즐비",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/11/27/2026112780109.html",
+      "published": "2026-11-30T07:00:00+09:00",
+      "keywords": [
+        "매각",
+        "PEF"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "태영건설, 유상증자…신한투자증권 등에 3자 배정",
+      "link": "https://www.yna.co.kr/view/AKR20261130138900008",
+      "published": "2026-11-30T16:14:56+09:00",
+      "keywords": [
+        "유상증자",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "태영건설, 380억원 유상증자…신한투자증권 등에 제3자배정",
+      "link": "https://www.yna.co.kr/view/AKR20261130136700008",
+      "published": "2026-11-30T16:02:28+09:00",
+      "keywords": [
+        "유상증자",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "휴럼, 6억원 유상증자…대호식품 등에 제3자배정",
+      "link": "https://www.yna.co.kr/view/AKR20261130135700008",
+      "published": "2026-11-30T15:56:49+09:00",
+      "keywords": [
+        "유상증자",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "메디콕스, 40억원 제3자배정 유상증자",
+      "link": "https://www.yna.co.kr/view/AKR20261130111900008",
+      "published": "2026-11-30T14:42:29+09:00",
+      "keywords": [
+        "유상증자",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "피노, 최대주주 지분 일부 매각…美 Non-PFE 요건 연내 충족 추진",
+      "link": "https://www.mk.co.kr/news/stock/12221525",
+      "published": "2026-11-30T11:31:24+09:00",
+      "keywords": [
+        "매각",
+        "지분"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "IBK투자증권 “현대그린푸드, 1500억 메디굿파트너스 인수 합리적”",
+      "link": "https://www.mk.co.kr/news/stock/12221294",
+      "published": "2026-11-30T08:36:11+09:00",
+      "keywords": [
+        "인수",
+        "지분"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Verizon in talks over $6bn deal for Fidium to boost broadband footprint",
+      "link": "https://www.ft.com/content/19c8508b-0dc6-492c-9f68-497da516a398?syn-25a6b1a6=1",
+      "published": "2026-11-28T02:29:29+09:00",
+      "keywords": [
+        "in talks",
+        "deal"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Microchip Technology to Spin Off Data Center Solutions Business; Raises 3Q Revenue Guidance",
+      "link": "https://www.wsj.com/business/retail/microchip-technology-to-spin-off-data-center-solutions-business-raises-3q-revenue-guidance-1bd46fe2?mod=pls_whats_news_us_business_f",
+      "published": "2026-11-30T20:51:00+09:00",
+      "keywords": [
+        "spin off"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
+      "link": "https://www.wsj.com/tech/the-board-ties-complicating-a-potential-spacex-tesla-merger-9bf425c7?mod=pls_whats_news_us_business_f",
+      "published": "2026-11-30T19:30:00+09:00",
+      "keywords": [
+        "merger"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Xi Jinping’s Tightening Grip Immobilizes China’s Government",
+      "link": "https://www.wsj.com/articles/xi-jinpings-tightening-grip-immobilizes-chinas-government-207d68fa?mod=pls_whats_news_us_business_f",
+      "published": "2026-11-30T19:54:00+09:00",
+      "keywords": [
+        "merger"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "한경 증권",
+      "kind": "deal",
+      "title": "올해 자사주 매각차익도 법인세 안 물려…3월 6일 이후 매각분만",
+      "link": "https://www.hankyung.com/article/202611309714i",
+      "published": "2026-11-30T17:07:59+09:00",
+      "keywords": [
+        "매각"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "타임월드 매각 불발…알짜 부동산은 팔고, 안방 '대전' 마저 내준 한화그룹",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/11/30/2026113080115.html",
+      "published": "2026-11-30T15:04:00+09:00",
+      "keywords": [
+        "매각"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "조양호 연임 막았던 국민연금, 이번엔 DL이앤씨…'이해욱 체제' 시험대",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/11/30/2026113080075.html",
+      "published": "2026-11-30T11:45:04+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "롯데손보 정상화 칼 빼든 신한금융…내달 희망퇴직·중장기 인력 30% 감축 전망",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/11/30/2026113080018.html",
+      "published": "2026-11-30T09:17:32+09:00",
+      "keywords": [
+        "인수"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "로템에 방산 양도 앞두고…현대위아도 '주매청' 주의보",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/11/28/2026112880047.html",
+      "published": "2026-11-30T07:00:00+09:00",
+      "keywords": [
+        "매각"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "내리막 걷는 케이뱅크 주가에 골치 아픈 MBK·베인캐피탈",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/11/28/2026112880046.html",
+      "published": "2026-11-30T07:00:00+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "1조 '통매각' 접은 이지스…조갑주·대신금융 중심 재편 가닥",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/11/27/2026112780066.html",
+      "published": "2026-11-30T07:00:00+09:00",
+      "keywords": [
+        "매각"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "'무방비' 상장사 CB 쓸어담은 국성펀·신기사…약세장 부메랑 우려",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/11/27/2026112780080.html",
+      "published": "2026-11-29T07:00:00+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "GS, 애프터마켓서 10%대 급등",
+      "link": "https://www.yna.co.kr/view/AKR20261130164900008",
+      "published": "2026-11-30T18:56:09+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "링크플로우·트위니, 코스닥 상장예비심사 신청",
+      "link": "https://www.yna.co.kr/view/AKR20261130160300008",
+      "published": "2026-11-30T17:59:12+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "롯데관광개발 \"씨씨지아이케이패션사모투자 합자회사株 400억 취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261130155000008",
+      "published": "2026-11-30T17:26:02+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "서진시스템 \"종속회사 텍슨 주식 1천200억원에 추가취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261130149300008",
+      "published": "2026-11-30T17:06:54+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
+      "link": "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed?mod=rss_worldnews",
+      "published": "2026-11-30T02:58:00+09:00",
+      "keywords": [
+        "war",
+        "OPEC"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "German Inflation Falls Again, But Price Pressures Loom",
+      "link": "https://www.wsj.com/economy/central-banking/german-inflation-fell-further-in-november-76cf6eb3?mod=rss_socialeconomyfeed",
+      "published": "2026-11-30T22:35:00+09:00",
+      "keywords": [
+        "inflation",
+        "war"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Bank of Japan’s Governor Signals Possible December Rate Hike",
+      "link": "https://www.wsj.com/economy/central-banking/boj-governor-signals-possible-december-rate-hike-1879923d?mod=rss_socialeconomyfeed",
+      "published": "2026-11-30T14:57:00+09:00",
+      "keywords": [
+        "interest rate",
+        "central bank"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Kim Jong Un’s First State Visit to China Signals His Growing Clout",
+      "link": "https://www.wsj.com/world/asia/kim-jong-uns-first-state-visit-to-china-signals-his-growing-clout-8bce96c8?mod=rss_worldnews",
+      "published": "2026-11-30T19:36:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting",
+      "link": "https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550?mod=rss_worldnews",
+      "published": "2026-11-28T05:31:00+09:00",
+      "keywords": [
+        "OPEC"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Israeli Report on Soldiers Using Palestinians as Human Shields Ignites National Backlash",
+      "link": "https://www.wsj.com/world/middle-east/israeli-report-on-soldiers-using-palestinians-as-human-shields-ignites-national-backlash-6a89f6ca?mod=rss_worldnews",
+      "published": "2026-11-28T03:00:00+09:00",
+      "keywords": [
+        "war"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "A Handgun on His Hip, Colombia’s New President Turns Drug War Into Theater",
+      "link": "https://www.wsj.com/world/americas/colombia-president-espriella-military-drug-traffickers-17a62644?mod=rss_worldnews",
+      "published": "2026-11-28T12:00:00+09:00",
+      "keywords": [
+        "war"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Opinion | Vladimir Putin: Grandmaster of Stalemate",
+      "link": "https://www.wsj.com/opinion/vladimir-putin-grandmaster-of-stalemate-ddd1c304?mod=rss_worldnews",
+      "published": "2026-11-28T06:48:00+09:00",
+      "keywords": [
+        "war"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "As Russia Seizes More Private Assets, Even Loyalists Are No Longer Safe",
+      "link": "https://www.wsj.com/world/russia/as-russia-seizes-more-private-assets-even-loyalists-are-no-longer-safe-6e22ba2b?mod=rss_worldnews",
+      "published": "2026-11-29T10:00:00+09:00",
+      "keywords": [
+        "war"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Inside China’s $4 Billion Secondhand Luxury Boom",
+      "link": "https://www.wsj.com/world/china/inside-chinas-4-billion-secondhand-luxury-boom-cfa3dc5c?mod=rss_worldnews",
+      "published": "2026-11-28T02:12:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Americans Have More Riding on the Stock Market Than Ever",
+      "link": "https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=rss_worldnews",
+      "published": "2026-11-28T21:02:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "China’s Economic Activity Remained Subdued in November",
+      "link": "https://www.wsj.com/economy/chinas-economic-activity-remained-subdued-in-november-67e46d6e?mod=rss_socialeconomyfeed",
+      "published": "2026-11-30T12:49:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    }
+  ]
+}
