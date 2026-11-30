@@ -936,10 +936,11 @@ SK에코플랜트:
     about: "SK그룹의 건설·환경·에너지 인프라 계열사."
     business: "플랜트·건축 시공, 반도체·AI 인프라 관련 사업"
     edge: "그룹 반도체 공장 건설 등 계열 물량 기반의 인프라 수행 경험"
-    owner: "비상장사. SK㈜가 발행주식 기준 71.2% 보유 (보도 기준)"
+    owner: "비상장사. SK㈜가 의결권 기준 약 98.2% 보유 (보도 기준), 2027-02 주식교환으로 100% 자회사 예정"
     points:
       - "2026-11 SK㈜가 잔여 지분 약 25%를 공개매수해 상장 대신 완전자회사화 추진"
-    as_of: "2026-11-05"
+      - "2026-11-30 미응모 주식을 주당 현금 88,000원에 넘겨받는 소규모 주식교환 결정 (교환일 2027-02-05)"
+    as_of: "2026-12-01"
 NH투자증권:
   type: 재무 자문사
   country: 한국
@@ -3225,3 +3226,154 @@ Lumibird:
     points:
       - "2026-11 Thales가 지분 51.6% 인수 배타적 협상 개시"
     as_of: "2026-11-28"
+Clariant:
+  type: 기업
+  country: 유럽
+  aliases: [클라리언트, Clariant AG]
+  ticker: "SIX:CLN"
+  profile:
+    about: "스위스의 특수화학 기업."
+    business: "촉매, 생활·산업용 첨가제 등 특수화학 제품"
+    edge: "용도별 맞춤형 화학 소재"
+    owner: "스위스 증시 상장사. SABIC이 지분 약 31.5% 보유"
+    points:
+      - "2026-11 미국 Ashland를 EV 약 47억 달러에 인수 계약, CD&R이 신주 인수로 자금 일부 제공"
+    as_of: "2026-12-01"
+Ashland:
+  type: 기업
+  country: 미국
+  aliases: [Ashland Inc., 애쉬랜드]
+  ticker: "NYSE:ASH"
+  profile:
+    about: "미국 뉴욕증권거래소 상장 특수화학 기업."
+    business: "제약·생활용품·산업용 특수 첨가제"
+    edge: "의약품·화장품용 고부가 첨가제"
+    owner: "뉴욕증권거래소 상장사"
+    points:
+      - "2026-11 Clariant가 주당 74달러 현금에 인수 계약 (2027년 말 종결 예정)"
+    as_of: "2026-12-01"
+Clayton, Dubilier & Rice:
+  type: PE·VC
+  country: 미국
+  aliases: [CD&R, 클레이튼 두빌리어 앤 라이스]
+  profile:
+    about: "미국 뉴욕 기반 사모펀드 운용사."
+    business: "기업 바이아웃·지분 투자"
+    edge: "운영 경험이 있는 파트너를 앞세운 경영 개선형 투자"
+    owner: "비상장 PE 운용사"
+    points:
+      - "2026-11 Clariant의 Ashland 인수 때 Clariant 신주를 사들이는 지분 투자자로 참여"
+    as_of: "2026-12-01"
+SABIC:
+  type: 기업
+  country: 중동
+  aliases: [Saudi Basic Industries Corporation, 사빅]
+  profile:
+    about: "사우디아라비아의 대형 석유화학 기업."
+    business: "석유화학·플라스틱·비료"
+    edge: "중동 원료 기반 대규모 석유화학 생산"
+    points:
+      - "Clariant 지분 약 31.5% 보유, Ashland 인수 관련 찬성 의결 약정"
+    as_of: "2026-12-01"
+Lazard:
+  type: 재무 자문사
+  country: 미국
+  aliases: [라자드]
+  ticker: "NYSE:LAZ"
+  profile:
+    about: "미국 기반 독립계 투자은행·자산운용사."
+    business: "M&A·구조조정 자문, 자산운용"
+    edge: "대출을 하지 않는 독립 자문 모델"
+    owner: "뉴욕증권거래소 상장사"
+    as_of: "2026-12-01"
+Niederer Kraft Frey:
+  type: 법률 자문사
+  country: 유럽
+  aliases: [NKF]
+  profile:
+    about: "스위스 취리히 기반 로펌."
+    business: "M&A, 자본시장, 금융"
+    edge: "스위스 상장사 거래 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-01"
+Lenz & Staehelin:
+  type: 법률 자문사
+  country: 유럽
+  aliases: []
+  profile:
+    about: "스위스 로펌."
+    business: "M&A, 자본시장, 소송"
+    edge: "스위스 기업법·인수 규제 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-01"
+Targa Resources:
+  type: 기업
+  country: 미국
+  aliases: [Targa Resources Corp., 타가 리소시스]
+  ticker: "NYSE:TRGP"
+  profile:
+    about: "미국 천연가스 수집·처리·수송(미드스트림) 기업."
+    business: "가스 처리, 천연가스액 수송·분리, 수출 터미널"
+    edge: "퍼미안 분지 가스 처리 인프라"
+    owner: "뉴욕증권거래소 상장사"
+    points:
+      - "2026-11 Kinetik을 순부채 포함 약 133억 달러에 현금+주식으로 인수 계약"
+    as_of: "2026-12-01"
+Kinetik:
+  type: 기업
+  country: 미국
+  aliases: [Kinetik Holdings, Kinetik Holdings Inc.]
+  ticker: "NYSE:KNTK"
+  profile:
+    about: "미국 퍼미안 분지 델라웨어 구역의 미드스트림 기업."
+    business: "가스·원유 수집, 가스 처리, 파이프라인"
+    edge: "퍼미안 델라웨어 구역 수집·처리망"
+    owner: "뉴욕증권거래소 상장사"
+    points:
+      - "2026-11 Targa Resources가 주당 현금 26.25달러+Targa 0.1042주에 인수 계약 (의결권 과반 찬성 약정)"
+    as_of: "2026-12-01"
+Advance:
+  type: 기업
+  country: 미국
+  aliases: ["Advance Publications", "Advance Publications, Inc.", 어드밴스]
+  profile:
+    about: "잡지사 Condé Nast 등을 가진 미국 가족 소유 지주회사."
+    business: "미디어·출판 등 여러 사업 보유"
+    edge: "장기 보유하는 가족 자본"
+    owner: "가족 소유 비상장사"
+    points:
+      - "2026-11 탐험 크루즈 업체 Lindblad를 EV 약 32억 달러에 인수해 비상장화 계약"
+    as_of: "2026-12-01"
+Lindblad Expeditions:
+  type: 기업
+  country: 미국
+  aliases: [Lindblad, Lindblad Expeditions Holdings, 린드블라드]
+  ticker: "NASDAQ:LIND"
+  profile:
+    about: "극지·오지 탐험 크루즈와 여행 상품을 운영하는 미국 기업."
+    business: "탐험 크루즈, 육상 여행 상품"
+    edge: "극지 탐험 크루즈 전문 브랜드"
+    owner: "나스닥 상장사 (2026-11 Advance가 인수 계약, 종결 후 비상장화 예정)"
+    points:
+      - "2026-11 Advance가 주당 41달러 현금 인수 계약, 내부자 약 19%가 찬성 약정·일부 재투자"
+    as_of: "2026-12-01"
+Allen & Company:
+  type: 재무 자문사
+  country: 미국
+  aliases: [Allen & Company LLC]
+  profile:
+    about: "미국 뉴욕 기반 비상장 투자은행."
+    business: "미디어·기술 업종 M&A 자문"
+    edge: "미디어·기술 업계 경영진 네트워크"
+    owner: "비상장 투자은행"
+    as_of: "2026-12-01"
+안진회계법인:
+  type: 재무 자문사
+  country: 한국
+  aliases: [딜로이트 안진, Deloitte Anjin]
+  profile:
+    about: "Deloitte 회원사인 국내 대형 회계법인."
+    business: "회계감사, 세무, 재무 자문·외부평가"
+    edge: "Deloitte 글로벌 네트워크"
+    owner: "파트너십 (회계법인)"
+    as_of: "2026-12-01"

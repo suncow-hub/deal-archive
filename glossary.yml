@@ -144,6 +144,19 @@
   related: [EV/EBITDA (멀티플)]
   memo: ""
 
+- id: intrinsic-value-kr
+  term: 본질가치
+  en: Intrinsic Value (Korean statutory)
+  category: 밸류에이션
+  match: [본질가치]
+  aliases: []
+  short: 비상장 회사의 합병·주식교환 가격을 정할 때 법으로 정한 계산값. 자산가치와 수익가치를 1대 1.5 비율로 섞어 구한다.
+  more: 상장사는 최근 주가로 가격을 정하지만 비상장사는 시장 가격이 없어 이 산식을 쓴다. 수익가치는 앞으로 낼 이익 추정에 달려 있어 가정에 따라 값이 크게 달라질 수 있다.
+  example: SK에코플랜트의 주식교환 가격 88,000원은 자산가치 51,935원과 수익가치 112,043원으로 계산한 본질가치다.
+  deal: 2026-11-04-sk-sk-ecoplant-tender-offer
+  related: []
+  memo: ""
+
 # ---------------- 딜 구조
 - id: control-acquisition
   term: 경영권 인수
@@ -423,6 +436,32 @@
   example: Thales는 Lumibird 지분 51.6%를 사기 위한 배타적 협상에 들어갔다.
   deal: 2026-11-27-thales-lumibird
   related: [우선협상대상자]
+  memo: ""
+
+- id: small-scale-share-exchange
+  term: 소규모 주식교환
+  en: Small-scale Share Exchange
+  category: 딜 구조
+  match: [소규모 주식교환, 현금교부형 주식교환, 현금교부형 포괄적 주식교환]
+  aliases: [소규모 교환]
+  short: 모회사가 자회사 잔여 주식을 넘겨받는 규모가 작을 때, 모회사 주주총회 대신 이사회 승인만으로 주식교환을 하는 제도다.
+  more: 상법은 모회사가 내주는 대가가 회사 규모에 비해 작으면 주총을 생략할 수 있게 한다. 신주 대신 현금을 주는 현금교부형으로 하면 소수주주를 현금으로 정리하면서 새 주식도 발행하지 않는다.
+  example: SK㈜는 장외매수에 응하지 않은 SK에코플랜트 주식을 주당 현금 88,000원을 주는 소규모 주식교환으로 넘겨받는다.
+  deal: 2026-11-04-sk-sk-ecoplant-tender-offer
+  related: [포괄적 주식교환]
+  memo: ""
+
+- id: reverse-triangular-merger
+  term: 역삼각합병
+  en: Reverse Triangular Merger
+  category: 딜 구조
+  match: [역삼각합병]
+  aliases: [reverse triangular merger]
+  short: 인수자가 만든 작은 자회사를 대상 회사에 합쳐 없애고, 대상 회사가 인수자의 100% 자회사로 살아남게 하는 합병 방식이다.
+  more: 대상 회사가 법인으로 그대로 남아 계약·인허가를 다시 받을 필요가 적다. 미국 상장사 인수에서 가장 흔히 쓰이는 구조다.
+  example: Clariant는 자회사를 Ashland와 합병시키는 방식으로 Ashland를 100% 자회사로 만든다.
+  deal: 2026-11-30-clariant-ashland
+  related: [합병]
   memo: ""
 
 # ---------------- 자금 조달

@@ -43,3 +43,4 @@ MLB 공식 공급 지위와 여러 장비 브랜드, 실내 훈련시설 프랜�
 ## 관련 딜·뉴스
 - [Kraft Heinz, 북미 커피사업을 One Rock Capital에 약 6.5억 달러에 매각](../2026/2026-11-04-one-rock-kraft-heinz-coffee.md) — 같은 달 PE의 미국 소비재 브랜드 인수
 - [Diamondback Energy, Double Eagle 자산 인수](../2026/2026-11-16-diamondback-energy-double-eagle.md) — 같은 자문사 조합(Jefferies·Latham & Watkins)이 참여한 같은 주 거래
+- [Advance, 탐험 크루즈 업체 Lindblad를 주당 41달러 현금에 인수해 비상장화](../2026/2026-11-30-advance-lindblad-expeditions.md) — 내부자 지분 재투자가 붙은 인수

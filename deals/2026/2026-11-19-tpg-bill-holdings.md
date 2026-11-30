@@ -45,3 +45,4 @@ TPG·Corpay 조합이 2025년 AvidXchange에 이어 또 하나의 상장 B2B 결
 - [TPG, 롯데렌탈 61.17% 인수 완료 후 잔여 지분 38.83%를 약 8317억 원에 공개매수…상장폐지 추진](../2026/2026-10-30-tpg-lotte-rental.md) — 같은 PE(TPG)가 같은 달 상장사를 사서 상장폐지를 추진하는 거래
 - [Thrive Holdings, ADT를 지분가치 76억 달러(EV 153억 달러)에 인수해 비상장화](../2026/2026-10-29-thrive-holdings-adt.md) — 비슷한 시기, 비슷한 규모의 미국 상장사 비상장화
 - 시장 소문으로 먼저 나왔던 건: 2026-11-18 FT가 TPG의 BILL 비상장화 합의 임박을 보도 (소문 탭 2026-11-18-tpg-bill-holdings-take-private)
+- [Advance, 탐험 크루즈 업체 Lindblad를 주당 41달러 현금에 인수해 비상장화](../2026/2026-11-30-advance-lindblad-expeditions.md) — 같은 달 미국 상장사 현금 비상장화

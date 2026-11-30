@@ -43,3 +43,4 @@
 
 ## 관련 딜·뉴스
 - [Diamondback Energy, Double Eagle의 미들랜드 분지 자산을 현금 21.5억 달러+주식 약 1,556만 주(총 약 50억 달러)에 인수](../2026/2026-11-16-diamondback-energy-double-eagle.md) — 같은 달 퍼미안 분지(미들랜드)에서 나온 인수
+- [Targa Resources, 퍼미안 미드스트림 업체 Kinetik을 순부채 포함 약 133억 달러에 인수](../2026/2026-11-30-targa-resources-kinetik.md) — 같은 달 퍼미안 인프라 자산 통합
