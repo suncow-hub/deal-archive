@@ -4,14 +4,51 @@
 # - status: 미확인 / 사실로 확인 / 부인 / 소멸
 #   (사실로 확인되면 deal 에 딜 노트 id, 30일간 새 소식이 없으면 소멸)
 # - credibility: 낮음 / 중간  (공신력 높은 출처로 확인되면 소문이 아니라 딜 노트로 간다)
+- id: 2026-12-02-us-government-nvidia-stake
+  first_seen: 2026-12-02
+  last_seen: 2026-12-02
+  title: "미국 정부의 NVIDIA 지분 인수 검토설"
+  claim: "트럼프 대통령이 미국 정부의 NVIDIA 지분 인수를 검토하고 있다는 보도가 나왔다. 정부와 회사의 공식 발표는 확인되지 않았다."
+  companies: ["NVIDIA"]
+  sources:
+    - {name: "조선비즈 (제목 기준)", url: "https://biz.chosun.com/international/international_general/2026/12/02/UTNFJ733VNEE3DQKZZNQAEPFYY/", credibility: 중간}
+  why_watch: "사실이면 정부가 대형 반도체 기업의 주주가 되는 이례적인 사례로, 반도체 기업 지배구조와 수출 통제 정책에 영향을 줄 수 있다."
+  status: 미확인
+  status_note: ""
+  deal: null
+- id: 2026-12-02-bain-tanabe-pharma-asia-sale
+  first_seen: 2026-12-02
+  last_seen: 2026-12-02
+  title: "베인캐피탈, 타나베파마 아시아 사업 매각 추진설"
+  claim: "베인캐피탈이 타나베파마의 아시아 사업 매각을 추진하며 BofA를 매각 주관사로 정했다는 보도가 나왔다. 회사 측 공식 발표는 확인되지 않았다."
+  companies: ["Bain Capital", "Tanabe Pharma"]
+  sources:
+    - {name: "매일경제 (제목 기준)", url: "https://www.mk.co.kr/news/stock/12223139", credibility: 중간}
+  why_watch: "사실이면 대형 PE가 일본 제약사를 인수한 뒤 지역 사업을 떼어 파는 카브아웃으로, 한국 법인도 매물에 포함될 수 있다."
+  status: 미확인
+  status_note: ""
+  deal: null
+- id: 2026-12-02-igis-asset-management-restructuring
+  first_seen: 2026-12-02
+  last_seen: 2026-12-02
+  title: "이지스자산운용 통매각 중단·지배구조 재편설"
+  claim: "이지스자산운용이 약 1조 원 규모로 거론되던 통매각을 접고 조갑주 대표와 대신금융그룹 중심으로 지배구조를 재편하는 쪽으로 가닥을 잡았다는 보도가 나왔다. 회사 측 공식 발표는 확인되지 않았다."
+  companies: ["이지스자산운용", "대신금융그룹"]
+  sources:
+    - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/11/30/2026113080155.html", credibility: 중간}
+  why_watch: "사실이면 국내 대형 부동산 운용사 매각 절차가 경영권 통매각에서 지분 재편으로 방향을 바꾸는 것이다."
+  status: 미확인
+  status_note: ""
+  deal: null
 - id: 2026-12-01-spacex-tesla-merger
   first_seen: 2026-12-01
-  last_seen: 2026-12-01
+  last_seen: 2026-12-02
   title: "SpaceX·Tesla 합병 합의 임박설"
   claim: "SpaceX와 Tesla가 합병 합의에 가까워졌다는 보도가 나왔다. 양사의 공식 발표는 확인되지 않았다."
   companies: ["SpaceX", "Tesla"]
   sources:
     - {name: "WSJ (제목 기준)", url: "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e", credibility: 중간}
+    - {name: "WSJ Markets (제목 기준)", url: "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e", credibility: 중간}
   why_watch: "사실이면 초대형 합병이자 같은 지배주주 아래 비상장사와 상장사를 합치는 이해상충·이사회 독립성 문제가 쟁점이 된다."
   status: 미확인
   status_note: ""
@@ -54,7 +91,7 @@
   deal: null
 - id: 2026-11-25-daol-investment-securities-sale
   first_seen: 2026-11-25
-  last_seen: 2026-11-27
+  last_seen: 2026-12-02
   title: "다올투자증권 경영권 매각 추진설"
   claim: "이병철 회장 측이 다올투자증권 보유 지분을 팔아 경영권 매각을 추진하고 있으며 DB·유진·LF 등이 후보로 거론된다는 단독 보도가 나왔다. 회사 측 공식 발표는 확인되지 않았다."
   companies: ["다올투자증권"]
@@ -66,9 +103,9 @@
     - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/11/25/2026112580140.html", credibility: 중간}
     - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/11/26/2026112680002.html", credibility: 중간}
   why_watch: "사실이면 IB 특화 중견 증권사 경영권이 시장에 나오는 것으로, 증권업 재편의 단서가 된다."
-  status: 미확인
-  status_note: "2026-11-26 회사 측이 구체적으로 결정된 사항은 없다고 밝혔다는 보도 (연합뉴스 제목 기준)"
-  deal: null
+  status: 사실로 확인
+  status_note: "2026-11-26 회사 측이 구체적으로 결정된 사항은 없다고 밝혔다는 보도 (연합뉴스 제목 기준). 2026-12-02 확인: 유진투자증권이 지분 약 52%를 약 3,000억 원에 인수하기로 했다는 보도 (연합뉴스·매일경제·한국경제)"
+  deal: 2026-12-01-eugene-investment-securities-daol-investment-securities
 - id: 2026-11-25-woongjin-preed-life-stake-sale
   first_seen: 2026-11-25
   last_seen: 2026-11-25

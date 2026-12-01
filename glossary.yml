@@ -464,6 +464,19 @@
   related: [합병]
   memo: ""
 
+- id: joint-venture
+  term: 합작사 (조인트벤처)
+  en: Joint Venture
+  category: 딜 구조
+  match: [합작사, 합작법인, 조인트벤처, Joint Venture]
+  aliases: [JV]
+  short: 두 회사 이상이 함께 지분을 나눠 갖고 운영하는 회사. 한 회사가 혼자 다 사지 않고 원래 주인과 지분을 나눠 갖는 거래에서 자주 쓰인다.
+  more: 매도자가 지분 일부를 남기면 계속 일감을 주거나 기술을 함께 쓰는 관계를 유지할 수 있고, 인수자는 처음부터 안정적인 고객을 확보한다. 대신 누가 경영을 맡고 나중에 남은 지분을 어떻게 처리할지 미리 정해 둬야 한다.
+  example: Accenture가 Volkswagen 계열 엔지니어링사 IAV의 과반 지분을 사고 Volkswagen이 나머지를 보유해 합작사로 운영하기로 했다.
+  deal: 2026-12-01-accenture-iav
+  related: [카브아웃 (사업부 매각)]
+  memo: ""
+
 # ---------------- 자금 조달
 - id: acquisition-finance
   term: 인수금융
@@ -985,6 +998,19 @@
   example: ICEYE가 Avio 공개매수를 내면서 이탈리아 투자 계획을 함께 밝혔고, 골든파워 심사가 변수로 거론됐다.
   deal: 2026-11-17-iceye-avio
   related: [공개매수]
+  memo: ""
+
+- id: major-shareholder-change-approval
+  term: 대주주 변경승인
+  en: Approval of Change in Major Shareholder
+  category: 공시·규제
+  match: [대주주 변경승인, 대주주변경승인]
+  aliases: [대주주 적격성 심사]
+  short: 은행·증권사·보험사 같은 금융회사의 최대주주가 바뀔 때 새 주인이 자격이 있는지 금융당국이 심사해 허락하는 절차. 이 승인이 나야 인수 거래를 마무리할 수 있다.
+  more: 금융회사는 고객 돈을 다루기 때문에 아무나 주인이 될 수 없다. 그래서 금융회사 인수 계약은 보통 이 승인을 받는 것을 조건으로 걸고, 심사에 몇 달이 걸려 계약일과 거래 종결일 사이가 길어진다.
+  example: 유진투자증권의 다올투자증권 경영권 인수는 금융당국의 대주주 변경승인을 거쳐야 끝난다.
+  deal: 2026-12-01-eugene-investment-securities-daol-investment-securities
+  related: []
   memo: ""
 
 # ---------------- 거시경제

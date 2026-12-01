@@ -3377,3 +3377,87 @@ Allen & Company:
     edge: "Deloitte 글로벌 네트워크"
     owner: "파트너십 (회계법인)"
     as_of: "2026-12-01"
+유진투자증권:
+  type: 기업
+  country: 한국
+  aliases: [유진증권, 유진證, Eugene Investment & Securities]
+  krx: "001200"
+  profile:
+    about: "유진그룹 계열의 한국 증권사."
+    business: "위탁매매, 투자은행(IB), 자산관리"
+    edge: "유진그룹 계열 금융사"
+    owner: "유가증권시장 상장사, 유진그룹 계열"
+    points:
+      - "2026-12 다올투자증권 지분 약 52%를 약 3,000억 원에 인수 계약, 2년 내 합병 추진 (보도 기준)"
+    as_of: "2026-12-02"
+다올투자증권:
+  type: 기업
+  country: 한국
+  aliases: [다올증권, 다올證, Daol Investment & Securities]
+  krx: "030210"
+  profile:
+    about: "IB·부동산금융에 강점을 둔 한국 중견 증권사."
+    business: "투자은행(IB), 부동산 PF, 위탁매매"
+    edge: "중견 증권사 중 IB 비중이 높은 편"
+    owner: "유가증권시장 상장사, 최대주주는 이병철 회장 측 (2026-12 유진투자증권이 약 52% 인수 계약, 보도 기준)"
+    points:
+      - "2026-12 유진투자증권에 경영권 매각 계약, 2년 내 합병 추진 (보도 기준)"
+    as_of: "2026-12-02"
+Accenture:
+  type: 기업
+  country: 미국
+  aliases: [액센츄어, 엑센추어, Accenture plc]
+  ticker: "NYSE:ACN"
+  profile:
+    about: "컨설팅과 IT 서비스를 제공하는 글로벌 기업."
+    business: "경영·기술 컨설팅, IT 아웃소싱, 엔지니어링 서비스"
+    edge: "전 세계 기업 고객 기반과 대규모 IT 서비스 인력"
+    owner: "뉴욕증권거래소 상장사"
+    points:
+      - "2026-12 Volkswagen 계열 엔지니어링사 IAV 과반 지분 인수 합의"
+    as_of: "2026-12-02"
+Volkswagen Group:
+  type: 기업
+  country: 유럽
+  aliases: [Volkswagen, Volkswagen AG, VW, 폭스바겐, 폭스바겐그룹]
+  ticker: "XETR:VOW3"
+  profile:
+    about: "Volkswagen·Audi·Porsche 등 브랜드를 가진 독일 완성차 그룹."
+    business: "승용차, 상용차, 차량 소프트웨어"
+    edge: "다수 브랜드를 아우르는 대량 생산 체계"
+    owner: "프랑크푸르트 증권거래소 상장사"
+    points:
+      - "2026-12 엔지니어링 계열사 IAV 과반 지분을 Accenture에 넘기고 합작사로 전환 합의"
+    as_of: "2026-12-02"
+IAV:
+  type: 기업
+  country: 유럽
+  aliases: [IAV GmbH]
+  profile:
+    about: "독일의 자동차 개발 엔지니어링 서비스 회사."
+    business: "차량·파워트레인·소프트웨어 개발 엔지니어링"
+    edge: "완성차 개발 프로젝트 수행 경험"
+    owner: "비상장사, Volkswagen Group이 주요 주주 (2026-12 Accenture 과반 지분 인수 합의)"
+    as_of: "2026-12-02"
+오케스트라프라이빗에쿼티:
+  type: PE·VC
+  country: 한국
+  aliases: [오케스트라PE, 오케스트라 PE, Orchestra Private Equity]
+  profile:
+    about: "한국과 일본을 주무대로 투자하는 사모펀드 운용사."
+    business: "중견기업 경영권 인수(바이아웃)"
+    edge: "한·일 크로스보더 거래 경험"
+    points:
+      - "커피 프랜차이즈 매머드커피 보유 (보도 기준)"
+      - "2026-12 일본 동관 제조사 KMCT 경영권 인수 (보도 기준)"
+    as_of: "2026-12-02"
+KMCT:
+  type: 기업
+  country: 일본
+  aliases: [KMCT Corporation]
+  profile:
+    about: "구리관(동관)을 만드는 일본 제조사."
+    business: "동관(냉난방·공조용 구리관 등) 제조"
+    edge: "일본 철강·소재 대기업 계열에서 출발한 제조 기반 (보도 기준)"
+    owner: "비상장사 (2026-12 오케스트라프라이빗에쿼티가 경영권 인수, 보도 기준)"
+    as_of: "2026-12-02"
