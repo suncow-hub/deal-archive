@@ -1,0 +1,825 @@
+{
+  "meta": {
+    "run_at": "2026-12-02T02:12:32.353430+09:00",
+    "window_start": "2026-11-30T20:12:32.353430+09:00",
+    "sources": {
+      "환율": "1일 추가 (최신 2026-12-01)",
+      "OpenDART 상세": "8건 성공, 1건 실패",
+      "OpenDART": "18건",
+      "WSJ Markets": "3/61",
+      "WSJ U.S. Business": "5/85",
+      "PR Newswire M&A": "14/20",
+      "한경 증권": "9/50",
+      "인베스트조선": "7/50",
+      "연합뉴스 마켓+": "22/120",
+      "매일경제 증권": "7/50",
+      "조선비즈": "1/100",
+      "FT M&A": "2/25",
+      "CNBC Business": "1/30",
+      "WSJ World News": "8/71",
+      "WSJ Economy": "3/36",
+      "한경 경제": "4/50",
+      "한경 국제": "1/50"
+    },
+    "gemini_tries": 27,
+    "gemini_model": "",
+    "gemini": "실패 (재시도 27번, 대기 15분). 오류: ServerError",
+    "counts": {
+      "deal": 40,
+      "macro": 12,
+      "dropped": 38
+    }
+  },
+  "items": [
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(NH농우바이오) [기재정정]주요사항보고서(영업양수결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000425",
+      "published": "2026-12-01T00:00:00+09:00",
+      "keywords": [
+        "영업양수결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(성호전자) 주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000346",
+      "published": "2026-12-01T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details": {
+        "corp_name": "성호전자",
+        "bddd": "2026년 12월 01일",
+        "od_a_at_t": "1",
+        "od_a_at_b": "0",
+        "adt_a_atn": "참석",
+        "rs_sm_atn": "아니오",
+        "ex_sm_r": "본 합병은 합병신주를 발행하지 않는 무증자합병 방식으로 진행하므로,본 합병의 과정에서는 증권신고서 제출이 필요한 증권의 모집이나 매출이 이루어지지 않습니다.",
+        "exevl_atn": "미해당",
+        "exevl_bs_rs": "자본시장과 금융투자업에 관한 법률 제165조의4 및 동법 시행령 제176조의5 제8항 제2호 나목 단서에 의거하여, 다른 회사의 발행 주식 총수를 소유하고 있는 회사가 그 다른 회사를 합병하면서 신주를 발행하지 않는 경우에는 합병가액의 적정성에 대한 외부평가기관의 평가를 받을 의무가 없는 바, 본 합병은 이에 해당하므로 위 규정에 따라 외부평가기관의 평가를 거치지 아니하였습니다.",
+        "bdlst_atn": "해당사항없음",
+        "otcpr_bdlst_sf_atn": "해당사항없음",
+        "popt_ctr_atn": "아니오",
+        "mg_mth": "성호전자(주)가 (주)구수중전기홀딩스를 흡수합병-존속회사: 성호전자(주)-소멸회사: (주)구수중전기홀딩스",
+        "mg_stn": "소규모합병",
+        "mg_pp": "존속회사가 소멸회사를 통합함으로써 시너지 창출, 사업 경쟁력 강화 및 경영 효율성 제고를 하고자 합니다. 또한 지배구조 단순화를 통해 합병 후 존속회사의 지속적인 성장과 그에 따른 주주가치 극대화를 실현하고자 합니다.",
+        "mg_rt": "성호전자(주) : (주)구수중전기홀딩스 = 1.0000000 : 0.0000000(무증자 합병)",
+        "mg_rt_bs": "존속회사인 성호전자(주)는 소멸회사인 (주)구수중전기홀딩스의 발행주식 100%를 소유하고 있으며, 본 합병은 성호전자(주)가 (주)구수중전기홀딩스의 주식에 대해 신주를 발행하지 않는 무증자 방식이므로 합병비율은 1.0000000 : 0.0000000 으로 산출하였습니다.",
+        "mgptncmp_cmpnm": "(주)구수중전기홀딩스 (KooSoo Heavy Electric Holdings Co., Ltd.)",
+        "mgptncmp_mbsn": "정류기 제조 및 판매",
+        "mgptncmp_rl_cmpn": "자회사",
+        "rbsnfdtl_tast": "25,151,069,365",
+        "rbsnfdtl_tdbt": "15,298,384,726",
+        "rbsnfdtl_teqt": "9,852,684,639",
+        "rbsnfdtl_cpt": "500,000,000",
+        "rbsnfdtl_sl": "0",
+        "rbsnfdtl_nic": "-147,315,361",
+        "eadtat_intn": "미해당",
+        "eadtat_op": "미해당",
+        "nmgcmp_rlst_atn": "해당사항없음",
+        "mgsc_mgctrd": "2026년 12월 07일",
+        "mgsc_shddstd": "2026년 12월 16일",
+        "mgsc_mgop_rcpd_bgd": "2026년 12월 16일",
+        "mgsc_mgop_rcpd_edd": "2026년 12월 30일",
+        "mgsc_cdobprpd_bgd": "2026년 12월 31일",
+        "mgsc_cdobprpd_edd": "2027년 02월 01일",
+        "mgsc_mgdt": "2027년 02월 02일",
+        "mgsc_ergmd": "2027년 02월 02일",
+        "mgsc_mgrgsprd": "2027년 02월 02일"
+      },
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(영진약품) 주요사항보고서(영업양도결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000200",
+      "published": "2026-12-01T00:00:00+09:00",
+      "keywords": [
+        "영업양도결정"
+      ],
+      "dart_details": {
+        "corp_name": "영진약품",
+        "bddd": "2026년 12월 01일",
+        "od_a_at_t": "3",
+        "od_a_at_b": "0",
+        "ftc_stt_atn": "미해당",
+        "ast_cmp_all": "262,384,700,788",
+        "ast_rt": "13.07",
+        "sl_cmp_all": "254,255,894,053",
+        "sl_rt": "12.25",
+        "dlptn_cmpnm": "안국약품 주식회사",
+        "dlptn_cpt": "6,521,210,000",
+        "dlptn_mbsn": "의약품 제조 및 판매",
+        "dlptn_hoadd": "경기도 과천시 과천대로7길 12",
+        "exevl_atn": "예",
+        "exevl_bs_rs": "자본시장과 금융투자업에 관한 법률 제165조의4 제3항 및 동법 시행령 제176조의6 제4항에 의한 양도가액의 적정성 평가",
+        "exevl_intn": "신우회계법인",
+        "exevl_pd": "2026년 11월 17일 ~ 2026년 11월 30일",
+        "exevl_op": "신우회계법인은 수익가치 평가방법 중 현금흐름할인법(DCF)을 적용하여 평가기준일(2026년 09월 30일)현재 양도대상 사업부문의 가치를 13,812백만원에서19,443백만원의 범위로 산출하였으며, 양도예정가액18,000백만원은 상기 평가액 범위 내에 있어 적정하다는 의견을 제시하였습니다.\n※ 상기 평가결과는 주요 가정에 따라 달라질 수 있으며, 세부 내용은 첨부된 외부평가기관의 평가의견서를 참고하시기 바랍니다.",
+        "gmtsck_spd_atn": "미해당",
+        "popt_ctr_atn": "아니오",
+        "trf_bsn": "원료의약품(API) 사업부문",
+        "trf_bsn_mc": "당사가 전주공장에서 영위하는 원료의약품 사업부문의 자산, 부채, 인허가, 계약, 인력 등 영업 일체",
+        "trf_prc": "18,000,000,000",
+        "ast_trf_bsn": "34,302,875,065",
+        "sl_trf_bsn": "31,145,327,617",
+        "trf_pp": "원가경쟁력 약화로 수익성이 저하된 원료의약품 사업부문을 양도하여 수익성 중심으로 사업구조를 전환하기 위함",
+        "trf_af": "1. 본 영업양도로 2025년 기준 원료의약품 사업부문 매출액 31,145백만원(매출액 대비 12.25%)이 감소할 예정이나, 최근 영업손실(2025년 △2,692백만원, 2026년 1~9월 △4,529백만원)이 발생한 사업부문이 제외됨에 따라 향후 당사의 영업손익은 개선될 것으로 예상됩니다. 다만 양도가액이 양도대상 순자산 장부가액(2026. 9. 30. 기준 32,808백만원)에 미달하여회계처리 결과에 따라 손상차손 등이 인식될 수 있습니다. 상기 내용은 향후 경영환경 및 회계처리 결과 등에 따라 실제 결과와 다를 수 있습니다.\n\n2. 당사는 본 영업양도 이후 남양공장을 기반으로 전문의약품 및 수탁생산(CMO) 사업에 역량을 집중할 계획입니다.",
+        "trf_prd_ctr_cnsd": "2026년 12월 01일",
+        "trf_prd_trf_std": "2027년 01월 04일",
+        "trf_pym": "1. 지급형태: 현금 지급\n\n2. 지급시기\n- 계약금: 3,000백만원\n  (계약체결일로부터 5영업일 이내)\n- 잔금: 15,000백만원\n  (거래종결일, 2027년 01월 04일 예정)\n\n3. 지급조건: 계약에 따라 양도대상자산 또는 인수대상부채가 제외ㆍ추가되는 경우 해당 장부가액만큼 양도대금이 조정됩니다.\n\n4. 기타: 상기 지급시기 및 지급조건 등은 당사자 간 합의 등에 따라 변경될 수 있습니다."
+      },
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(드림인사이트) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900880",
+      "published": "2026-12-01T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(우성) 최대주주등소유주식변동신고서(최대주주변경시)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800837",
+      "published": "2026-12-01T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(미투온) [기재정정]최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900683",
+      "published": "2026-12-01T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(우성) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800612",
+      "published": "2026-12-01T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(비츠로시스) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901230",
+      "published": "2026-11-30T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(벡트로보틱스) [기재정정]최대주주변경을수반하는주식양수도계약체결",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900981",
+      "published": "2026-11-30T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(디에스케이) 최대주주변경을수반하는주식양수도계약해제ㆍ취소등",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900813",
+      "published": "2026-11-30T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(광명전기) [기재정정]투자판단관련주요경영사항              (최대주주 변경을 수반하는 주식양수도계약 체결)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800419",
+      "published": "2026-11-30T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경",
+        "최대주주 변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
+      "link": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-01T19:25:00+09:00",
+      "keywords": [
+        "acquisition",
+        "stake",
+        "deal"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "유진투자증권, 다올證 지분 52% 3000억에 인수…\"합병 추진 계획\"",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/01/2026120180183.html",
+      "published": "2026-12-01T16:09:21+09:00",
+      "keywords": [
+        "인수",
+        "합병",
+        "지분",
+        "경영권"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "1조 '통매각' 접은 이지스…조갑주·대신금융 중심 재편 가닥",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/11/30/2026113080155.html",
+      "published": "2026-12-01T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "매각",
+        "지분",
+        "경영권"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "유진증권, 다올증권 3천억원에 경영권 인수…2년내 합병 추진(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261201152151008",
+      "published": "2026-12-01T16:49:01+09:00",
+      "keywords": [
+        "인수",
+        "합병",
+        "경영권"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "'매머드커피' 오케스트라PE, 일본 동관 제조업체 KMCT 인수",
+      "link": "https://www.yna.co.kr/view/AKR20261201148000008",
+      "published": "2026-12-01T15:57:38+09:00",
+      "keywords": [
+        "인수",
+        "지분",
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "유진투자증권, 다올투자증권 3000억원에 경영권 인수",
+      "link": "https://www.mk.co.kr/news/stock/12222909",
+      "published": "2026-12-01T16:27:28+09:00",
+      "keywords": [
+        "인수",
+        "합병",
+        "지분",
+        "경영권"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "오케스트라PE, 日 동관업체 KMCT 경영권 확보",
+      "link": "https://www.mk.co.kr/news/stock/12222814",
+      "published": "2026-12-01T15:26:45+09:00",
+      "keywords": [
+        "경영권",
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Flex Acquires Selfbook, the Fintech Behind $4.2 Billion in Luxury Hotel Bookings",
+      "link": "https://www.prnewswire.com/news-releases/flex-acquires-selfbook-the-fintech-behind-4-2-billion-in-luxury-hotel-bookings-302954173.html",
+      "published": "2026-12-02T01:00:00+09:00",
+      "keywords": [
+        "acquires",
+        "acquisition"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Republic Business Credit Provides $10 Million E-Commerce ABL Facility to Powersports Parts Retailer",
+      "link": "https://www.prnewswire.com/news-releases/republic-business-credit-provides-10-million-e-commerce-abl-facility-to-powersports-parts-retailer-302953633.html",
+      "published": "2026-12-02T00:00:00+09:00",
+      "keywords": [
+        "acquisition",
+        "private equity"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "한경 증권",
+      "kind": "deal",
+      "title": "유진투자증권, 다올투자증권 경영권 3000억원에 인수",
+      "link": "https://www.hankyung.com/article/2026120124306",
+      "published": "2026-12-01T16:40:44+09:00",
+      "keywords": [
+        "인수",
+        "경영권"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "한경 증권",
+      "kind": "deal",
+      "title": "[속보] 유진투자증권, 다올투자증권 3000억원에 인수 합병 결정",
+      "link": "https://www.hankyung.com/article/2026120123447",
+      "published": "2026-12-01T16:10:03+09:00",
+      "keywords": [
+        "인수",
+        "합병"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "씨메스로보틱스, 100억원 제3자배정 유상증자",
+      "link": "https://www.yna.co.kr/view/AKR20261201175600008",
+      "published": "2026-12-01T17:55:36+09:00",
+      "keywords": [
+        "유상증자",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "유진기업 \"우리금융지주 주식 1천887억원에 취득…지분율 0.8%\"",
+      "link": "https://www.yna.co.kr/view/AKR20261201170400008",
+      "published": "2026-12-01T17:26:42+09:00",
+      "keywords": [
+        "지분",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "백산 \"美 팹리스 업체 주식 133억원어치 취득…지분율 1%\"",
+      "link": "https://www.yna.co.kr/view/AKR20261201160600008",
+      "published": "2026-12-01T16:50:48+09:00",
+      "keywords": [
+        "지분",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "유진투자증권, 다올투자증권 3천억원에 경영권 인수",
+      "link": "https://www.yna.co.kr/view/AKR20261201152100008",
+      "published": "2026-12-01T16:12:35+09:00",
+      "keywords": [
+        "인수",
+        "경영권"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "[속보] 유진투자증권, 다올투자증권 3천억원에 경영권 인수",
+      "link": "https://www.yna.co.kr/view/AKR20261201150500008",
+      "published": "2026-12-01T16:03:31+09:00",
+      "keywords": [
+        "인수",
+        "경영권"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "\"앤트로픽 IPO의 최대 패자…오픈AI 자금조달능력에 의구심\"",
+      "link": "https://www.yna.co.kr/view/AKR20261201144800009",
+      "published": "2026-12-01T15:45:37+09:00",
+      "keywords": [
+        "IPO",
+        "IPO"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "동양 \"우리금융지주 주식 1천33억원어치 취득…지분율 0.5%\"",
+      "link": "https://www.yna.co.kr/view/AKR20261201128900008",
+      "published": "2026-12-01T14:52:17+09:00",
+      "keywords": [
+        "지분",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "상장사 합병가액, 시가 대신 공정가액으로…9일부터 시행",
+      "link": "https://www.yna.co.kr/view/AKR20261201115700002",
+      "published": "2026-12-01T14:00:38+09:00",
+      "keywords": [
+        "합병",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "센트로이드PE, 의료기기 기업 에이엠시지에 100억원 투자",
+      "link": "https://www.yna.co.kr/view/AKR20261130145700008",
+      "published": "2026-12-01T07:00:03+09:00",
+      "keywords": [
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "베인캐피탈, 타나베파마 亞 사업 매각…주관사에 BofA",
+      "link": "https://www.mk.co.kr/news/stock/12223139",
+      "published": "2026-12-01T18:18:08+09:00",
+      "keywords": [
+        "인수",
+        "매각"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "유진證, 다올證 인수… 2년 내 합병도 추진",
+      "link": "https://www.mk.co.kr/news/stock/12223083",
+      "published": "2026-12-01T17:41:46+09:00",
+      "keywords": [
+        "인수",
+        "합병"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "합병가 산정때 자산가치 반영… 주가 누르는 '기업 꼼수' 차단",
+      "link": "https://www.mk.co.kr/news/stock/12223053",
+      "published": "2026-12-01T17:37:20+09:00",
+      "keywords": [
+        "합병",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "합병 주가 누르기 막는다…상장사의 계열사 합병 땐 시가 대신 ‘공정가’로",
+      "link": "https://www.mk.co.kr/news/stock/12222812",
+      "published": "2026-12-01T15:24:26+09:00",
+      "keywords": [
+        "합병",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "조선비즈",
+      "kind": "deal",
+      "title": "美 정부, 엔비디아 주주 되나… 트럼프, 지분 인수 검토",
+      "link": "https://biz.chosun.com/international/international_general/2026/12/02/UTNFJ733VNEE3DQKZZNQAEPFYY/",
+      "published": "2026-12-02T00:54:44+09:00",
+      "keywords": [
+        "인수",
+        "지분"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Accenture buys majority stake in Volkswagen-backed engineering group",
+      "link": "https://www.ft.com/content/fadfdf44-69c4-40e7-8bc5-5b2c92166490?syn-25a6b1a6=1",
+      "published": "2026-12-01T02:01:41+09:00",
+      "keywords": [
+        "acquisition",
+        "stake"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "SpaceX and Tesla Get Closer to a Merger",
+      "link": "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e?mod=rss_markets_main",
+      "published": "2026-12-01T06:28:00+09:00",
+      "keywords": [
+        "merger"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "Opinion | Iran’s Currency Hits the Skids",
+      "link": "https://www.wsj.com/opinion/iran-rial-currency-falls-3-million-be8529fa?mod=rss_markets_main",
+      "published": "2026-12-01T09:25:00+09:00",
+      "keywords": [
+        "to buy"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "The White-Collar Worker Pipeline Is Being Choked Off in the Immigration Crackdown",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-white-collar-worker-pipeline-is-being-choked-off-in-the-immigration-crackdown-ee8781d6?mod=rss_markets_main",
+      "published": "2026-11-30T21:45:00+09:00",
+      "keywords": [
+        "merger"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Beijing Thinks It Has Trump Handled. It’s About to Learn His Limits.",
+      "link": "https://www.wsj.com/world/china/beijing-thinks-it-has-trump-handled-its-about-to-learn-his-limits-cf3daeeb?mod=rss_worldnews",
+      "published": "2026-12-01T20:55:00+09:00",
+      "keywords": [
+        "tariff",
+        "China",
+        "trade"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Eurozone Inflation Cools Quicker Than Expected",
+      "link": "https://www.wsj.com/economy/global/eurozone-inflation-cools-quicker-than-expected-852956f4?mod=rss_socialeconomyfeed",
+      "published": "2026-12-01T19:29:00+09:00",
+      "keywords": [
+        "inflation",
+        "war"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-expands-national-security-export-controls-compliance-programs-729faa34?mod=rss_worldnews",
+      "published": "2026-12-01T21:29:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "BOE’s Breeden Says Another Rate Rise Isn’t Guaranteed",
+      "link": "https://www.wsj.com/world/uk/boes-breeden-says-another-rate-rise-isnt-assured-7b75ea4c?mod=rss_worldnews",
+      "published": "2026-12-01T22:56:00+09:00",
+      "keywords": [
+        "interest rate"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Opinion | Trump Makes a Strategic Play for Central Asia",
+      "link": "https://www.wsj.com/opinion/trump-makes-a-strategic-play-for-central-asia-ed6b634a?mod=rss_worldnews",
+      "published": "2026-12-01T08:25:00+09:00",
+      "keywords": [
+        "sanctions"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Opinion | U.S. Firms in China, Watch Out",
+      "link": "https://www.wsj.com/opinion/u-s-firms-in-china-watch-out-485a8578?mod=rss_worldnews",
+      "published": "2026-12-01T05:00:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Trump Administration Issues Blunt Warning About China Commercial Ties",
+      "link": "https://www.wsj.com/world/china/trump-administration-issues-blunt-warning-about-china-commercial-ties-27e43d67?mod=rss_worldnews",
+      "published": "2026-12-01T08:07:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Canada Focused on Finding New Buyers For Its Commodities, Energy Minister Says",
+      "link": "https://www.wsj.com/economy/trade/canada-focused-on-finding-new-buyers-for-its-commodities-energy-minister-says-e4c414e9?mod=rss_socialeconomyfeed",
+      "published": "2026-12-01T09:11:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "유로존, 11월 인플레이션 완화…그래도 금리인상 가능성 \"96%\"",
+      "link": "https://www.hankyung.com/article/202612012947i",
+      "published": "2026-12-01T22:10:15+09:00",
+      "keywords": [
+        "금리"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "中 \"국가안보 보호\"…휴머노이드 수출 통제",
+      "link": "https://www.hankyung.com/article/2026120127131",
+      "published": "2026-12-01T17:54:14+09:00",
+      "keywords": [
+        "수출"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "소상공인 체감경기 두 달 연속 뚝…연말 대목에 12월 전망은 반등",
+      "link": "https://www.hankyung.com/article/2026120124947",
+      "published": "2026-12-01T17:31:13+09:00",
+      "keywords": [
+        "경기"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "11월 수출 또 '역대 최대'…반도체 비중 50% 첫 돌파",
+      "link": "https://www.hankyung.com/article/2026120126111",
+      "published": "2026-12-01T17:24:32+09:00",
+      "keywords": [
+        "수출"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    }
+  ]
+}
