@@ -3461,3 +3461,156 @@ KMCT:
     edge: "일본 철강·소재 대기업 계열에서 출발한 제조 기반 (보도 기준)"
     owner: "비상장사 (2026-12 오케스트라프라이빗에쿼티가 경영권 인수, 보도 기준)"
     as_of: "2026-12-02"
+대한항공:
+  type: 기업
+  country: 한국
+  aliases: [Korean Air, Korean Air Lines]
+  krx: "003490"
+  profile:
+    about: "한국 최대 항공사."
+    business: "국제·국내 여객 운송, 항공 화물, 항공우주(정비·부품) 사업"
+    edge: "국내 최대 국제선 노선망과 대형 화물기 사업"
+    owner: "유가증권시장 상장사. 지주사 한진칼이 최대주주"
+    points:
+      - "아시아나항공을 흡수합병해 2026-12-17 통합 항공사 출범 예정 (보도 기준)"
+    as_of: "2026-12-03"
+아시아나항공:
+  type: 기업
+  country: 한국
+  aliases: [Asiana Airlines, 아시아나]
+  krx: "020560"
+  profile:
+    about: "한국 2위 대형 항공사."
+    business: "국제·국내 여객 운송, 항공 화물"
+    edge: "스타얼라이언스 소속 국제선 노선망"
+    owner: "유가증권시장 상장사. 대한항공이 최대주주"
+    points:
+      - "대한항공에 흡수합병돼 소멸할 예정 (합병비율 1:0.2736432, 보도 기준)"
+    as_of: "2026-12-03"
+Merck KGaA:
+  type: 기업
+  country: 유럽
+  aliases: ["Merck KGaA, Darmstadt, Germany", 독일 머크, EMD]
+  ticker: "XETR:MRK"
+  profile:
+    about: "독일의 과학·기술 기업으로, 미국 Merck & Co.와는 다른 회사다."
+    business: "생명과학(연구용 도구·소재), 헬스케어(의약품), 전자소재"
+    edge: "실험실 소모품·바이오 공정 소재 공급망"
+    owner: "프랑크푸르트 상장사. 창업 가문(Merck 가문)이 지분 다수를 보유"
+    points:
+      - "2026-12-02 Bio-Techne 인수 완료(EV 약 113억 달러)"
+    as_of: "2026-12-03"
+Bio-Techne:
+  type: 기업
+  country: 미국
+  aliases: [Bio-Techne Corporation, 바이오테크니]
+  profile:
+    about: "미국의 생명과학 연구용 도구·시약 기업."
+    business: "연구용 단백질·시약, RNA 검출(RNAscope), 공간생물학·단백질 분석 장비, 세포·유전자치료 시약, 진단 검사"
+    edge: "연구용 단백질·항체 시약 제품군"
+    owner: "Merck KGaA 자회사 (2026-12-02 인수 완료, 나스닥 상장폐지 절차)"
+    as_of: "2026-12-03"
+롯데케미칼:
+  type: 기업
+  country: 한국
+  aliases: [Lotte Chemical]
+  krx: "011170"
+  profile:
+    about: "롯데그룹의 석유화학 회사."
+    business: "에틸렌 등 기초유분과 합성수지·화학 소재 생산"
+    edge: "여수·대산 등 국내 대형 석유화학 생산기지"
+    owner: "유가증권시장 상장사. 롯데지주 등 롯데그룹 계열이 최대주주"
+    points:
+      - "여수공장을 여천NCC 1공장과 합친 통합법인 신설 추진 (2026-07 정부 승인, 보도 기준)"
+    as_of: "2026-12-03"
+여천NCC:
+  type: 기업
+  country: 한국
+  aliases: [YNCC, Yeochun NCC]
+  profile:
+    about: "여수산단의 나프타 분해(NCC) 회사로, 에틸렌 등 기초유분을 만든다."
+    business: "에틸렌·프로필렌 등 석유화학 기초원료 생산"
+    edge: "여수산단 대형 에틸렌 생산설비"
+    owner: "비상장사. 한화솔루션과 DL케미칼이 50%씩 보유"
+    points:
+      - "2·3공장을 멈춰 에틸렌 139만 톤을 줄이고 1공장을 롯데케미칼 여수공장과 통합 추진 (보도 기준)"
+    as_of: "2026-12-03"
+한화솔루션:
+  type: 기업
+  country: 한국
+  aliases: [Hanwha Solutions]
+  krx: "009830"
+  profile:
+    about: "한화그룹의 화학·태양광 회사."
+    business: "석유화학(PE 등), 태양광 모듈·소재, 첨단소재"
+    edge: "미국 태양광 생산과 국내 화학 사업을 함께 운영"
+    owner: "유가증권시장 상장사. ㈜한화가 최대주주"
+    points:
+      - "여천NCC 지분 50% 보유, 여수 석유화학 재편 통합법인에 3분의 1 참여 예정 (보도 기준)"
+    as_of: "2026-12-03"
+Gold Fields:
+  type: 기업
+  country: 기타
+  aliases: [Gold Fields Limited, 골드필즈]
+  ticker: "NYSE:GFI"
+  profile:
+    about: "남아프리카공화국에 본사를 둔 세계적인 금 광산 회사."
+    business: "호주·남아공·가나·남미 등에서 금광 운영"
+    edge: "여러 대륙에 걸친 금광 포트폴리오"
+    owner: "요하네스버그·뉴욕 상장사 (지분 분산)"
+    points:
+      - "2026-09 Northern Star 인수 제안, 12월 현금 몫 상향한 수정 제안 (비구속적)"
+    as_of: "2026-12-03"
+Northern Star Resources:
+  type: 기업
+  country: 기타
+  aliases: [Northern Star, 노던스타]
+  ticker: "ASX:NST"
+  profile:
+    about: "호주 최대급 금 광산 회사."
+    business: "호주·북미에서 금광 운영"
+    edge: "서호주 칼굴리 지역 대형 금광"
+    owner: "호주증권거래소 상장사 (지분 분산)"
+    points:
+      - "Gold Fields의 첫 인수 제안을 2026-09 이사회가 거절했고, 12월 수정 제안을 받음"
+    as_of: "2026-12-03"
+Macquarie Capital:
+  type: 재무 자문사
+  country: 기타
+  aliases: [맥쿼리캐피탈]
+  profile:
+    about: "호주 Macquarie Group의 투자은행·자문 부문."
+    business: "M&A 자문, 자본시장, 인프라 등 원금 투자"
+    edge: "호주·인프라·자원 분야 거래 자문"
+    owner: "Macquarie Group 계열 (호주 상장사)"
+    as_of: "2026-12-03"
+Herbert Smith Freehills Kramer:
+  type: 법률 자문사
+  country: 기타
+  aliases: [Herbert Smith Freehills, HSF Kramer, HSF]
+  profile:
+    about: "영국·호주 기반 국제 로펌이 미국 로펌 Kramer Levin과 합쳐 만든 로펌."
+    business: "M&A, 분쟁, 금융 등 기업 법률 자문"
+    edge: "영국·호주·미국에 걸친 기업 거래 자문망"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-03"
+Webber Wentzel:
+  type: 법률 자문사
+  country: 기타
+  aliases: []
+  profile:
+    about: "남아프리카공화국의 대형 로펌."
+    business: "M&A, 금융, 분쟁 등 기업 법률 자문"
+    edge: "남아공 기업 거래 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-03"
+Linklaters:
+  type: 법률 자문사
+  country: 유럽
+  aliases: [Linklaters LLP, 링클레이터스]
+  profile:
+    about: "영국 런던에 본사를 둔 국제 로펌."
+    business: "M&A, 금융, 자본시장 등 기업 법률 자문"
+    edge: "영국계 대형 로펌의 크로스보더 거래 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-03"

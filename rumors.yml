@@ -4,6 +4,30 @@
 # - status: 미확인 / 사실로 확인 / 부인 / 소멸
 #   (사실로 확인되면 deal 에 딜 노트 id, 30일간 새 소식이 없으면 소멸)
 # - credibility: 낮음 / 중간  (공신력 높은 출처로 확인되면 소문이 아니라 딜 노트로 간다)
+- id: 2026-12-03-safran-theon-acquisition
+  first_seen: 2026-12-03
+  last_seen: 2026-12-03
+  title: "Safran, 야간투시 장비업체 Theon 인수 협상설"
+  claim: "프랑스 Safran이 야간투시 장비업체 Theon을 기업가치 약 40억 달러에 인수하는 협상을 하고 있다는 보도가 나왔다. 양사의 공식 발표는 확인되지 않았다."
+  companies: ["Safran", "Theon International"]
+  sources:
+    - {name: "WSJ (제목 기준)", url: "https://www.wsj.com/business/deals/safran-in-talks-to-buy-night-vision-system-maker-theon-c5ff8fb2", credibility: 중간}
+  why_watch: "사실이면 유럽 방산 수요 확대 속에 대형 항공·방산 기업이 광학·야간투시 장비 업체를 사들이는 거래가 된다."
+  status: 미확인
+  status_note: ""
+  deal: null
+- id: 2026-12-03-bnk-busan-kyongnam-bank-merger
+  first_seen: 2026-12-03
+  last_seen: 2026-12-03
+  title: "BNK금융, 부산·경남은행 통합 검토설"
+  claim: "BNK금융지주가 중복 운영 비효율을 이유로 자회사 부산은행과 경남은행의 통합을 검토하고 있다는 보도가 나왔다. 회사의 공식 결정은 확인되지 않았다."
+  companies: ["BNK금융지주", "부산은행", "경남은행"]
+  sources:
+    - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/12/02/2026120280222.html", credibility: 중간}
+  why_watch: "사실이면 한 금융지주 아래 두 지방은행을 합치는 첫 사례급 재편으로, 지역 반발(경남 정치권의 중단 요구 보도)이 변수다."
+  status: 미확인
+  status_note: ""
+  deal: null
 - id: 2026-12-02-us-government-nvidia-stake
   first_seen: 2026-12-02
   last_seen: 2026-12-02
@@ -42,13 +66,14 @@
   deal: null
 - id: 2026-12-01-spacex-tesla-merger
   first_seen: 2026-12-01
-  last_seen: 2026-12-02
+  last_seen: 2026-12-03
   title: "SpaceX·Tesla 합병 합의 임박설"
   claim: "SpaceX와 Tesla가 합병 합의에 가까워졌다는 보도가 나왔다. 양사의 공식 발표는 확인되지 않았다."
   companies: ["SpaceX", "Tesla"]
   sources:
     - {name: "WSJ (제목 기준)", url: "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e", credibility: 중간}
     - {name: "WSJ Markets (제목 기준)", url: "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e", credibility: 중간}
+    - {name: "조선비즈 (제목 기준)", url: "https://biz.chosun.com/stock/stock_general/2026/12/03/GZQTANRXGY3GKMDDHBSTEZJRGM/", credibility: 중간}
   why_watch: "사실이면 초대형 합병이자 같은 지배주주 아래 비상장사와 상장사를 합치는 이해상충·이사회 독립성 문제가 쟁점이 된다."
   status: 미확인
   status_note: ""

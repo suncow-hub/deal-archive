@@ -477,6 +477,32 @@
   related: [카브아웃 (사업부 매각)]
   memo: ""
 
+- id: scheme-of-arrangement
+  term: 스킴 오브 어레인지먼트
+  en: Scheme of Arrangement
+  category: 딜 구조
+  match: [스킴 오브 어레인지먼트, Scheme of Arrangement]
+  aliases: [scheme, 스킴]
+  short: 영국·호주 등에서 쓰는 인수 방식. 대상 회사 주주총회에서 정해진 비율 이상이 찬성하고 법원이 승인하면 모든 주주의 주식이 한꺼번에 넘어간다.
+  more: 공개매수처럼 주주 한 명 한 명이 응하기를 기다리지 않아도 돼 지분 100%를 확실하게 얻을 수 있다. 대신 대상 회사 이사회의 협조가 사실상 필요해서 우호적 인수에 주로 쓴다.
+  example: Gold Fields는 Northern Star 지분 100%를 이 방식으로 사겠다고 제안했다.
+  deal: 2026-09-28-gold-fields-northern-star-resources
+  related: []
+  memo: ""
+
+- id: asset-acquisition-accounting
+  term: 자산 인수 회계처리
+  en: Asset Acquisition (accounting)
+  category: 딜 구조
+  match: [자산 인수로 회계 처리, 자산 인수로 처리]
+  aliases: [asset acquisition]
+  short: 회사를 샀지만 사실상 신약 후보 하나처럼 자산 하나를 산 것으로 보고 회계 처리하는 방식. 미국 회계기준에서는 개발 중인 신약 가치가 영업권으로 남지 않고 바로 비용이 될 수 있다.
+  more: 바이오텍 인수에서 자주 나온다. 인수 금액 상당 부분이 인수한 분기에 한꺼번에 비용으로 잡혀 인수자의 그해 이익 전망이 크게 낮아지기도 한다.
+  example: J&J는 Ollin Biosciences 인수를 자산 인수로 처리한다고 밝히며 2026년 EPS 가이던스를 낮췄다.
+  deal: 2026-11-16-johnson-johnson-ollin-biosciences
+  related: []
+  memo: ""
+
 # ---------------- 자금 조달
 - id: acquisition-finance
   term: 인수금융
