@@ -1,0 +1,776 @@
+{
+  "meta": {
+    "run_at": "2026-12-03T02:12:00.268781+09:00",
+    "window_start": "2026-12-01T20:12:00.268781+09:00",
+    "sources": {
+      "환율": "1일 추가 (최신 2026-12-02)",
+      "OpenDART 상세": "6건 성공, 6건 실패",
+      "OpenDART": "16건",
+      "WSJ Markets": "1/61",
+      "WSJ U.S. Business": "5/85",
+      "PR Newswire M&A": "18/20",
+      "한경 증권": "2/50",
+      "인베스트조선": "6/50",
+      "연합뉴스 마켓+": "14/120",
+      "매일경제 증권": "10/50",
+      "조선비즈": "2/100",
+      "FT M&A": "0/25",
+      "CNBC Business": "0/30",
+      "WSJ World News": "8/71",
+      "WSJ Economy": "4/36",
+      "한경 경제": "4/50",
+      "한경 국제": "1/50"
+    },
+    "gemini_tries": 24,
+    "gemini_model": "gemini-3.6-flash",
+    "gemini": "일부 성공 (55/76건 채점, 나머지는 키워드 점수). 오류: ServerError",
+    "counts": {
+      "deal": 38,
+      "macro": 10,
+      "dropped": 28
+    }
+  },
+  "items": [
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(대한항공) [첨부정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000427",
+      "published": "2026-12-02T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "대한항공-아시아나 항공사 대형 합병 딜 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(아시아나항공) [첨부정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000406",
+      "published": "2026-12-02T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "아시아나항공-대한항공 초대형 항공 딜 정정 공시."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Merck KGaA, Darmstadt, Germany, Completes US$ 11.3 Billion Acquisition of Bio-Techne",
+      "link": "https://www.prnewswire.com/news-releases/merck-kgaa-darmstadt-germany-completes-us-11-3-billion-acquisition-of-bio-techne-302955673.html",
+      "published": "2026-12-03T01:10:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "독일 묵스 113억 달러 초대형 인수 완료."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "한화·DL·롯데·여천NCC 이사회 임박…내년 4월 여수 통합社 출범 목표",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/02/2026120280155.html",
+      "published": "2026-12-02T16:00:51+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "여수 석유화학 주요 대기업 합작 통합법인 출범 추진."
+    },
+    {
+      "source": "조선비즈",
+      "kind": "deal",
+      "title": "테슬라·스페이스X 합병 초읽기… 서학개미 전략은?",
+      "link": "https://biz.chosun.com/stock/stock_general/2026/12/03/GZQTANRXGY3GKMDDHBSTEZJRGM/",
+      "published": "2026-12-03T00:35:00+09:00",
+      "keywords": [
+        "합병"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "테슬라와 스페이스X 간의 초대형 글로벌 M&A 소식임."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Safran in Talks to Buy Night-Vision System Maker Theon at $4 Billion Valuation",
+      "link": "https://www.wsj.com/business/deals/safran-in-talks-to-buy-night-vision-system-maker-theon-c5ff8fb2?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-03T00:27:00+09:00",
+      "keywords": [
+        "to buy",
+        "in talks"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "Safran의 40억 달러 규모 기업 인수 협상."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Gold Fields Raises Cash Component in Bid for Northern Star Resources",
+      "link": "https://www.wsj.com/business/deals/gold-fields-raises-cash-component-in-bid-for-northern-star-resources-4b9ad234?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-02T18:08:00+09:00",
+      "keywords": [
+        "to buy",
+        "bid for",
+        "deal"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "252억 달러 규모 호주 광산기업 인수 제안 상향."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "AES Announces Completion of Acquisition by a Consortium Led by Global Infrastructure Partners and EQT",
+      "link": "https://www.prnewswire.com/news-releases/aes-announces-completion-of-acquisition-by-a-consortium-led-by-global-infrastructure-partners-and-eqt-302955551.html",
+      "published": "2026-12-02T23:35:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "GIP와 EQT 컨소시엄의 AES 사모펀드 인수 완료."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "BNK금융, 부산·경남은행 통합 검토…\"중복운영 비효율 개선\"",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/02/2026120280222.html",
+      "published": "2026-12-02T18:36:08+09:00",
+      "keywords": [
+        "인수",
+        "합병"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "BNK금융의 부산·경남은행 통합 검토 추진 소식."
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "Italian Regulator Approves Intesa’s Takeover of Monte dei Paschi With Conditions",
+      "link": "https://www.wsj.com/business/deals/italian-regulator-approves-intesas-takeover-of-monte-dei-paschi-with-conditions-63d4edb4?mod=rss_markets_main",
+      "published": "2026-12-02T18:45:00+09:00",
+      "keywords": [
+        "takeover",
+        "deal"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "이탈리아 은행 간 M&A 조건부 승인 뉴스."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Dangote Oil Refinery Would Mull International Listing After Nigeria IPO Raises $2 Billion",
+      "link": "https://www.wsj.com/business/energy-oil/dangote-oil-refinery-would-mull-international-listing-after-nigeria-ipo-raises-2-billion-5b9b1a11?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-02T20:45:00+09:00",
+      "keywords": [
+        "IPO",
+        "IPO"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "20억 달러 IPO 후 해외 상장 검토 소식."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "남성 화장품 '오브제' 운영사 어댑트, 프리IPO 추진…몸값 7000억 거론",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/02/2026120280025.html",
+      "published": "2026-12-02T09:38:31+09:00",
+      "keywords": [
+        "IPO",
+        "IPO",
+        "투자유치"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "어댑트의 7000억원 몸값 상당 프리IPO 1000억 추진."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Johnson & Johnson Lowers Full-Year Guidance to Account for Ollin Biosciences Acquisition",
+      "link": "https://www.wsj.com/health/pharma/johnson-johnson-lowers-full-year-guidance-to-account-for-ollin-biosciences-acquisition-0464d815?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-02T07:15:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "인수에 따른 존슨앤드존슨 실적 전망 하향."
+    },
+    {
+      "source": "조선비즈",
+      "kind": "deal",
+      "title": "지인에 M&A 정보 알려줘 200억대 부당이득",
+      "link": "https://biz.chosun.com/stock/stock_general/2026/12/03/MU4GIODDHA4GCODDGIYTSOLBME/",
+      "published": "2026-12-03T00:32:00+09:00",
+      "keywords": [
+        "인수",
+        "사모펀드",
+        "PEF",
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "코스닥 상장사 M&A 과정의 미공개정보 이용 불공정거래 사례임."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(오르비텍) 주요사항보고서(영업양도결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000211",
+      "published": "2026-12-02T00:00:00+09:00",
+      "keywords": [
+        "영업양도결정"
+      ],
+      "dart_details": {
+        "corp_name": "오르비텍",
+        "bddd": "2026년 12월 02일",
+        "od_a_at_t": "2",
+        "adt_a_atn": "참석",
+        "ftc_stt_atn": "미해당",
+        "ast_cmp_all": "232,402,811,671",
+        "ast_rt": "13.49",
+        "sl_cmp_all": "57,908,501",
+        "sl_rt": "38.43",
+        "dlptn_cmpnm": "(주)에이엑스 에어로스페이스",
+        "dlptn_cpt": "50,000,000",
+        "dlptn_mbsn": "항공 우주선 및 보조장치 제조",
+        "dlptn_hoadd": "경상남도 창원시 성산구 공단로 148, 3층",
+        "exevl_atn": "예",
+        "exevl_bs_rs": "자본시장과 금융투자업에 관한 법률 제165조의4 제1항 제2호 및 제2항, 동법 시행령 제176조의6 제4항에 의한 적정성 평가 ",
+        "exevl_intn": "회계법인 베율",
+        "exevl_pd": "2026년 11월 23일 ~ 2026년 12월 02일",
+        "exevl_op": "회계법인 베율(이하 \"본 평가인\")은 코스닥시장 상장법인 주식회사 오르비텍(이하 \"회사\" 또는 \"양도인\")과 체결한 용역계약에 따라, 회사가 영위하는 사업 중 항공사업부(항공기 정밀부품 사업 부문, 이하 \"평가대상 사업부\")를 주식회사 에이엑스에어로스페이스(이하 \"양수인\")에게 양도하는 거래와 관련하여 2026년 9월 30일(이하 \"평가기준일\")을 기준으로 양도가액의 적정성을 평가하는 업무를 수행하였습니다.\n본 평가인은 평가대상 사업부의 자산 및 영업의 특성, 거래의 특성 등을 종합적으로 고려하여 이익기준 평가접근법, 자산기준 평가접근법, 시장기준 평가접근법 중 적합한 평가방법을 적용하였으며, 그 평가결과의 범위 내에 양\n도가액이 포함되는 경우 해당 양도가액이 중요성의 관점에서 부적정하다고 판단할 만한 근거가 없는 것으로 봅니다.\n본 의견서는 항공사업부 영업양도에 관한 주요사항보고서의 첨부서류로 작성되었습니다. 본 의견서에 명시된 이용자와 용도에 한하여 사용할 수 있으며, 본 평가인은 다른 용도로 사용하여 발생한 손해에 대하여 책임을 지지 않습니다.\n본 평가인은 평가업무를 수행함에 있어 한국공인회계사회가 제정한 \"자본시장법에 따른 외부평가업무 수행기준(2024.11)\"을 준수하였습니다. 또한 본 평가인은 회계법인 베율의 \"자본시장법에 따른 외부평가업무 품질관리규정\"을 준수하였으며 공인회계사윤리기준의 공정 강령 요구사항을 포함한 관련 윤리적 요구사항을 준수하였습니다.\n본 평가인은 평가대상 사업부의 가치 평가를 위하여 이익기준 평가접근법 중 현금흐름할인법(DCF: DiscountedCash Flow Method)을 적용하였습니다. 본 의견서에 기술된 본 평가인의 분석에 기초한 결과, 평가기준일 현재평가대상 사업부의 평가액은 11,293백만원에서 18,477백만원의 범위로 산출되었습니다. 양도가액(양수도대금)14,729백만원은 상기 평가금액 범위 내에 있으므로, 중요성의 관점에서 부적정하다고 판단할 만한 근거가 발견되지 아니하였습니다.",
+        "gmtsck_spd_atn": "예",
+        "gmtsck_prd": "2027년 03월 31일",
+        "aprskh_plnprc": "3,248",
+        "aprskh_pym_plpd_mth": "(1) 주식매수대금의 지급예정시기: 주식매수청구기간 종료일로부터 1개월 이내에 지급할 예정입니다.\n(2) 주식매수대금의 지급방법\n① 명부주주: 주주의 신고계좌로 이체\n② 실질주주: 해당 거래 증권회사 본인계좌로 이체",
+        "aprskh_lmt": "(1) 본건 영업양도 계약 체결 승인을 위한 주주총회에서 영업양도에 대한 승인이 부결되면 주식매수청구권도 소멸되며, 영업양도계약도 효력이 발생하지 않게 됩니다.\n\n(2) 주식매수청구권이 부여된 주주가 주식매수청구권 행사이전에 해당 주식을 매각하는 경우 주식매수청구권이 상실되며 해당 주식을 재취득하더라도 주식매수청구권은 부여되지 않습니다.\n\n(3) 주식매수청구권을 행사한 이후에는 이를 취소할 수 없으며, 사전에 서면으로 영업양도의 이사회 결의에 반대하는 의사를 통지한 주주가 주주총회에서 영업양도에 찬성한경우에는 주식매수청구권을 행사할수 없습니다.",
+        "aprskh_ctref": "해당사항 없음.",
+        "popt_ctr_atn": "아니오",
+        "popt_ctr_cn": "해당사항 없음.",
+        "trf_bsn": "항공사업부문",
+        "trf_bsn_mc": "당사가 영위하는 항공사업부문의 자산, 부채, 계약, 인력 등 영업일체",
+        "trf_prc": "33,000,000,000",
+        "ast_trf_bsn": "31,347,401,341",
+        "sl_trf_bsn": "22,256,060",
+        "trf_pp": "핵심사업 경쟁력 강화 및 신규사업 기회 창출 기반 확보",
+        "trf_af": "양도에 따른 재무구조 개선 및 사업 효율화 기대",
+        "trf_prd_ctr_cnsd": "2026년 12월 02일",
+        "trf_prd_trf_std": "2027년 03월 31일",
+        "trf_pym": "(1) 지급형태\n본건 거래에 따른 양도가액은 33,000,000,000원입니다. 이 중 승계부채 18,270,808,238원을 제외한 실제 지급 대상 양수도대금은 14,729,191,762원입니다.\n(2) 지급일정\n양수인은 양도인에게 계약체결일에 계약금 1,500백만원을 지급하며, 거래종결일(2027년 3월 31일)에 나머지 양수도대금을 지급합니다.\n\n(3) 양수도대금의 조정\n최종 양수도대금은 본건 영업 양수도계약에 따른 양수도대금 조정절차에 따라 거래종결시점의 순자산의 변동 등을 반영하여 조정될 수 있습니다.\n\n(4) 상기 양수가액 및 대금지급일정은 향후 거래 진행 상황에 따라 변동될 수 있습니다."
+      },
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "코스닥 상장사 오르비텍의 영업양도 결정 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(성호전자) 주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000340",
+      "published": "2026-12-01T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details": {
+        "corp_name": "성호전자",
+        "bddd": "2026년 12월 01일",
+        "od_a_at_t": "1",
+        "od_a_at_b": "0",
+        "adt_a_atn": "참석",
+        "rs_sm_atn": "아니오",
+        "ex_sm_r": "본 합병은 합병신주를 발행하지 않는 무증자합병 방식으로 진행하므로,본 합병의 과정에서는 증권신고서 제출이 필요한 증권의 모집이나 매출이 이루어지지 않습니다.",
+        "exevl_atn": "미해당",
+        "exevl_bs_rs": "자본시장과 금융투자업에 관한 법률 제165조의4 및 동법 시행령 제176조의5 제8항 제2호 나목 단서에 의거하여, 다른 회사의 발행 주식 총수를 소유하고 있는 회사가 그 다른 회사를 합병하면서 신주를 발행하지 않는 경우에는 합병가액의 적정성에 대한 외부평가기관의 평가를 받을 의무가 없는 바, 본 합병은 이에 해당하므로 위 규정에 따라 외부평가기관의 평가를 거치지 아니하였습니다.",
+        "bdlst_atn": "해당사항없음",
+        "otcpr_bdlst_sf_atn": "해당사항없음",
+        "popt_ctr_atn": "아니오",
+        "mg_mth": "성호전자(주)가 (주)디이에스홀딩스를 흡수합병-존속회사: 성호전자(주)-소멸회사: (주)디이에스홀딩스",
+        "mg_stn": "소규모합병",
+        "mg_pp": "존속회사가 소멸회사를 통합함으로써 시너지 창출, 사업 경쟁력 강화 및 경영 효율성 제고를 하고자 합니다. 또한 지배구조 단순화를 통해 합병 후 존속회사의 지속적인 성장과 그에 따른 주주가치 극대화를 실현하고자 합니다.",
+        "mg_rt": "성호전자(주) : (주)디이에스홀딩스 = 1.0000000 : 0.0000000(무증자 합병)",
+        "mg_rt_bs": "존속회사인 성호전자(주)는 소멸회사인 (주)디이에스홀딩스의 발행주식 100%를 소유하고 있으며, 본 합병은 성호전자(주)가 (주)디이에스홀딩스의 주식에 대해 신주를 발행하지 않는 무증자 방식이므로 합병비율은 1.0000000 : 0.0000000 으로 산출하였습니다.",
+        "mgptncmp_cmpnm": "(주)디이에스홀딩스 (DES Holdings Co., Ltd.)",
+        "mgptncmp_mbsn": "반도체 냉각기(칠러) 제조 및 판매",
+        "mgptncmp_rl_cmpn": "자회사",
+        "rbsnfdtl_tast": "20,000,611,399",
+        "rbsnfdtl_tdbt": "7,829,600",
+        "rbsnfdtl_teqt": "19,992,781,799",
+        "rbsnfdtl_cpt": "500,000,000",
+        "rbsnfdtl_sl": "0",
+        "rbsnfdtl_nic": "-7,218,201",
+        "eadtat_intn": "미해당",
+        "eadtat_op": "미해당",
+        "nmgcmp_rlst_atn": "해당사항없음",
+        "mgsc_mgctrd": "2026년 12월 07일",
+        "mgsc_shddstd": "2026년 12월 16일",
+        "mgsc_mgop_rcpd_bgd": "2026년 12월 16일",
+        "mgsc_mgop_rcpd_edd": "2026년 12월 30일",
+        "mgsc_cdobprpd_bgd": "2026년 12월 31일",
+        "mgsc_cdobprpd_edd": "2027년 02월 01일",
+        "mgsc_mgdt": "2027년 02월 02일",
+        "mgsc_ergmd": "2027년 02월 02일",
+        "mgsc_mgrgsprd": "2027년 02월 02일"
+      },
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "상장사 성호전자의 회사합병결정 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(HLB바이오스텝) [첨부정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000265",
+      "published": "2026-12-01T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "HLB바이오스텝의 회사합병결정 정정 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(젬백스) [기재정정]주요사항보고서(영업양도결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000085",
+      "published": "2026-12-01T00:00:00+09:00",
+      "keywords": [
+        "영업양도결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261202100400002",
+      "published": "2026-12-02T12:22:00+09:00",
+      "keywords": [
+        "인수",
+        "합병",
+        "사모펀드",
+        "PEF",
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "미공개 M&A 정보로 200억대 이득 혐의…상장사·PEF 임원 적발",
+      "link": "https://www.yna.co.kr/view/AKR20261202082800002",
+      "published": "2026-12-02T11:00:00+09:00",
+      "keywords": [
+        "인수",
+        "합병",
+        "사모펀드",
+        "PEF",
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+      "link": "https://www.mk.co.kr/news/stock/12224233",
+      "published": "2026-12-02T17:36:30+09:00",
+      "keywords": [
+        "인수",
+        "합병",
+        "사모펀드",
+        "PEF",
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "퀀텀레일 \"앤로보틱스 주식 50억원어치 취득…지분율 6.9%\"",
+      "link": "https://www.yna.co.kr/view/AKR20261202164700008",
+      "published": "2026-12-02T17:17:50+09:00",
+      "keywords": [
+        "지분",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "파인디앤씨, 50억원 유상증자…파인엠텍에 제3자배정",
+      "link": "https://www.yna.co.kr/view/AKR20261202093500008",
+      "published": "2026-12-02T11:32:28+09:00",
+      "keywords": [
+        "유상증자",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "한국형 베어허그 제도 도입 논쟁 살펴보니…“공시 의무화하되 M&A 위축 부작용 줄여야”",
+      "link": "https://www.mk.co.kr/news/stock/12224091",
+      "published": "2026-12-02T16:21:49+09:00",
+      "keywords": [
+        "인수",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "미공개 M&A 정보로 단 한명이 100억 부당이득 보기도…코스닥 상장사·PEF 운용사 임원 11명 적발",
+      "link": "https://www.mk.co.kr/news/stock/12223860",
+      "published": "2026-12-02T13:51:12+09:00",
+      "keywords": [
+        "PEF",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "민주 경남도당 \"BNK금융, 경남·부산은행 합병 논의 중단해야\"",
+      "link": "https://www.yna.co.kr/view/AKR20261202156000052",
+      "published": "2026-12-02T16:45:20+09:00",
+      "keywords": [
+        "합병"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "가상자산 거래소 지분 제한…\"기업 연좌제\" \"재산권 제한 가능\"",
+      "link": "https://www.yna.co.kr/view/AKR20261202127900002",
+      "published": "2026-12-02T15:04:41+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "김동선, 한화M&S 2차 공개매수 205만주 매수…지분율 35%로 상승",
+      "link": "https://www.yna.co.kr/view/AKR20261202127500030",
+      "published": "2026-12-02T15:03:40+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "[IPO챗] 마더스제약 \"전문의약품 넘어 일반약·신약 사업 확대\"",
+      "link": "https://www.yna.co.kr/view/AKR20261202125900008",
+      "published": "2026-12-02T14:54:33+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "미래에셋운용 \"美3개지수액티브 상장 첫날 180억 개인순매수\"",
+      "link": "https://www.yna.co.kr/view/AKR20261202056200008",
+      "published": "2026-12-02T10:00:22+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "흥국증권 \"내년 신규 상장 80개 기업…공모 규모 7.6조원 전망\"",
+      "link": "https://www.yna.co.kr/view/AKR20261202028200008",
+      "published": "2026-12-02T08:14:00+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "[코스피·코스닥 전 거래일(1일) 주요공시]",
+      "link": "https://www.yna.co.kr/view/AKR20261201183200008",
+      "published": "2026-12-02T06:05:01+09:00",
+      "keywords": [
+        "유상증자"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "첫 투자 금액은 114달러…1600억달러로 불린 버핏",
+      "link": "https://www.mk.co.kr/news/stock/12224254",
+      "published": "2026-12-02T17:37:49+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "주가누르기 방지법의 역설…\"지주 자회사 저평가 우려\"",
+      "link": "https://www.mk.co.kr/news/stock/12224221",
+      "published": "2026-12-02T17:34:49+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "저PBR 기업공개 1개월 … 개선계획 공시는 전무",
+      "link": "https://www.mk.co.kr/news/stock/12224218",
+      "published": "2026-12-02T17:34:47+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "저PBR 기업공개 한달 지났는데…개선계획 공시는 전무",
+      "link": "https://www.mk.co.kr/news/stock/12223858",
+      "published": "2026-12-02T13:50:30+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "“인버스 탄 개미들 어쩌나”…증시 반등전 외인은 이미 레버리지 샀다는데",
+      "link": "https://www.mk.co.kr/news/stock/12223818",
+      "published": "2026-12-02T11:33:14+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "주가 누르기 방지법이 주가 누를 판…“지주 자회사 주가 저평가 우려”",
+      "link": "https://www.mk.co.kr/news/stock/12223756",
+      "published": "2026-12-02T11:01:55+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "찬바람 부는 PEF 회수 시장…올해 매각 한 건도 못한 곳 즐비",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/01/2026120180212.html",
+      "published": "2026-12-02T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "매각",
+        "합병",
+        "경영권",
+        "사모펀드"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "국내 PEF 운용사들의 경영권 매각 회수 시장 침체 분석."
+    },
+    {
+      "source": "한경 증권",
+      "kind": "macro",
+      "title": "'주가 누르기 방지법' 국회 통과…PBR 0.8배 미만 상장사 겨냥",
+      "link": "https://www.hankyung.com/article/2026120257737",
+      "published": "2026-12-02T21:45:40+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "저PBR 상장사 target 주가 누르기 방지법 통과 뉴스."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "GS·HDC 등 주가누르기방지법 사정권…곳간 빈 지주사, 자회사 배당 압박 수순",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/01/2026120180147.html",
+      "published": "2026-12-02T07:00:00+09:00",
+      "keywords": [
+        "지분",
+        "상장"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "주가누르기방지법 본회의 통과가 주요 지주사에 미칠 영향."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "ECB’s Lane Says Financial Tightening May Ease Need For Rate Rises",
+      "link": "https://www.wsj.com/economy/global/ecbs-lane-says-financial-tightening-may-ease-need-for-rate-rises-7772bf4b?mod=rss_socialeconomyfeed",
+      "published": "2026-12-03T00:51:00+09:00",
+      "keywords": [
+        "interest rate",
+        "inflation",
+        "central bank",
+        "yields"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "유로존 통화정책 및 금리 인하 관련 거시경제 뉴스임."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "South Korea’s Inflation Eases in November",
+      "link": "https://www.wsj.com/economy/south-koreas-inflation-eases-in-november-fa517104?mod=rss_socialeconomyfeed",
+      "published": "2026-12-02T08:32:00+09:00",
+      "keywords": [
+        "inflation"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "한국의 물가 지표 및 거시경제 상황을 나타내는 뉴스임."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "월가 \"美 침체 온다\"…내년 금리인하 베팅",
+      "link": "https://www.hankyung.com/article/2026120253941",
+      "published": "2026-12-02T18:30:32+09:00",
+      "keywords": [
+        "금리"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국 경기후퇴 우려 및 기준금리 인하 전망 거시 뉴스임."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "코스닥 '하반기 50곳 퇴출' 장담하더니…올해 시총 상폐 한 자릿수, 내년엔 '0'",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/01/2026120180213.html",
+      "published": "2026-12-02T07:00:00+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "코스닥 상장폐지 규정 개정 및 퇴출 유예 현황 분석."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Eurozone Jobless Rate Hits 6.6%, Adding to Signs of Economic Strain",
+      "link": "https://www.wsj.com/economy/jobs/eurozone-unemployment-rises-unexpectedly-aa28b5a6?mod=rss_socialeconomyfeed",
+      "published": "2026-12-02T20:45:00+09:00",
+      "keywords": [
+        "interest rate"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "유로존 실업률 상승 등 글로벌 거시경제 지표 관련 기사임."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "채소·과일값 떨어지자…지난달 소비자물가 2.7%",
+      "link": "https://www.hankyung.com/article/202612023648i",
+      "published": "2026-12-02T22:34:41+09:00",
+      "keywords": [
+        "물가"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "국내 소비자물가 지표 발표 관련 단순 거시경제 기사임."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "예금 경쟁에…5대 은행 예대금리차 4년來 최소",
+      "link": "https://www.hankyung.com/article/2026120254141",
+      "published": "2026-12-02T17:36:41+09:00",
+      "keywords": [
+        "금리"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "국내 은행권 예대금리차 축소 관련 금융시장 뉴스임."
+    }
+  ]
+}
