@@ -503,6 +503,19 @@
   related: []
   memo: ""
 
+- id: reverse-termination-fee
+  term: 역위약금
+  en: Reverse Termination Fee
+  category: 딜 구조
+  match: [역위약금, Reverse Termination Fee]
+  aliases: [역 위약금, reverse break fee]
+  short: 계약이 깨졌을 때 파는 쪽이 아니라 사는 쪽(인수자)이 대상 회사에 물어 주는 돈. 주로 규제 승인을 못 받거나 자금을 못 구했을 때 낸다.
+  more: 대상 회사는 인수 계약을 맺는 동안 다른 인수자를 찾지 못하고 경영도 묶인다. 인수자 사정으로 거래가 무산되면 이 손해를 메워 주려고 정해 두는 금액이다. 반대로 대상 회사가 더 좋은 제안을 받아 계약을 깨면 대상 회사가 위약금을 낸다.
+  example: Apollo 펀드·CPP Investments의 Capital Power 인수에서 인수자 측 역위약금은 5.76억 캐나다달러, 회사 측 위약금은 4.06억 캐나다달러로 정해졌다.
+  deal: 2026-12-03-apollo-cpp-investments-capital-power
+  related: []
+  memo: ""
+
 # ---------------- 자금 조달
 - id: acquisition-finance
   term: 인수금융
@@ -719,6 +732,19 @@
   example: AWS는 새로 지은 데이터센터 지분 75%를 BXDC에 넘기고 전체를 최장 32년까지 빌려 쓰기로 했다.
   deal: 2026-11-16-blackstone-digital-infrastructure-trust-aws-data-centers
   related: [캡레이트]
+  memo: ""
+
+- id: convertible-preferred
+  term: 전환우선주
+  en: Convertible Preferred Stock
+  category: 자금 조달
+  match: [전환우선주, Convertible Preferred]
+  aliases: [전환 우선주]
+  short: 보통주보다 배당을 먼저 받고, 정해진 가격에 보통주로 바꿀 수 있는 권리가 붙은 주식.
+  more: 회사는 빚을 늘리지 않고 큰 돈을 조달할 수 있고, 보통주 신주를 바로 찍지 않아 기존 주주 지분이 곧바로 줄지 않는다. 투자자는 정해진 배당을 받다가 주가가 전환가보다 오르면 보통주로 바꿔 이익을 얻는다.
+  example: Core & Main은 Harrington 인수 자금 일부를 CD&R의 전환우선주 7.5억 달러(연 7% 배당, 전환가 52달러)로 마련했다.
+  deal: 2026-12-03-core-main-harrington-process-solutions
+  related: []
   memo: ""
 
 # ---------------- 참여자·전략
@@ -1037,6 +1063,32 @@
   example: 유진투자증권의 다올투자증권 경영권 인수는 금융당국의 대주주 변경승인을 거쳐야 끝난다.
   deal: 2026-12-01-eugene-investment-securities-daol-investment-securities
   related: []
+  memo: ""
+
+- id: mandatory-tender-offer
+  term: 의무공개매수
+  en: Mandatory Tender Offer
+  category: 공시·규제
+  match: [의무공개매수, 의무 공개매수, Mandatory Tender Offer]
+  aliases: [mandatory offer]
+  short: 한 주주가 회사 지분을 법이 정한 선 이상 갖게 되면, 나머지 주주들의 주식도 같은 조건으로 사 주겠다고 공개 제안해야 하는 제도.
+  more: 대주주 지분만 비싸게 사고 일반 주주는 소외되는 일을 막기 위한 규칙이다. 유럽 여러 나라에서 쓰인다.
+  example: Safran은 Theon 지분 70.1%를 산 뒤 나머지 지분 전체에 의무 현금 공개매수를 하게 된다.
+  deal: 2026-12-03-safran-theon
+  related: [공개매수, 화이트워시 (의무공개매수 면제)]
+  memo: ""
+
+- id: secondary-listing
+  term: 2차 상장
+  en: Secondary Listing
+  category: 공시·규제
+  match: [2차 상장, Secondary Listing]
+  aliases: [이중상장, 추가 상장]
+  short: 이미 한 나라 증시에 상장된 회사가 다른 나라(또는 다른) 거래소에도 주식을 추가로 상장하는 것.
+  more: 원래 상장한 곳이 주된 거래소(1차)로 남고, 새 거래소에서도 투자자가 주식을 사고팔 수 있게 된다. 주식을 대가로 해외 회사를 인수할 때, 상대 회사 주주들이 받은 주식을 익숙한 자국 증시에서 거래할 수 있게 하려고 자주 쓴다.
+  example: Gold Fields는 Northern Star 주주에게 자사 주식을 주는 인수 제안을 하면서 호주 증시 2차 상장을 추진한다고 밝혔다.
+  deal: 2026-09-28-gold-fields-northern-star-resources
+  related: [IPO (기업공개)]
   memo: ""
 
 # ---------------- 거시경제

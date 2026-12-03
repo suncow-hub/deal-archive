@@ -45,3 +45,4 @@
 ## 관련 딜·뉴스
 - [Vistra, Quantum Capital로부터 Cogentrix Energy 인수 완료 (순매입가 약 40억 달러)](../2026/2026-01-05-vistra-cogentrix-energy.md) — 미국 전력 자산을 대형 자본이 사들인 거래
 - [Thrive Holdings, ADT를 지분가치 76억 달러(EV 153억 달러)에 인수해 비상장화](../2026/2026-10-29-thrive-holdings-adt.md) — 상장사를 비상장화하는 대형 거래, Goldman Sachs가 자문사로 함께 등장
+- [Apollo 펀드·CPP Investments, 캐나다 발전사 Capital Power를 주당 85캐나다달러 현금(지분가치 약 140억·EV 약 210억 캐나다달러)에 인수해 비상장화](../2026/2026-12-03-apollo-cpp-investments-capital-power.md) — PE·연기금의 또 다른 상장 발전사 비상장화

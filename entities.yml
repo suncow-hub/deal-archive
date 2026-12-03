@@ -3614,3 +3614,309 @@ Linklaters:
     edge: "영국계 대형 로펌의 크로스보더 거래 자문"
     owner: "파트너십 (로펌)"
     as_of: "2026-12-03"
+Capital Power:
+  type: 기업
+  country: 기타
+  aliases: [Capital Power Corporation, 캐피털파워]
+  ticker: "TSX:CPX"
+  profile:
+    about: "캐나다 앨버타주 에드먼턴에 본사를 둔 발전 회사."
+    business: "캐나다·미국에서 가스 발전소와 재생에너지 발전소를 운영하며 전기를 판매"
+    edge: "북미 여러 지역에 걸친 발전 자산 포트폴리오"
+    owner: "토론토증권거래소 상장사 (지분 분산). Apollo 펀드·CPP Investments가 비상장화 인수 계약 (2026-12)"
+    points:
+      - "2025년 말 Apollo와 미국 가스발전 자산 공동 투자 MOU를 맺은 뒤, 2026-12 회사 전체가 Apollo·CPP Investments에 인수 계약"
+    as_of: "2026-12-04"
+CPP Investments:
+  type: PE·VC
+  country: 기타
+  aliases: [CPPIB, Canada Pension Plan Investment Board, 캐나다연금투자위원회]
+  profile:
+    about: "캐나다 국민연금(CPP) 기금을 운용하는 공적 연기금 운용기관."
+    business: "상장주식, 사모펀드, 인프라, 부동산, 채권 등 전 세계 자산에 투자"
+    edge: "장기 자금을 바탕으로 한 대형 인프라·PE 직접 투자"
+    owner: "캐나다 연방·주정부가 법으로 설립한 독립 운용기관"
+    as_of: "2026-12-04"
+OMERS:
+  type: PE·VC
+  country: 기타
+  aliases: [Ontario Municipal Employees Retirement System]
+  profile:
+    about: "캐나다 온타리오주 공무원 연금 운용기관."
+    business: "인프라, 사모펀드, 부동산, 상장주식 등에 투자"
+    edge: "인프라 직접 투자 경험"
+    owner: "온타리오주 지방 공무원 연금 제도"
+    as_of: "2026-12-04"
+Temasek:
+  type: PE·VC
+  country: 싱가포르
+  aliases: [Temasek Holdings, 테마섹]
+  profile:
+    about: "싱가포르 정부가 소유한 투자회사."
+    business: "금융, 통신, 운송, 생명과학 등 전 세계 기업 지분에 장기 투자"
+    edge: "국부 자금 기반의 장기 투자"
+    owner: "싱가포르 재무부 100% 소유"
+    as_of: "2026-12-04"
+Hershey:
+  type: 기업
+  country: 미국
+  aliases: [The Hershey Company, 허쉬, 허시]
+  ticker: "NYSE:HSY"
+  profile:
+    about: "미국 최대 초콜릿·과자 회사 중 하나."
+    business: "초콜릿·사탕(Hershey's, Reese's 등)과 짭짤한 간식(SkinnyPop, Dot's Pretzels 등)"
+    edge: "북미 초콜릿 시장의 강한 브랜드와 유통망"
+    owner: "뉴욕증권거래소 상장사. Hershey Trust가 의결권 과반을 지배"
+    points:
+      - "짭짤한 간식·건강 간식 브랜드 인수로 초콜릿 의존도를 낮춰 옴. 2026-12 단백질바 BUILT 인수 계약"
+    as_of: "2026-12-04"
+BUILT Brands:
+  type: 기업
+  country: 미국
+  aliases: [BUILT, 빌트]
+  profile:
+    about: "미국 유타주의 단백질바·단백질 간식 브랜드 회사 (2018년 설립)."
+    business: "고단백 바·퍼프 등 건강 간식"
+    edge: "측정 채널 기준 미국 2위 단백질바 브랜드 (회사 발표)"
+    owner: "비상장사. 2026-12 Hershey가 인수 계약"
+    as_of: "2026-12-04"
+Core & Main:
+  type: 기업
+  country: 미국
+  aliases: [Core & Main Inc., 코어앤메인]
+  ticker: "NYSE:CNM"
+  profile:
+    about: "미국 미주리주 세인트루이스에 본사를 둔 수도·하수 인프라 자재 유통사."
+    business: "상하수도 배관·밸브·소화전·계량기 등 자재 유통"
+    edge: "미국 전역 지점망을 바탕으로 한 지자체·건설사 대상 유통"
+    owner: "뉴욕증권거래소 상장사"
+    points:
+      - "2026-12 Harrington Process Solutions 인수 자금 일부를 CD&R의 전환우선주로 조달"
+    as_of: "2026-12-04"
+Harrington Process Solutions:
+  type: 기업
+  country: 미국
+  aliases: [Harrington]
+  profile:
+    about: "미국 캘리포니아주 치노에 본사를 둔 산업용 배관·유체 제어 장비 유통사 (1959년 설립)."
+    business: "공정 산업용 배관, 밸브, 펌프 등 유체 처리 장비 유통"
+    edge: "산업 공정용 특수 배관 유통"
+    owner: "Bain Capital 소유. 2026-12 Core & Main이 인수 계약"
+    as_of: "2026-12-04"
+Bain Capital:
+  type: PE·VC
+  country: 미국
+  aliases: [베인캐피탈, Bain Capital Private Equity]
+  profile:
+    about: "미국 보스턴에 본사를 둔 대형 사모투자 운용사."
+    business: "바이아웃, 크레딧, 벤처, 부동산 등 대체투자"
+    edge: "미국·아시아에 걸친 바이아웃 투자 경험"
+    owner: "비상장 파트너십"
+    as_of: "2026-12-04"
+Safran:
+  type: 기업
+  country: 유럽
+  aliases: [사프란, Safran SA]
+  ticker: "EURONEXT:SAF"
+  profile:
+    about: "프랑스의 항공기 엔진·항공 부품·방산 전자 기업."
+    business: "민항기 엔진(CFM 합작), 항공기 장비, 방산 광학·항법 장비"
+    edge: "민항기 엔진 분야의 세계적 점유율"
+    owner: "유로넥스트 파리 상장사. 프랑스 정부가 주요 주주"
+    points:
+      - "2026-12 야간투시 장비업체 Theon 지분 70.1% 인수 계약 후 잔여 지분 공개매수 예정"
+    as_of: "2026-12-04"
+Theon International:
+  type: 기업
+  country: 유럽
+  aliases: [Theon, THEON, 테온]
+  profile:
+    about: "그리스계 야간투시·열상 광학 장비 회사 (암스테르담 상장)."
+    business: "군용 야간투시경, 열상 조준경, 드론용 광학 장비"
+    edge: "유럽 군용 야간투시 장비 공급 실적"
+    owner: "창업자 측 Venetus(59.6%)와 CHRE Investments(10.5%)가 70.1% 보유. 2026-12 Safran에 매각 계약"
+    points:
+      - "2026-06 Safran과 드론용 광학 장비 합작 발표 후 2026-12 Safran이 인수 계약"
+    as_of: "2026-12-04"
+Venetus:
+  type: 기업
+  country: 유럽
+  aliases: [Venetus Limited]
+  profile:
+    about: "Theon International 창업자 측 지분을 보유한 지주회사."
+    business: "Theon 지분 보유"
+    edge: "Theon 최대주주 (59.6%)"
+    as_of: "2026-12-04"
+CHRE Investments:
+  type: 기업
+  country: 유럽
+  aliases: []
+  profile:
+    about: "Theon International 지분 10.5%를 보유했던 투자회사."
+    business: "지분 투자"
+    edge: "Theon 2대 주주급 지분 보유"
+    as_of: "2026-12-04"
+STMicroelectronics:
+  type: 기업
+  country: 유럽
+  aliases: [ST, ST마이크로, ST마이크로일렉트로닉스]
+  ticker: "NYSE:STM"
+  profile:
+    about: "스위스 제네바에 본사를 둔 유럽 대형 반도체 회사."
+    business: "자동차·산업용 전력 반도체, 마이크로컨트롤러, 센서, 아날로그 칩"
+    edge: "자동차·산업용 반도체와 자체 생산 공장"
+    owner: "파리·밀라노·뉴욕 상장사. 프랑스·이탈리아 정부가 지주회사를 통해 주요 주주"
+    points:
+      - "2026-12 포르투갈 포토닉스 설계사 PICadvanced 인수로 AI 데이터센터용 광 부품 역량 확대"
+    as_of: "2026-12-04"
+PICadvanced:
+  type: 기업
+  country: 유럽
+  aliases: [PIC advanced]
+  profile:
+    about: "포르투갈 아베이루의 포토닉스 설계 전문 회사 (2014년 설립)."
+    business: "광·전자 집적회로 설계, 광 패키징, 검증·시험, 시제품 제작"
+    edge: "광 집적회로 설계와 광 실험실 역량"
+    owner: "비상장사. 2026-12 STMicroelectronics가 인수 계약"
+    as_of: "2026-12-04"
+Elliott Management:
+  type: PE·VC
+  country: 미국
+  aliases: [Elliott, Elliott Investment Management, 엘리엇]
+  profile:
+    about: "미국의 대형 행동주의 헤지펀드."
+    business: "상장사 지분을 사서 경영 개선·매각·지배구조 변화를 요구하는 행동주의 투자 등"
+    edge: "대형 상장사를 상대로 한 공개 캠페인 경험"
+    owner: "비상장 운용사"
+    points:
+      - "Northern Star 지분 6% 이상 보유, Gold Fields 인수 제안에 협상하라고 압박 (2026-12, 보도 기준)"
+    as_of: "2026-12-04"
+SMBC:
+  type: 재무 자문사
+  country: 일본
+  aliases: [Sumitomo Mitsui Banking Corporation, 미쓰이스미토모은행, SMBC Nikko]
+  profile:
+    about: "일본 3대 은행 중 하나인 미쓰이스미토모은행."
+    business: "기업 대출, 인수금융, 투자은행 업무"
+    edge: "일본계 은행의 대형 인수금융 공급력"
+    owner: "Sumitomo Mitsui Financial Group 자회사"
+    as_of: "2026-12-04"
+Solomon Partners:
+  type: 재무 자문사
+  country: 미국
+  aliases: []
+  profile:
+    about: "미국 뉴욕 기반 독립계 투자은행 (부티크)."
+    business: "M&A·자본조달 자문"
+    edge: "중견 거래 중심의 업종별 자문"
+    as_of: "2026-12-04"
+Houlihan Lokey:
+  type: 재무 자문사
+  country: 미국
+  aliases: [훌리한로키]
+  ticker: "NYSE:HLI"
+  profile:
+    about: "미국 독립계 투자은행."
+    business: "M&A 자문, 구조조정 자문, 가치평가"
+    edge: "중견 M&A와 구조조정 자문 거래 건수"
+    owner: "뉴욕증권거래소 상장사"
+    as_of: "2026-12-04"
+Athena Capital Partners:
+  type: 재무 자문사
+  country: 유럽
+  aliases: [Athena Capital]
+  profile:
+    about: "Safran의 Theon 인수에 재무 자문으로 참여한 자문사."
+    business: "M&A 자문"
+    edge: "Safran의 Theon 인수 자문"
+    as_of: "2026-12-04"
+Rothschild & Co:
+  type: 재무 자문사
+  country: 유럽
+  aliases: [Rothschild, 로스차일드]
+  profile:
+    about: "프랑스·영국계 독립 투자은행."
+    business: "M&A·구조조정 자문, 자산운용"
+    edge: "유럽 최대급 독립 M&A 자문 네트워크"
+    owner: "비상장 (가족 지배)"
+    as_of: "2026-12-04"
+Torys:
+  type: 법률 자문사
+  country: 기타
+  aliases: [Torys LLP]
+  profile:
+    about: "캐나다 토론토에 본사를 둔 대형 로펌."
+    business: "M&A, 금융, 분쟁 등 기업 법률 자문"
+    edge: "캐나다 대형 M&A 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-04"
+Stikeman Elliott:
+  type: 법률 자문사
+  country: 기타
+  aliases: [Stikeman Elliott LLP]
+  profile:
+    about: "캐나다 몬트리올에서 시작한 대형 로펌."
+    business: "M&A, 금융, 자본시장 등 기업 법률 자문"
+    edge: "캐나다 대형 M&A 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-04"
+Ropes & Gray:
+  type: 법률 자문사
+  country: 미국
+  aliases: [Ropes & Gray LLP]
+  profile:
+    about: "미국 보스턴에 본사를 둔 대형 로펌."
+    business: "M&A, 사모펀드, 헬스케어 등 기업 법률 자문"
+    edge: "사모펀드 거래 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-04"
+Mayer Brown:
+  type: 법률 자문사
+  country: 미국
+  aliases: [Mayer Brown LLP]
+  profile:
+    about: "미국 시카고에 본사를 둔 국제 로펌."
+    business: "M&A, 금융, 분쟁 등 기업 법률 자문"
+    edge: "국제 금융 거래 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-04"
+Winston Taylor:
+  type: 법률 자문사
+  country: 미국
+  aliases: [Winston Taylor LLP]
+  profile:
+    about: "BUILT Brands의 Hershey 매각에 법률 자문으로 참여한 미국 로펌."
+    business: "기업 법률 자문"
+    edge: "기업 거래 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-04"
+Clifford Chance:
+  type: 법률 자문사
+  country: 유럽
+  aliases: [Clifford Chance LLP, 클리포드 챈스]
+  profile:
+    about: "영국 런던에 본사를 둔 국제 로펌."
+    business: "M&A, 금융, 자본시장 등 기업 법률 자문"
+    edge: "영국계 대형 로펌의 크로스보더 거래 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-04"
+Debevoise & Plimpton:
+  type: 법률 자문사
+  country: 미국
+  aliases: [Debevoise, Debevoise & Plimpton LLP]
+  profile:
+    about: "미국 뉴욕에 본사를 둔 로펌."
+    business: "M&A, 사모펀드, 분쟁 등 기업 법률 자문"
+    edge: "사모펀드 거래 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-04"
+De Brauw Blackstone Westbroek:
+  type: 법률 자문사
+  country: 유럽
+  aliases: [De Brauw]
+  profile:
+    about: "네덜란드 암스테르담에 본사를 둔 로펌."
+    business: "M&A, 자본시장 등 기업 법률 자문"
+    edge: "네덜란드 상장사 거래 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-04"

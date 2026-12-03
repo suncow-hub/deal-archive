@@ -46,3 +46,4 @@ Clariant 자회사가 Ashland와 합병하는 역삼각합병으로, Ashland는 
 - [AkzoNobel·Axalta 250억 달러 합병](../2025/2025-11-18-akzonobel-axalta.md) — 유럽 화학사가 미국 상장 화학사와 결합하는 비슷한 크로스보더 거래
 - [BASF, Evonik 인수 추진 중단](../2026/2026-10-30-basf-evonik.md) — 같은 시기 유럽 특수화학 업계 재편 시도
 - [Mitsui Chemicals·일본정책투자은행, JIC로부터 반도체 소재사 JSR 인수](../2026/2026-11-09-mitsui-chemicals-jsr.md) — 화학사가 외부 자본과 손잡고 대형 인수에 나선 비교 사례
+- [Core & Main, Bain Capital로부터 산업용 배관·유체 제어 유통사 Harrington Process Solutions를 20.5억 달러 현금에 인수…CD&R가 전환우선주 7.5억 달러 투자](../2026/2026-12-03-core-main-harrington-process-solutions.md) — CD&R이 전략적 인수자에게 우선주로 인수 자금을 댄 다른 사례

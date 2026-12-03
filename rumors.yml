@@ -13,9 +13,9 @@
   sources:
     - {name: "WSJ (제목 기준)", url: "https://www.wsj.com/business/deals/safran-in-talks-to-buy-night-vision-system-maker-theon-c5ff8fb2", credibility: 중간}
   why_watch: "사실이면 유럽 방산 수요 확대 속에 대형 항공·방산 기업이 광학·야간투시 장비 업체를 사들이는 거래가 된다."
-  status: 미확인
-  status_note: ""
-  deal: null
+  status: 사실로 확인
+  status_note: "2026-12-03 Safran이 Theon 지분 70.1%를 주당 47유로에 인수하고 잔여 지분을 공개매수한다고 발표 (지분가치 36.5억 유로)"
+  deal: 2026-12-03-safran-theon
 - id: 2026-12-03-bnk-busan-kyongnam-bank-merger
   first_seen: 2026-12-03
   last_seen: 2026-12-03
@@ -66,7 +66,7 @@
   deal: null
 - id: 2026-12-01-spacex-tesla-merger
   first_seen: 2026-12-01
-  last_seen: 2026-12-03
+  last_seen: 2026-12-04
   title: "SpaceX·Tesla 합병 합의 임박설"
   claim: "SpaceX와 Tesla가 합병 합의에 가까워졌다는 보도가 나왔다. 양사의 공식 발표는 확인되지 않았다."
   companies: ["SpaceX", "Tesla"]
@@ -74,6 +74,7 @@
     - {name: "WSJ (제목 기준)", url: "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e", credibility: 중간}
     - {name: "WSJ Markets (제목 기준)", url: "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e", credibility: 중간}
     - {name: "조선비즈 (제목 기준)", url: "https://biz.chosun.com/stock/stock_general/2026/12/03/GZQTANRXGY3GKMDDHBSTEZJRGM/", credibility: 중간}
+    - {name: "연합뉴스 마켓+ (제목 기준)", url: "https://www.yna.co.kr/view/AKR20261203053800009", credibility: 중간}
   why_watch: "사실이면 초대형 합병이자 같은 지배주주 아래 비상장사와 상장사를 합치는 이해상충·이사회 독립성 문제가 쟁점이 된다."
   status: 미확인
   status_note: ""
@@ -355,8 +356,8 @@
   sources:
     - {name: "Financial Times", url: "https://www.ft.com/content/da16af06-4431-4ced-9c3e-a0753d8c45c9", credibility: 중간}
   why_watch: "성사되면 올해 최대급 PE 바이아웃 중 하나가 된다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2026-12-04 마지막 언급 후 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-11-03-tpg-cgbio-acquisition
   first_seen: 2026-11-03
@@ -367,8 +368,8 @@
   sources:
     - {name: "인베스트조선", url: "https://www.investchosun.com/site/data/html_dir/2026/10/30/2026103080132.html", credibility: 중간}
   why_watch: "롯데렌탈 인수를 마친 TPG의 국내 후속 투자이자 의료기기 PE 딜이 될 수 있다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2026-12-04 마지막 언급 후 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-11-03-hoban-hanjin-kal-largest-shareholder
   first_seen: 2026-11-03
