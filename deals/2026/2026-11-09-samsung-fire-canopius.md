@@ -45,3 +45,4 @@
 ## 관련 딜·뉴스
 - [UniCredit, Commerzbank 교환 공개매수 정산 후 지분 약 50%로 지배권 확보 예정…HVB 통합 앞당길 수도](../2026/2026-11-09-unicredit-commerzbank.md) — 같은 날 나온 금융사 해외·국경 간 경영권 확보 거래
 - [한국투자금융지주의 KDB생명 인수, 우선협상대상자 선정 3개월 지나도록 본계약 못 해…산업은행과 조건 줄다리기](../2026/2026-08-13-korea-investment-holdings-kdb-life.md) — 같은 시기 국내 금융사의 보험사 경영권 인수
+- [NH투자증권, 인도 Choice Equity Broking에 1,423억 원 투자 완료…우선주 전환 기준 지분 32.2%로 2대주주](../2026/2026-07-09-nh-investment-securities-choice-equity-broking.md) — 국내 금융사의 해외 금융사 지분 투자

@@ -3920,3 +3920,83 @@ De Brauw Blackstone Westbroek:
     edge: "네덜란드 상장사 거래 자문"
     owner: "파트너십 (로펌)"
     as_of: "2026-12-04"
+TaylorMade:
+  type: 기업
+  country: 미국
+  aliases: [테일러메이드, TaylorMade Golf, 테일러메이드 골프]
+  profile:
+    about: "드라이버 등 골프클럽과 골프공을 만드는 미국 골프용품 회사."
+    business: "골프클럽, 골프공, 골프 용품"
+    edge: "드라이버 등 클럽 분야의 브랜드 인지도"
+    owner: "비상장. 2021년부터 센트로이드인베스트먼트파트너스 펀드가 보유"
+    points:
+      - "2026-12 센트로이드가 Entrada Partners 컨소시엄과 28.5억 달러 매각 계약, F&F 우선매수권 행사 여부가 변수 (보도 기준)"
+    as_of: "2026-12-05"
+센트로이드인베스트먼트파트너스:
+  type: PE·VC
+  country: 한국
+  aliases: [센트로이드, 센트로이드PE, Centroid Investment Partners, Centroid]
+  profile:
+    about: "국내 사모펀드 운용사."
+    business: "경영권 인수 중심 사모펀드 운용"
+    edge: "해외 소비재 브랜드 인수·매각 경험(TaylorMade)"
+    owner: "독립 운용사"
+    points:
+      - "2021년 TaylorMade를 17억 달러에 인수, 2026-12 28.5억 달러 매각 계약 (보도 기준)"
+    as_of: "2026-12-05"
+Entrada Partners:
+  type: PE·VC
+  country: 미국
+  aliases: [엔트라다, 엔트라다 파트너스]
+  profile:
+    about: "미국 투자회사."
+    business: "투자 (사업 범위는 확인되지 않음)"
+    edge: "TaylorMade 인수 컨소시엄을 이끄는 투자사"
+    points:
+      - "2026-12 스포츠 투자가 Dave Checketts와 컨소시엄을 꾸려 TaylorMade 인수 계약 (보도 기준)"
+    as_of: "2026-12-05"
+F&F:
+  type: 기업
+  country: 한국
+  aliases: [에프앤에프]
+  krx: "383220"
+  profile:
+    about: "MLB·디스커버리 등 패션 브랜드를 운영하는 국내 패션 회사."
+    business: "패션 의류·잡화 브랜드 사업"
+    edge: "라이선스 브랜드를 키워 해외(중국 등)로 확장한 경험"
+    owner: "유가증권시장 상장사"
+    points:
+      - "TaylorMade 매각에서 같은 조건으로 먼저 살 수 있는 우선매수권 보유 (보도 기준)"
+    as_of: "2026-12-05"
+OK금융그룹:
+  type: 기업
+  country: 한국
+  aliases: [OK금융, OK Financial Group]
+  profile:
+    about: "OK저축은행 등을 거느린 국내 금융그룹."
+    business: "저축은행 등 금융업"
+    edge: "저축은행 기반 소비자금융 영업망"
+    owner: "비상장"
+    points:
+      - "2026-12 회생절차 중인 JTBC 매각 예비입찰에 참여 (보도 기준)"
+    as_of: "2026-12-05"
+Choice International:
+  type: 기업
+  country: 기타
+  aliases: [초이스 인터내셔널, 초이스 그룹]
+  profile:
+    about: "인도 증시에 상장된 금융그룹."
+    business: "증권 중개 등 금융 서비스"
+    edge: "인도 리테일 금융 고객 기반"
+    owner: "인도 상장사"
+    as_of: "2026-12-05"
+Choice Equity Broking:
+  type: 기업
+  country: 기타
+  aliases: [초이스증권, 초이스 증권, Choice Equity Broking Private Limited, CEB]
+  profile:
+    about: "인도 금융그룹 Choice International의 증권 자회사."
+    business: "인도 리테일 주식 중개"
+    edge: "인도 리테일 투자자 대상 디지털 중개 플랫폼"
+    owner: "Choice International 자회사. NH투자증권이 우선주 전환 기준 지분 32.2%로 2대주주 (보도 기준)"
+    as_of: "2026-12-05"

@@ -516,6 +516,32 @@
   related: []
   memo: ""
 
+- id: right-of-first-refusal
+  term: 우선매수권
+  en: Right of First Refusal (ROFR)
+  category: 딜 구조
+  match: [우선매수권]
+  aliases: [ROFR, 우선매수청구권]
+  short: 주인이 물건을 다른 사람에게 팔기로 조건을 정했을 때, 같은 조건이면 내가 먼저 살 수 있는 권리.
+  more: 매도자는 먼저 제3자와 가격을 정하고, 권리를 가진 쪽은 정해진 기간 안에 같은 가격으로 살지 말지 고른다. 권리자가 사지 않으면 원래 정한 상대에게 넘어간다.
+  example: 센트로이드의 테일러메이드 매각에서 F&F가 계약 후 14일 안에 같은 조건으로 살 수 있는 우선매수권을 가졌다.
+  deal: 2026-12-04-entrada-partners-taylormade
+  related: [우선협상대상자]
+  memo: ""
+
+- id: preliminary-bid
+  term: 예비입찰
+  en: Preliminary Bid
+  category: 딜 구조
+  match: [예비입찰]
+  aliases: [인수의향서 접수, LOI 접수]
+  short: 공개 매각에서 사고 싶은 곳들이 처음으로 관심과 대략의 조건을 내는 단계. 여기서 추린 후보만 회사 내부 자료를 보고 본입찰에 들어간다.
+  more: 보통 예비입찰 → 실사 → 본입찰 → 우선협상대상자 선정 → 본계약 순서로 진행된다. 예비입찰 가격은 구속력이 없어 본입찰에서 바뀔 수 있다.
+  example: 회생절차 중인 JTBC 매각의 예비입찰이 2026-12-04 마감됐다.
+  deal: 2026-11-09-jtbc-sale
+  related: [우선협상대상자]
+  memo: ""
+
 # ---------------- 자금 조달
 - id: acquisition-finance
   term: 인수금융
