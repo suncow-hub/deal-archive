@@ -1,0 +1,571 @@
+{
+  "meta": {
+    "run_at": "2026-12-05T02:11:44.324563+09:00",
+    "window_start": "2026-12-03T20:11:44.324563+09:00",
+    "sources": {
+      "환율": "1일 추가 (최신 2026-12-04)",
+      "OpenDART 상세": "0건 성공, 5건 실패",
+      "OpenDART": "8건",
+      "WSJ Markets": "1/61",
+      "WSJ U.S. Business": "5/85",
+      "PR Newswire M&A": "18/20",
+      "한경 증권": "3/50",
+      "인베스트조선": "10/50",
+      "연합뉴스 마켓+": "9/120",
+      "매일경제 증권": "10/50",
+      "조선비즈": "1/100",
+      "FT M&A": "2/25",
+      "CNBC Business": "1/30",
+      "WSJ World News": "4/73",
+      "WSJ Economy": "2/36",
+      "한경 경제": "5/50",
+      "한경 국제": "1/50"
+    },
+    "gemini_tries": 9,
+    "gemini_model": "gemini-3.6-flash",
+    "gemini": "성공 (67/67건 채점)",
+    "counts": {
+      "deal": 34,
+      "macro": 5,
+      "dropped": 28
+    }
+  },
+  "items": [
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "PE Daily: Apollo, CPP Investments to Buy Capital Power for $9.8 Billion",
+      "link": "https://www.wsj.com/pro/private-equity/pe-daily-apollo-cpp-investments-to-buy-capital-power-for-9-8-billion-264fce34?mod=rss_markets_main",
+      "published": "2026-12-04T21:43:00+09:00",
+      "keywords": [
+        "to buy"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "아폴로의 98억 달러 규모 에너지기업 인수 거래임."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
+      "link": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-04T02:00:00+09:00",
+      "keywords": [
+        "takeover"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "아폴로 및 CPP의 98억 달러 규모 캐나다 전력사 인수."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "테일러메이드, 센트로이드-엔트라다 컨소시엄 매각 본계약 체결",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480104.html",
+      "published": "2026-12-04T12:20:15+09:00",
+      "keywords": [
+        "인수",
+        "매각",
+        "경영권",
+        "우선협상대상자"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "3.8조원 규모 테일러메이드 매각 본계약 체결 완료."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "테일러메이드 '일단' 3.8조원에 팔린다",
+      "link": "https://www.mk.co.kr/news/stock/12226401",
+      "published": "2026-12-04T17:39:50+09:00",
+      "keywords": [
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "3.8조원 규모 테일러메이드 매각 계약 체결 건입니다."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "센트로이드PE, 테일러메이드 매각 계약 체결… 3.8조원",
+      "link": "https://www.mk.co.kr/news/stock/12226085",
+      "published": "2026-12-04T12:20:10+09:00",
+      "keywords": [
+        "매각",
+        "지분"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "센트로이드PE의 테일러메이드 3.8조 매각 중복 보도입니다."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Tesla chair points to ‘progress’ on SpaceX merger",
+      "link": "https://www.ft.com/content/0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d?syn-25a6b1a6=1",
+      "published": "2026-12-04T09:04:38+09:00",
+      "keywords": [
+        "merger",
+        "deal"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "테슬라와 스페이스X 합병 논의 진행 상황입니다."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Core & Main to Acquire Harrington Process Solutions for $2.05 Billion",
+      "link": "https://www.wsj.com/business/energy-oil/core-main-to-acquire-harrington-process-solutions-for-2-05-billion-c524f35c?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-03T22:24:00+09:00",
+      "keywords": [
+        "acquire",
+        "deal"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "Core & Main의 20억5천만 달러 규모 인프라 인수."
+    },
+    {
+      "source": "한경 증권",
+      "kind": "deal",
+      "title": "[단독] 센트로이드, 테일러메이드 3.8조에 판다 … F&F가 인수하나",
+      "link": "https://www.hankyung.com/article/202612049875i",
+      "published": "2026-12-04T14:13:44+09:00",
+      "keywords": [
+        "인수"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "3.8조원 규모 테일러메이드 매각 관련 국내기업 인수설."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "JTBC 매각 예비입찰 접수 마감…호반·태광·CJ 불참",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480210.html",
+      "published": "2026-12-04T16:54:59+09:00",
+      "keywords": [
+        "인수",
+        "매각",
+        "예비입찰"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "JTBC 매각 예비입찰 흥행 부진 및 주요 인수 후보 불참."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "산업은행, KDB생명 매각 재도전…IBK·키움 등에 인수 의향 타진",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480124.html",
+      "published": "2026-12-04T13:42:46+09:00",
+      "keywords": [
+        "인수",
+        "매각"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "KDB생명 매각 재추진 및 국내 금융지구 인수 의향 타진."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "NH證, 인도 ‘초이스 증권’ 지분 32.2% 확보",
+      "link": "https://www.mk.co.kr/news/stock/12226225",
+      "published": "2026-12-04T15:42:45+09:00",
+      "keywords": [
+        "인수",
+        "지분"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "NH투자증권의 인도 현지 증권사 지분 인수 완료 건입니다."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "AEA Completes Combination of Numotion with Hanger, Inc.",
+      "link": "https://www.prnewswire.com/news-releases/aea-completes-combination-of-numotion-with-hanger-inc-302958034.html",
+      "published": "2026-12-05T00:00:00+09:00",
+      "keywords": [
+        "private equity"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "PE 펀드 AEA의 포트폴리오 기업 간 결합 완료 소식."
+    },
+    {
+      "source": "한경 증권",
+      "kind": "deal",
+      "title": "日키옥시아, 18조원 자사주 매입…美 ADS 상장도 추진",
+      "link": "https://www.hankyung.com/article/202612040733i",
+      "published": "2026-12-04T18:55:39+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "일 키옥시아의 대규모 자사주 매입 및 미국 상장 추진."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "소시어스PE·웰투시인베, 엠앤씨솔루션 매각 재시동…대기업·대형 PE 등 접촉",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480067.html",
+      "published": "2026-12-04T10:46:16+09:00",
+      "keywords": [
+        "인수",
+        "매각",
+        "경영권",
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "엠앤씨솔루션 경영권 재매각 추진 및 잠재 원매자 접촉."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "케이조선 매각 또 좌초 먹구름…주객 바뀐 한국카본-태광 엇박자",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/03/2026120380178.html",
+      "published": "2026-12-04T07:00:00+09:00",
+      "keywords": [
+        "IPO",
+        "인수",
+        "매각",
+        "IPO",
+        "상장"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "케이조선 매각 컨소시엄 내 이견으로 인한 거래 난항."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "뤼튼, IPO 공동대표주관사에 모건스탠리 추가…해외 투자자 유치",
+      "link": "https://www.yna.co.kr/view/AKR20261204030800017",
+      "published": "2026-12-04T08:54:13+09:00",
+      "keywords": [
+        "IPO",
+        "IPO"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "스타트업 뤼튼의 글로벌 IPO 대표주관사 추가 계약입니다."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "JTBC 인수전 눈치싸움 … OK금융 예비입찰",
+      "link": "https://www.mk.co.kr/news/stock/12226393",
+      "published": "2026-12-04T17:38:02+09:00",
+      "keywords": [
+        "인수",
+        "예비입찰"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "회생 기업 인수전 및 예비입찰 동향입니다."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "휘닉스중앙 매각에 3곳 ‘눈독’…이달말 본입찰 예상",
+      "link": "https://www.mk.co.kr/news/stock/12226279",
+      "published": "2026-12-04T16:28:32+09:00",
+      "keywords": [
+        "매각",
+        "본입찰"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "휘닉스중앙 매각 본입찰 관련 원매자 동향입니다."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Gold Fields goes against the commodity M&A rule book",
+      "link": "https://www.ft.com/content/9ddc4b05-6764-4531-ad43-59b526780e92?syn-25a6b1a6=1",
+      "published": "2026-12-04T14:00:13+09:00",
+      "keywords": [
+        "bid for"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "글로벌 광산 기업 간 인수제안 금액 인상 건입니다."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(금양) [기재정정]주요사항보고서(회사분할결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000600",
+      "published": "2026-12-04T00:00:00+09:00",
+      "keywords": [
+        "회사분할결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "국내 상장사의 회사분할 정정공시로 구조개편 거래임."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(육일씨엔에쓰) [기재정정]최대주주변경을수반하는주식양수도계약체결",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900822",
+      "published": "2026-12-03T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "경영권 변경을 수반하는 주식양수도 정정공시임."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(중앙첨단소재) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900799",
+      "published": "2026-12-03T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "중앙첨단소재의 최대주주 변경 공시임."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Smith & Wesson Lifts Sales Outlook on Higher Orders, Savage Arms Deal",
+      "link": "https://www.wsj.com/business/retail/smith-wesson-lifts-sales-outlook-on-higher-orders-savage-arms-deal-aca7ef00?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-04T07:18:00+09:00",
+      "keywords": [
+        "acquisition",
+        "deal"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "총기 제조업체 인수 및 실적 전망 발표 뉴스임."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Yellow.ai and Bluerock Acquisition Corp. Advance Proposed Business Combination with Public Filing of Registration Statement on Form S-4",
+      "link": "https://www.prnewswire.com/news-releases/yellowai-and-bluerock-acquisition-corp-advance-proposed-business-combination-with-public-filing-of-registration-statement-on-form-s-4-302958001.html",
+      "published": "2026-12-04T22:40:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "AI 기업의 스팩(SPAC) 상합병 S-4 제출 소식."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Fabric Acquires PlushCare to Accelerate Its Physician-Led, AI-Native Care Model",
+      "link": "https://www.prnewswire.com/news-releases/fabric-acquires-plushcare-to-accelerate-its-physician-led-ai-native-care-model-302957678.html",
+      "published": "2026-12-04T22:00:00+09:00",
+      "keywords": [
+        "acquires"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "헬스케어 AI 기업의 PlushCare 인수 소식."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "EigenQ and Silicon Valley Acquisition Corp. Announce Effectiveness of Form S-4 Registration Statement",
+      "link": "https://www.prnewswire.com/news-releases/eigenq-and-silicon-valley-acquisition-corp-announce-effectiveness-of-form-s-4-registration-statement-302957441.html",
+      "published": "2026-12-04T21:00:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "EigenQ의 스팩 합병 S-4 증권신고서 효력 발생 소식."
+    },
+    {
+      "source": "한경 증권",
+      "kind": "deal",
+      "title": "NH투자증권, 인도 초이스증권 지분투자 완료",
+      "link": "https://www.hankyung.com/article/2026120405831",
+      "published": "2026-12-04T17:40:59+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "국내 증권사의 해외 증권사 지분 투자 완료 소식."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(샘표식품) [기재정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000229",
+      "published": "2026-12-03T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "샘표식품의 자회사/계열사 합병 관련 정정공시임."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(샘표) [기재정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000230",
+      "published": "2026-12-03T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "지주사 샘표의 계열사 합병 관련 정정공시임."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Joint Venture Acquires 340,715-Square-Foot, Two-Building Office Campus in Cerritos, California",
+      "link": "https://www.prnewswire.com/news-releases/joint-venture-acquires-340-715-square-foot-two-building-office-campus-in-cerritos-california-302957996.html",
+      "published": "2026-12-04T22:31:00+09:00",
+      "keywords": [
+        "acquires"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "부동산 합작투자를 통한 오피스 캠퍼스 매입 소식."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Talentech acquires Jobylon to strengthen its enterprise offering and accelerate growth in the Nordics and Benelux",
+      "link": "https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html",
+      "published": "2026-12-04T21:47:00+09:00",
+      "keywords": [
+        "acquires",
+        "acquisition"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "북유럽 채용 플랫폼 기업 간 소규모 인수 거래."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "[IPO챗] 인터엑스, 코스닥 상장으로 제조 AI 사업 확대",
+      "link": "https://www.yna.co.kr/view/AKR20261204143300008",
+      "published": "2026-12-04T16:57:28+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "제조 AI 기업 인터엑스의 코스닥 상장 추진 소식."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "LS ELECTRIC \"엘에스파워솔루션 주식 592억원에 추가취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261204142800008",
+      "published": "2026-12-04T16:51:05+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "LS일렉트릭의 자회사 주식 592억원 추가 취득."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "deal",
+      "title": "수출 6배 뛰었다…삼성 손잡은 '이곳' 대박 났다",
+      "link": "https://www.hankyung.com/article/202612049877i",
+      "published": "2026-12-04T14:10:52+09:00",
+      "keywords": [
+        "수출"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "삼성과의 협력에 따른 기업 성장 사례."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "macro",
+      "title": "주주보호 위해 자회사 美상장 막은 카카오…1.5조 국제분쟁 역풍",
+      "link": "https://www.yna.co.kr/view/AKR20261204119000017",
+      "published": "2026-12-04T16:12:19+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "자회사 상장 제한 및 주주보호 관련 규제와 국제분쟁 여파."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "macro",
+      "title": "TSMC 외국인 지분 20년만의 최저…美 칩규제 등 영향",
+      "link": "https://www.yna.co.kr/view/AKR20261204118700009",
+      "published": "2026-12-04T15:34:18+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국 규제에 따른 핵심 반도체 기업 지정학 리스크입니다."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "美 국무부 \"민감도 낮은 무기기술 韓 수출 규제 완화, 내달 시행 기대\"",
+      "link": "https://www.hankyung.com/article/202612049600i",
+      "published": "2026-12-04T11:35:11+09:00",
+      "keywords": [
+        "수출"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국의 대한국 방산 기술 수출 규제 완화."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "India Central Bank’s Jumbo Rate Hike Means It’s Serious About Inflation",
+      "link": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d?mod=rss_socialeconomyfeed",
+      "published": "2026-12-04T17:43:00+09:00",
+      "keywords": [
+        "inflation",
+        "central bank"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "인도 중앙은행의 대폭 금리 인상 소식."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "'친기업' 대선주자 떠오르자…佛 국채금리, 3개월來 최저",
+      "link": "https://www.hankyung.com/article/2026120405691",
+      "published": "2026-12-04T18:07:03+09:00",
+      "keywords": [
+        "금리",
+        "국채"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "프랑스 정치 이슈에 따른 국채금리 변동."
+    }
+  ]
+}
