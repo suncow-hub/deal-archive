@@ -102,7 +102,7 @@
   deal: null
 - id: 2026-12-01-spacex-tesla-merger
   first_seen: 2026-12-01
-  last_seen: 2026-12-05
+  last_seen: 2026-12-07
   title: "SpaceX·Tesla 합병 합의 임박설"
   claim: "SpaceX와 Tesla가 합병 합의에 가까워졌다는 보도가 나왔다. 양사의 공식 발표는 확인되지 않았다."
   companies: ["SpaceX", "Tesla"]
@@ -113,21 +113,21 @@
     - {name: "연합뉴스 마켓+ (제목 기준)", url: "https://www.yna.co.kr/view/AKR20261203053800009", credibility: 중간}
     - {name: "FT (제목 기준)", url: "https://www.ft.com/content/0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d", credibility: 중간}
   why_watch: "사실이면 초대형 합병이자 같은 지배주주 아래 비상장사와 상장사를 합치는 이해상충·이사회 독립성 문제가 쟁점이 된다."
-  status: 미확인
-  status_note: ""
+  status: 부인
+  status_note: "2026-12-07 Tesla 공시로 양사 특별위원회가 기업가치 등 조건에 합의하지 못해 협상을 끝냈다고 확인됨. 합의 임박설은 실현되지 않음 (딜 노트 2026-12-07-tesla-spacex-merger-talks-ended)"
   deal: null
 - id: 2026-12-01-verizon-fidium-acquisition
   first_seen: 2026-12-01
-  last_seen: 2026-12-01
+  last_seen: 2026-12-07
   title: "Verizon, Fidium 약 60억 달러 인수 협상설"
   claim: "Verizon이 광통신 사업자 Fidium을 약 60억 달러에 인수하는 협상을 하고 있다는 보도가 나왔다. 회사 측 발표는 확인되지 않았다."
   companies: ["Verizon", "Fidium"]
   sources:
     - {name: "FT (제목 기준)", url: "https://www.ft.com/content/19c8508b-0dc6-492c-9f68-497da516a398", credibility: 중간}
   why_watch: "사실이면 미국 통신사들의 광케이블 가입자 확보 경쟁이 이어진다는 신호다."
-  status: 미확인
-  status_note: ""
-  deal: null
+  status: 사실로 확인
+  status_note: "2026-12-07 Verizon이 Fidium을 약 65억 달러에 인수한다고 발표 (협상설 금액은 약 60억 달러)"
+  deal: 2026-12-07-verizon-fidium
 - id: 2026-11-27-sk-pharmteco-minority-stake-sale
   first_seen: 2026-11-27
   last_seen: 2026-11-27
@@ -356,8 +356,8 @@
   sources:
     - {name: "Financial Times", url: "https://www.ft.com/content/6553ec40-00a8-4832-8ca5-c528b9da224a", credibility: 중간}
   why_watch: "사실이면 유럽 핀테크 기업가치와 사모펀드의 핀테크 투자 수요를 가늠할 사례가 된다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2026-12-08 기준 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-11-06-germany-knds-stake
   first_seen: 2026-11-06
@@ -369,8 +369,8 @@
     - {name: "Financial Times", url: "https://www.ft.com/content/198d3d9d-b7d4-4c3a-884e-ad7b4e359dfa", credibility: 중간}
     - {name: "Handelsblatt (Reuters 인용)", url: "https://malaysia.news.yahoo.com/germany-agrees-knds-owner-families-100721219.html", credibility: 중간}
   why_watch: "사실이면 독·프 정부가 유럽 최대 지상무기 업체를 같은 비율로 지배하게 돼 유럽 방산 재편의 신호가 된다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2026-12-08 기준 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-11-05-fenway-cadillac-f1-stake
   first_seen: 2026-11-05
@@ -381,8 +381,8 @@
   sources:
     - {name: "WSJ", url: "https://www.wsj.com/sports/cadillac-formula-one-mark-walter-john-henry-af86c109", credibility: 중간}
   why_watch: "스포츠 구단 지분이 대체 투자 자산으로 거래되는 흐름의 사례가 될 수 있다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2026-12-08 기준 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-11-03-cdr-global-payments-buyout
   first_seen: 2026-11-03

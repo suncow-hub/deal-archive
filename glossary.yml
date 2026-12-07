@@ -1176,3 +1176,29 @@
   deal: 2026-10-13-shinhan-financial-lotte-insurance
   related: [무상감자]
   memo: ""
+
+- id: special-committee
+  term: 특별위원회
+  en: Special Committee
+  category: 참여자·전략
+  match: [특별위원회]
+  aliases: [Special Committee]
+  short: 회사 대주주나 경영진이 거래 상대편에도 이해관계가 있을 때, 그와 관계없는 이사들만 모아 거래 조건을 따로 검토·협상하게 하는 이사회 안의 위원회.
+  more: 같은 사람이 양쪽 회사를 지배하는 합병처럼 이해가 엇갈리는 거래에서 소수주주를 보호하려고 둔다. 위원회는 자체 자문사를 쓰고, 조건이 맞지 않으면 거래를 거부할 수 있다.
+  example: Tesla와 SpaceX는 2026년 10월 각각 특별위원회를 꾸려 합병을 협상했지만 기업가치에 합의하지 못해 12월 협상을 끝냈다.
+  deal: 2026-12-07-tesla-spacex-merger-talks-ended
+  related: []
+  memo: ""
+
+- id: seller-note
+  term: 셀러 노트 (매도자 대출)
+  en: Seller Note
+  category: 자금 조달
+  match: [약속어음, 셀러 노트]
+  aliases: [Seller Note, 매도자 대출, 벤더 파이낸싱]
+  short: 회사를 판 쪽이 매각 대금 일부를 바로 받지 않고, 사는 쪽에게 나중에 갚기로 한 빚 문서로 받는 방식. 사실상 매도자가 인수 자금 일부를 빌려주는 셈이다.
+  more: 인수자는 당장 마련할 현금이 줄고, 매도자는 더 높은 가격을 받거나 거래를 성사시키기 쉬워진다. 대신 매도자는 인수자가 나중에 갚지 못할 위험을 진다.
+  example: OpenText는 보안 사업부를 8억 달러에 팔면서 4억 달러는 현금으로, 약 4억 달러는 인수자 측 약속어음으로 받기로 했다.
+  deal: 2026-12-07-securonix-opentext-cybersecurity-smbc
+  related: [인수금융]
+  memo: ""

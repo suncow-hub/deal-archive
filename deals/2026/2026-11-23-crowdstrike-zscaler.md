@@ -43,3 +43,4 @@ Zscaler 주식 1주는 CrowdStrike 보통주 1.135주로 바뀌며 현금 대가
 ## 관련 딜·뉴스
 - [Palo Alto Networks, 오픈웨이트 AI 스타트업 Applied Compute를 45억 달러 전액 주식으로 인수](../2026/2026-11-18-palo-alto-networks-applied-compute.md) — 같은 달 보안 대형사의 전액 주식 인수
 - [Marvell, Lumentum을 기업가치 1,150억 달러에 전액 주식으로 인수](../2026/2026-11-02-marvell-technology-lumentum.md) — 같은 달 나온 대형 전액 주식 인수, 교환비율 구조 비교
+- [OpenText, 중소기업·개인용 보안 사업 Securonix에 매각](../2026/2026-12-07-securonix-opentext-cybersecurity-smbc.md) — 같은 시기 보안 소프트웨어 재편

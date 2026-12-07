@@ -43,3 +43,4 @@ Telus 1주당 현금 6.35캐나다달러와 Quebecor 클래스B 주식 0.17주�
 ## 관련 딜·뉴스
 - [Canadian Natural Resources, Advantage Energy를 주당 13.55캐나다달러 현금(EV 약 25.3억 캐나다달러)에 인수…프리미엄 25%](../2026/2026-11-16-canadian-natural-resources-advantage-energy.md) — 같은 날 나온 캐나다 상장사 인수 거래
 - [PSP Investments, Brookfield로부터 캐나다 주택 설비 서비스 업체 Enercare 지분 50%를 약 16억 캐나다달러에 인수](../2026/2026-11-09-psp-investments-enercare.md) — 비슷한 시기 캐나다 대형 거래
+- [Verizon, Fidium·Array 주파수 총 80억 달러 인수](../2026/2026-12-07-verizon-fidium.md) — 같은 시기 북미 통신사 재편
