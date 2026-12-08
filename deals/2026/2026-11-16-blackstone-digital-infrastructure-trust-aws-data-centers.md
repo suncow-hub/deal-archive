@@ -43,3 +43,4 @@ AWS와 합작법인 2곳을 세워 BXDC가 75%, AWS가 25%를 갖는다. 대상�
 
 ## 관련 딜·뉴스
 - [Blackstone 주도 컨소시엄, 미쓰비시의 LNG Canada 보유 자회사 지분 49.9%에 31억 달러 투자](../2026/2026-11-02-blackstone-mitsubishi-lng-canada.md) — 같은 Blackstone 계열의 비슷한 시기 인프라 투자
+- [Accor, 호텔 자산 보유사 Essendi 지분 30.7%를 Blackstone·Colony IM 컨소시엄에 매각 완료](../2026/2026-04-01-blackstone-colony-im-essendi.md) — 같은 PE의 호텔 부동산 지분 인수

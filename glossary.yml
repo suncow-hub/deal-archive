@@ -207,6 +207,32 @@
   related: [완전자회사(화), 공개매수]
   memo: ""
 
+- id: cash-out-share-exchange
+  term: 현금교부형 주식교환
+  en: Cash-out Share Exchange
+  category: 딜 구조
+  match: [현금교부형 주식교환, 현금교부형]
+  aliases: [교부금 주식교환]
+  short: 주식교환을 하면서 남은 주주에게 모회사 주식 대신 현금을 주는 방식. 남은 소수주주를 정해진 가격에 한꺼번에 정리할 때 쓴다.
+  more: 공개매수로 대부분의 지분을 모은 뒤 응하지 않은 주주의 주식까지 가져와 100% 자회사로 만드는 마지막 단계로 자주 쓰인다. 반대하는 주주는 주식매수청구권을 행사할 수 있다.
+  example: TPG의 인수목적법인 렉시콘코리아홀드코는 공개매수 뒤 남은 롯데렌탈 주주에게 주당 59,000원을 현금으로 주는 주식교환을 결정했다.
+  deal: 2026-10-30-tpg-lotte-rental
+  related: [포괄적 주식교환, 완전자회사(화), 공개매수, 주식매수청구권]
+  memo: ""
+
+- id: simple-share-exchange
+  term: 간이 주식교환
+  en: Simplified Share Exchange
+  category: 딜 구조
+  match: [간이 주식교환, 간이주식교환]
+  aliases: []
+  short: 모회사가 이미 자회사 주식을 대부분(90% 이상) 갖고 있거나 자회사 주주 전원이 동의할 때, 자회사 주주총회 없이 이사회 승인만으로 하는 주식교환.
+  more: 남은 주주가 적어 주주총회를 열어도 결과가 정해져 있을 때 절차를 줄여 준다. 소규모 주식교환은 모회사 쪽 주주총회를 생략하는 제도라 생략되는 쪽이 다르다.
+  example: 롯데렌탈은 12월 8일 렉시콘코리아홀드코와의 주식교환을 간이 주식교환으로 결의했다.
+  deal: 2026-10-30-tpg-lotte-rental
+  related: [포괄적 주식교환, 소규모 주식교환]
+  memo: ""
+
 - id: wholly-owned
   term: 완전자회사(화)
   en: Wholly-owned Subsidiary

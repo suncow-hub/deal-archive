@@ -47,3 +47,4 @@ LNG Canada 프로젝트 지분을 직접 사는 것이 아니라, 그 지분을 
 ## 관련 딜·뉴스
 - [CVR Energy, Marathon Petroleum의 정유소 2곳과 판매사업을 약 42억 달러에 인수](../2026/2026-11-03-cvr-energy-marathon-refineries.md) — 같은 주에 나온 에너지 자산 매각
 - [Blackstone 데이터센터 리츠 BXDC, AWS 데이터센터 13곳 포트폴리오(약 50억 달러) 지분 75% 인수…AWS가 장기 임차](../2026/2026-11-16-blackstone-digital-infrastructure-trust-aws-data-centers.md) — 같은 Blackstone 계열의 비슷한 시기 인프라 투자
+- [Accor, 호텔 자산 보유사 Essendi 지분 30.7%를 Blackstone·Colony IM 컨소시엄에 매각 완료](../2026/2026-04-01-blackstone-colony-im-essendi.md) — 같은 PE(Blackstone)가 Accor의 호텔 부동산 보유사 지분을 소수지분으로 인수

@@ -311,11 +311,11 @@ TPG:
     about: "국내 1위 렌터카 회사 (롯데렌터카)."
     business: "단기·장기 렌터카, 중고차 경매, 카셰어링(그린카), 일반 렌탈"
     edge: "국내 최대 차량 보유 규모와 차량 구매부터 처분까지 이어지는 사업 구조"
-    owner: "TPG가 61.17%를 보유한 최대주주 (2026-10 인수 완료). 유가증권시장 상장"
+    owner: "TPG 인수목적법인 렉시콘코리아홀드코가 최대주주 (2026-10 61.17% 인수 후 12월 공개매수). 유가증권시장 상장, 2027-02 완전자회사화 예정"
     points:
       - "롯데그룹 재무구조 개선 과정에서 매각됐고, Affinity와의 협상이 무산된 뒤 TPG로 넘어감"
-      - "남은 소액주주 지분 처리(추가 공개매수 여부)는 확인되지 않음"
-    as_of: "2026-11-02"
+      - "남은 주주는 2027-02-11 현금교부형 주식교환으로 주당 59,000원을 받고 정리될 예정"
+    as_of: "2026-12-09"
 호텔롯데:
   type: 기업
   country: 한국
@@ -4229,3 +4229,148 @@ Aquarian Capital:
     points:
       - "2026-12 유진투자증권의 다올투자증권 지분 인수를 일반주주 보호 미흡으로 비판"
     as_of: "2026-12-08"
+렉시콘코리아홀드코:
+  type: PE·VC
+  country: 한국
+  aliases: [Lexicon Korea Holdco, 렉시콘코리아홀드코주식회사]
+  profile:
+    about: "TPG가 롯데렌탈 인수를 위해 세운 인수목적법인(SPC)."
+    business: "투자업 (롯데렌탈 지분 보유)"
+    edge: "롯데렌탈 최대주주로 공개매수·주식교환을 수행"
+    owner: "TPG 펀드가 100% 보유 (보도 기준)"
+    as_of: "2026-12-09"
+BDO성현회계법인:
+  type: 재무 자문사
+  country: 한국
+  aliases: [BDO성현, BDO Sunghyun]
+  profile:
+    about: "국제 회계 네트워크 BDO에 속한 국내 회계법인."
+    business: "회계감사, 세무, 가치평가 등 자문"
+    edge: "합병·주식교환의 외부평가 업무"
+    owner: "파트너십 (회계법인)"
+    as_of: "2026-12-09"
+카카오:
+  type: 기업
+  country: 한국
+  aliases: [Kakao, Kakao Corp.]
+  krx: "035720"
+  profile:
+    about: "메신저 카카오톡을 운영하는 국내 대형 인터넷 플랫폼 기업."
+    business: "카카오톡 기반 광고·커머스, 금융·콘텐츠·모빌리티 자회사"
+    edge: "국내 대부분 사람이 쓰는 메신저 이용자 기반"
+    owner: "유가증권시장 상장사. 김범수 창업자 측이 최대주주"
+    points:
+      - "2026-08 카카오AI(신설)·카카오X(존속)로 인적분할 결의, 일정은 2027년으로 연기"
+    as_of: "2026-12-09"
+카카오AI:
+  type: 기업
+  country: 한국
+  aliases: [KakaoAI, 카카오 AI]
+  profile:
+    about: "카카오 인적분할로 새로 세워질 AI·플랫폼 사업 회사."
+    business: "카카오톡 중심의 AI, 광고, 커머스"
+    edge: "카카오톡 이용자 기반에 AI 서비스를 얹는 사업 구조"
+    owner: "분할 후 기존 카카오 주주가 나눠 보유, 재상장 예정"
+    as_of: "2026-12-09"
+카카오X:
+  type: 기업
+  country: 한국
+  aliases: [KakaoX, 카카오 X]
+  profile:
+    about: "카카오 인적분할 후 남는 존속회사로, 금융·콘텐츠·모빌리티 자회사 지분을 보유한다."
+    business: "카카오뱅크·카카오페이·카카오엔터테인먼트·카카오모빌리티 등 자회사 지분 관리와 투자"
+    edge: "국내 주요 금융·콘텐츠·모빌리티 자회사 지분을 한데 보유"
+    owner: "분할 후 기존 카카오 주주가 나눠 보유, 변경상장 예정"
+    points:
+      - "분할기일에 카카오인베스트먼트를 흡수합병할 예정"
+    as_of: "2026-12-09"
+카카오인베스트먼트:
+  type: PE·VC
+  country: 한국
+  aliases: [Kakao Investment]
+  profile:
+    about: "카카오의 투자 전문 자회사."
+    business: "스타트업·기업 지분 투자"
+    edge: "카카오 그룹 차원의 지분 투자 창구"
+    owner: "카카오 자회사 (비상장)"
+    points:
+      - "카카오 인적분할 때 카카오X에 흡수합병될 예정"
+    as_of: "2026-12-09"
+카카오뱅크:
+  type: 기업
+  country: 한국
+  aliases: [KakaoBank]
+  krx: "323410"
+  profile:
+    about: "점포 없이 모바일로만 영업하는 인터넷전문은행."
+    business: "예금·대출 등 모바일 은행 업무"
+    edge: "카카오톡과 연결된 많은 모바일 고객 기반"
+    owner: "유가증권시장 상장사. 카카오가 최대주주"
+    as_of: "2026-12-09"
+카카오페이:
+  type: 기업
+  country: 한국
+  aliases: [KakaoPay]
+  krx: "377300"
+  profile:
+    about: "카카오톡 기반 간편결제·금융 플랫폼 회사."
+    business: "간편결제, 송금, 증권·보험 등 금융 서비스"
+    edge: "카카오톡 안에서 바로 쓰는 결제·송금 서비스"
+    owner: "유가증권시장 상장사. 카카오가 최대주주"
+    as_of: "2026-12-09"
+카카오엔터테인먼트:
+  type: 기업
+  country: 한국
+  aliases: [Kakao Entertainment]
+  profile:
+    about: "카카오의 음악·웹툰·웹소설·영상 콘텐츠 자회사."
+    business: "음악 유통·기획, 웹툰·웹소설, 드라마·영화 제작"
+    edge: "음악·웹툰·영상 지식재산(IP)을 함께 보유"
+    owner: "카카오 자회사 (비상장)"
+    as_of: "2026-12-09"
+카카오모빌리티:
+  type: 기업
+  country: 한국
+  aliases: [Kakao Mobility]
+  profile:
+    about: "카카오T 앱으로 택시 호출 등 이동 서비스를 하는 회사."
+    business: "택시 호출, 대리운전, 주차 등 모빌리티 플랫폼"
+    edge: "국내 택시 호출 시장의 높은 점유율"
+    owner: "카카오가 최대주주인 비상장사"
+    as_of: "2026-12-09"
+Accor:
+  type: 기업
+  country: 유럽
+  aliases: [아코르, Accor SA]
+  ticker: "EURONEXT:AC"
+  profile:
+    about: "프랑스에 본사를 둔 세계적인 호텔 운영·브랜드 회사."
+    business: "호텔 운영·프랜차이즈 (Sofitel, Novotel, ibis 등)"
+    edge: "다양한 가격대의 호텔 브랜드 포트폴리오"
+    owner: "유로넥스트 파리 상장사"
+    points:
+      - "2026-12 호텔 자산 보유사 Essendi 지분 30.7% 매각 완료, 매각 대금 대부분을 자사주 매입 등으로 환원 계획"
+    as_of: "2026-12-09"
+Essendi:
+  type: 기업
+  country: 유럽
+  aliases: [AccorInvest, 아코르인베스트]
+  profile:
+    about: "Accor 브랜드 호텔 건물을 소유·운영하는 호텔 부동산 회사 (옛 AccorInvest)."
+    business: "유럽 중심 호텔 자산 보유·운영"
+    edge: "유럽 각지에 많은 호텔 건물을 직접 보유"
+    owner: "비상장. 2026-12 Accor 지분 30.7%를 Blackstone·Colony IM 컨소시엄이 인수"
+    points:
+      - "2017년 Accor에서 분리됐고 2025년 Essendi로 이름을 바꿈"
+    as_of: "2026-12-09"
+Colony IM:
+  type: PE·VC
+  country: 유럽
+  aliases: [Colony Investment Management]
+  profile:
+    about: "부동산·호텔 자산에 투자하는 운용사."
+    business: "부동산·호텔 투자"
+    edge: "호텔·부동산 자산 투자 경험"
+    points:
+      - "2026 Blackstone과 함께 Accor의 Essendi 지분 30.7% 인수"
+    as_of: "2026-12-09"
