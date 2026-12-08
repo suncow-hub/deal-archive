@@ -1,0 +1,729 @@
+{
+  "meta": {
+    "run_at": "2026-12-09T02:11:44.154007+09:00",
+    "window_start": "2026-12-07T20:11:44.154007+09:00",
+    "sources": {
+      "환율": "1일 추가 (최신 2026-12-08)",
+      "OpenDART 상세": "6건 성공, 4건 실패",
+      "OpenDART": "13건",
+      "WSJ Markets": "4/61",
+      "WSJ U.S. Business": "9/85",
+      "PR Newswire M&A": "13/20",
+      "한경 증권": "3/50",
+      "인베스트조선": "7/50",
+      "연합뉴스 마켓+": "15/120",
+      "매일경제 증권": "9/50",
+      "조선비즈": "1/100",
+      "FT M&A": "6/25",
+      "CNBC Business": "2/30",
+      "WSJ World News": "10/72",
+      "WSJ Economy": "7/36",
+      "한경 경제": "5/50",
+      "한경 국제": "0/50"
+    },
+    "gemini_tries": 10,
+    "gemini_model": "gemini-3.6-flash, gemini-3.7-flash",
+    "gemini": "성공 (86/86건 채점)",
+    "counts": {
+      "deal": 31,
+      "macro": 11,
+      "dropped": 44
+    }
+  },
+  "items": [
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
+      "link": "https://www.wsj.com/business/deals/spacex-tesla-merger-talks-valuation-9f34f42c?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-08T11:00:00+09:00",
+      "keywords": [
+        "merger",
+        "deal"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "테슬라-스페이스X 대형 합병 결렬의 밸류에이션 원인 분석."
+    },
+    {
+      "source": "조선비즈",
+      "kind": "deal",
+      "title": "세계 최대 M&A 무산… 머스크의 반도체 자립 늦춰지나",
+      "link": "https://biz.chosun.com/stock/stock_general/2026/12/09/GE4WCNJZGY2DCNJWGEZTMOJQME/",
+      "published": "2026-12-09T00:31:00+09:00",
+      "keywords": [
+        "인수",
+        "합병"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "테슬라-스페이스X 4600조원 합병 무산 상세 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(롯데렌탈) 주요사항보고서(주식교환ㆍ이전결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000290",
+      "published": "2026-12-08T00:00:00+09:00",
+      "keywords": [
+        "주식교환ㆍ이전결정"
+      ],
+      "dart_details": {
+        "corp_name": "롯데렌탈",
+        "bddd": "2026년 12월 08일",
+        "od_a_at_t": "4",
+        "rs_sm_atn": "아니오",
+        "ex_sm_r": "본건 주식교환은 증권의 모집 또는 매출을 하지 않으므로 증권신고서 제출대상이 아닙니다.",
+        "exevl_atn": "예",
+        "exevl_bs_rs": "본건 주식교환은 유가증권시장에 주권이 상장된 법인과 주권비상장법인 간의 주식의 포괄적 교환으로서 외부평가기관의 평가를 받았습니다.",
+        "exevl_intn": " BDO성현회계법인",
+        "exevl_pd": "2026년 12월 01일 ~ 2026년 12월 07일",
+        "exevl_op": "적정",
+        "aprskh_plnprc": "59,000",
+        "aprskh_pym_plpd_mth": "(1) 지급예정시기: 주식매수청구기간이 종료하는 날부터 1개월 이내인 2027년 2월 4일(예정일)에 지급 예정입니다.\n\n(2) 지급방법:\n- 특별계좌 보유자(기존 \"명부주주\")는 주주가 신고한 본인 계좌로 이체할 예정입니다.\n- 주식이 고객계좌부에 전자등록된 주주의 경우 해당 증권회사의 본인 계좌로 이체할 예정입니다.",
+        "aprskh_lmt": "주식매수청구권은 자본시장과 금융투자업에 관한 법률 제165조의5 제1항 및 동법 시행령 제176조의7 제2항에 따라, 반대의사를 통지한 주주가 본건 주식교환에 대한 회사의 이사회결의가 공시되기 이전에 취득하였음을 증명한 주식과, 이사회 결의 사실이 공시된 날의 다음 영업일까지 (i) 해당 주식에 관한 매매계약의 체결, (ii) 해당 주식의 소비대차계약의 해지 또는 (iii) 해당 주식의 취득에 관한 법률행위가 있었다는 사실에 해당함을 증명한 주식에 대하여 인정되며, 이사회결의 공시일의 다음 영업일로부터 주식매수청구권 행사일까지 해당 주식을 계속 보유한 주주에 한하여 부여됩니다. 다만 위 기간 내에 매각 후 재취득한 주식에 대해서는 주식매수청구권이 상실되며, 주식매수청구권을 행사한 이후에는 회사의 동의 없이 철회할 수 없습니다.\n또한, 완전자회사가 되는 롯데렌탈㈜의 이사회 승인을 얻지 못하거나, 완전모회사가 되는 렉시콘코리아홀드코㈜의 주주총회 승인을 얻지 못할 경우 본건 주식교환이 무산될 수 있습니다. 이처럼 당사자 간 합의 내지 결의 요건 미충족 등으로 본건 주식교환계약이 해제되어 주식교환 절차가 중단되는 경우에는 주식매수청구권 행사의 효과도 실효되므로, 롯데렌탈㈜는 주식매수청구권이 행사된 주식을 매수하지 않습니다.",
+        "aprskh_ctref": "주식매수청구권의 행사 규모는 본건 주식교환계약에 해제 사유로 규정되어 있지 않으며, 본건 주식교환계약이 해제되거나 달리 효력을 상실하는 경우 주식매수청구권의 행사 또한 실효됩니다.",
+        "bdlst_atn": "아니오",
+        "otcpr_bdlst_sf_atn": "아니오",
+        "popt_ctr_atn": "아니오",
+        "rbsnfdtl_tast": "1,310,611,875,654",
+        "rbsnfdtl_tdbt": "115,506,600,033",
+        "rbsnfdtl_teqt": "1,195,105,275,621",
+        "rbsnfdtl_cpt": "12,060,250,000",
+        "extr_sen": "주식교환",
+        "extr_stn": "간이",
+        "extr_tgcmp_cmpnm": "렉시콘코리아홀드코주식회사(Lexicon Korea Holdco Inc.)",
+        "extr_tgcmp_rp": "왕커",
+        "extr_tgcmp_mbsn": "투자업",
+        "extr_tgcmp_rl_cmpn": "최대주주",
+        "extr_tgcmp_tisstk_ostk": "1,206,025",
+        "extr_rt": "렉시콘코리아홀드코㈜ : 롯데렌탈㈜ = 1 : 0.0602281\n\n다만 본건 주식교환은 현금교부형 주식교환으로서, 주식교환일 현재 렉시콘코리아홀드코㈜를 제외한 나머지 롯데렌탈㈜의 주주가 소유한 롯데렌탈㈜의 주식은 주식교환일에 렉시콘코리아홀드코㈜에 이전되고, 렉시콘코리아홀드코㈜는 그 대가로 주식교환 대상주주에게 신주 발행에 갈음하여 롯데렌탈㈜의 보통주식 1주당 현금 59,000원을 교부할 예정입니다(상법 제360조의3 제3항 제4호).",
+        "extr_rt_bs": "(1) 본건 주식교환은 유가증권시장에 주권이 상장된 법인과 주권비상장법인 간의 주식의 포괄적 교환입니다. 완전자회사가 되는 회사(롯데렌탈㈜) 교환가액 산정은 주식교환계약서, 외부평가기관의 평가보고서 및 자본시장과 금융투자업에 관한 법률 시행령 등 관련 자료와 정보를 토대로 산출하였습니다.\n\n(2) 완전모회사가 되는 회사(렉시콘코리아홀드코㈜) 교환가액\n\n자본시장과 금융투자업에 관한 법률 시행령 제176조의5 제1항, 증권의 발행 및 공시 등에 관한 규정 제5-13조 및 증권의 발행 및 공시 등에 관한 규정 시행세칙 제4조 내지 제6조에 따라 자산가치와 수익가치를 각각 1과 1.5로 하여 가중산술평균한 가액으로 교환가액을 산정하였습니다.\n\n- 자산가치: 966,107원\n- 수익가치: 988,611원\n- 본질가치: 979,609원\n- 교환가액: 979,609원\n\n(3) 완전자회사가 되는 회사(롯데렌탈㈜) 교환가액\n\n주식교환을 위한 이사회결의일(2026. 12. 8.)과 주식교환계약을 체결한 날 중 앞서는 날의 전일을 기산일로 한 최근 1개월 간 가중산술평균종가, 최근 1주일 간 가중산술평균종가, 최근일의 종가를 산술평균한 가액인 기준시가를 자본시장과 금융투자업에 관한 법률 시행령 제176조의5 제1항 제1호에 따라 100분의 10의 범위 내에서 할증 또는 할인한 가액을 교환가액으로 적용하였습니다.\n\n- 최근 1개월 가중산술평균종가(2026. 11. 8. ~ 2026. 12. 7.): 58,493원\n- 최근 1주일 가중산술평균종가(2026. 12. 1. ~ 2026. 12. 7.): 58,312원\n- 최근일 종가(2026. 12. 7.): 58,200원\n- 산술평균가액: 58,335원\n- 교환가액: 59,000원\n\n(4) 참고로, 보통주식의 교환가액은 롯데렌탈㈜의 최대주주인 렉시콘코리아홀드코㈜가 롯데렌탈㈜ 보통주식에 대하여 진행한 공개매수 가격(주당 59,000원)과 동일하게 산정하였습니다. 또한 위 교환가액은 렉시콘코리아홀드코㈜가 2026년 10월 30일 ㈜호텔롯데 및 주요주주인 ㈜부산롯데호텔로부터 롯데렌탈㈜ 보통주식 22,212,063주(발행주식총수의 61.17%)를 취득한 주식매매계약상 1주당 매매가격(59,000원)과도 동일하며, 경영권 프리미엄을 반영한 가격입니다.\n\n(5) 한편, 위 교환가액은 본건 주식교환에 관한 이사회 결의일(2026. 12. 8.) 현재 시행 중인 자본시장과 금융투자업에 관한 법률 및 같은 법 시행령에 따라 산정한 것이나, 롯데렌탈㈜는 2026년 12월 9일 시행 예정인 개정 자본시장과 금융투자업에 관한 법률 제165조의4 제1항, 제3항 및 제165조의5 제3항의 취지를 선제적으로 반영하고, 본건 주식교환의 공정성 및 주주보호를 강화하기 위하여, 특별위원회 및 이사회에서 주식가격(기준시가) 외에 자산가치 및 수익가치 등을 함께 검토하여 위 교환가액의 적정성을 확인하였습니다(구체적인 내용은 하기 '17. 기타 투자판단과 관련한 중요사항'의 자. 참조). ",
+        "extr_pp": "본건 주식교환은 렉시콘코리아홀드코㈜가 롯데렌탈㈜를 완전자회사로 편입하기 위한 것으로, 다음의 목적을 위하여 추진됩니다.\n\n(1) 의사결정의 효율성 제고\n롯데렌탈㈜의 사업은 차량 등에 대한 대규모 선행투자 이후 장기간에 걸쳐 투자금을 회수하는 구조로서, 투자기간 중 감가상각비 및 금융비용 등이 지속적으로 발생합니다. 본건 주식교환 이후에는 단독 주주가 투자의 성과와 위험을 온전히 부담하게 되므로, 주주 간 이해관계 조정의 부담이 경감되고 투자규모, 시기 및 자원배분 등에 관한 의사결정을 효율적이고 신속하게 할 수 있습니다.\n\n(2) 중장기 사업전략의 일관성 확보\n단기 실적 및 주가 변동에 따른 부담에서 벗어나 중장기적 관점에서 사업을 운영할 수 있게 되므로, 롯데렌탈㈜의 중장기 사업전략을 일관되게 추진할 수 있습니다.\n\n(3) 경영 효율화\n공시, IR, 주주총회 운영 등 상장 유지에 수반되는 비용과 행정적 부담을 절감하여, 해당 자원을 사업 본연의 경쟁력 제고에 투입할 수 있습니다.\n\n(4) 일반주주에 대한 투자금 회수 기회 제공\n렉시콘코리아홀드코㈜가 2026년 11월 6일부터 2026년 12월 3일까지 실시한 공개매수에 응모하지 아니한 주주에게도 종전 최대주주 등에 대한 주식매매계약상 매매가격 및 위 공개매수 가격과 동일한 1주당 59,000원의 현금을 지급함으로써, 모든 주주에게 동일한 가격으로 투자금을 회수할 기회를 제공하고자 합니다.",
+        "extrsc_extrctrd": "2026년 12월 09일",
+        "extrsc_shddstd": "2026년 12월 23일",
+        "extrsc_extrop_rcpd_bgd": "2026년 12월 23일",
+        "extrsc_extrop_rcpd_edd": "2027년 01월 06일",
+        "extrsc_gmtsck_prd": "2027년 01월 07일",
+        "extrsc_aprskh_expd_bgd": "2027년 01월 07일",
+        "extrsc_aprskh_expd_edd": "2027년 01월 27일",
+        "extrsc_osprpd_bgd": "2027년 01월 07일",
+        "extrsc_osprpd_edd": "2027년 02월 10일",
+        "extrsc_trspprpd_bgd": "2027년 02월 05일",
+        "extrsc_trspprpd_edd": "2027년 02월 24일",
+        "extrsc_extrdt": "2027년 02월 11일",
+        "atextr_cpcmpnm": "렉시콘코리아홀드코주식회사(Lexicon Korea Holdco Inc.)"
+      },
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "롯데렌탈의 주식교환 결정 공시로 딜 가치가 높음."
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "Without Tesla, SpaceX Is on Its Own Dime",
+      "link": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=rss_markets_main",
+      "published": "2026-12-08T03:13:00+09:00",
+      "keywords": [
+        "merger"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "스페이스X의 독자 자금조달 및 AI 투자 이슈."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "세 차례 밀린 네이버-두나무 결합…결국 무산 가능성 커졌다",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/07/2026120780168.html",
+      "published": "2026-12-08T07:00:00+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "규제 변수로 인한 네이버·두나무 결합 무산 위기"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "회장과 우군만 챙긴 다올증권 매각, 소액주주 문제 못풀면 성사 불투명",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/07/2026120780167.html",
+      "published": "2026-12-08T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "매각",
+        "경영권"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "대주주 중심 매각에 따른 지배구조 리스크 분석"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "F&F, '판권' 넘어 테일러메이드 본사 노리지만…현지 경영진은 냉담",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/07/2026120780106.html",
+      "published": "2026-12-08T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "매각",
+        "경영권",
+        "인수금융"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "F&F의 테일러메이드 본사 인수 추진 분석"
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "재추진 가능할까…테슬라·스페이스X 합병 '산 넘어 산'",
+      "link": "https://www.yna.co.kr/view/AKR20261208123600009",
+      "published": "2026-12-08T14:53:22+09:00",
+      "keywords": [
+        "합병"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "테슬라와 스페이스X 간 글로벌 초대형 합병 협상 난항 소식입니다."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "“머스크 형만 믿고 있었는데”…스페이스X 합병 결렬에 테슬라 ‘뚝’",
+      "link": "https://www.mk.co.kr/news/stock/12229232",
+      "published": "2026-12-08T19:51:52+09:00",
+      "keywords": [
+        "합병"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "테슬라와 스페이스X의 메가딜 결렬 및 주식교환 비율 이슈입니다."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "테슬라 거품 빠질수록…합병 불씨 살아난다",
+      "link": "https://www.mk.co.kr/news/stock/12229135",
+      "published": "2026-12-08T17:41:30+09:00",
+      "keywords": [
+        "인수",
+        "합병"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "테슬라-스페이스X 합병 결렬 원인 분석 및 재추진 가능성입니다."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "테슬라 -10% 폭락, 스페이스X도 마이너스… 4,600조 합병 대체 왜 깨졌나?",
+      "link": "https://www.mk.co.kr/news/stock/12228540",
+      "published": "2026-12-08T09:29:32+09:00",
+      "keywords": [
+        "합병"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "테슬라-스페이스X 초대형 합병 무산 보도."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(카카오) [기재정정]주요사항보고서(회사분할결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000151",
+      "published": "2026-12-08T00:00:00+09:00",
+      "keywords": [
+        "회사분할결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "빅테크 카카오의 회사분할 기재정정 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(카카오) [기재정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000125",
+      "published": "2026-12-08T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "빅테크 카카오의 회사합병 기재정정 공시."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "The Tesla-SpaceX Merger Is Put on Ice",
+      "link": "https://www.wsj.com/business/the-tesla-spacex-merger-is-put-on-ice-4cf4e5bc?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-08T07:30:00+09:00",
+      "keywords": [
+        "merger"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "테슬라-스페이스X 합병 중단 및 정치권 규제 이슈."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Accor completes the disposal of its stake in Essendi",
+      "link": "https://www.prnewswire.com/news-releases/accor-completes-the-disposal-of-its-stake-in-essendi-302960430.html",
+      "published": "2026-12-09T02:00:00+09:00",
+      "keywords": [
+        "stake"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "아코르의 에센디 지분 30.7% 매각 완료 뉴스."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "테슬라 31조 쥔 서학개미, 세금 걱정 덜었지만 합병 프리미엄도 '증발'",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/08/2026120880049.html",
+      "published": "2026-12-08T11:13:03+09:00",
+      "keywords": [
+        "인수",
+        "합병",
+        "지분"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "테슬라·스페이스X 합병 무산의 시장 영향 분석"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "테슬라·스페이스X, 기업가치 산정 이견에 합병 무산",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/07/2026120780200.html",
+      "published": "2026-12-07T21:41:50+09:00",
+      "keywords": [
+        "합병"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "테슬라-스페이스X 밸류에이션 이견으로 합병 무산"
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+      "link": "https://www.mk.co.kr/news/it/12228910",
+      "published": "2026-12-08T15:45:45+09:00",
+      "keywords": [
+        "지분",
+        "상장"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "카카오의 인적분할 및 재상장 일정 연기 소식입니다."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Elon Musk’s $3.6tn merger maths collapses",
+      "link": "https://www.ft.com/content/36fc136a-ca82-4311-8d62-460aac911a27?syn-25a6b1a6=1",
+      "published": "2026-12-08T14:00:37+09:00",
+      "keywords": [
+        "merger"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "테슬라-스페이스X 합병 무산 관련 외신 중복 보도."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Cinven explores stake sale to bolster planned fundraising",
+      "link": "https://www.ft.com/content/115887a4-a1e3-4c51-85ec-00bd0d1b150a?syn-25a6b1a6=1",
+      "published": "2026-12-08T14:00:29+09:00",
+      "keywords": [
+        "private equity",
+        "stake"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "영국 사모펀드 Cinven의 지분 매각 및 펀딩 검토."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(알테오젠) [기재정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000423",
+      "published": "2026-12-07T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "바이오 주요기업 알테오젠의 합병 정정 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(메디포스트) 주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000380",
+      "published": "2026-12-07T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details": {
+        "corp_name": "메디포스트",
+        "bddd": "2026년 12월 07일",
+        "od_a_at_t": "3",
+        "rs_sm_atn": "아니오",
+        "ex_sm_r": "본 합병에 따른 합병신주의 모집가액과 「자본시장과 금융투자업에 관한 법률 시행령」 제120조제1항에 따라 합산하여야 하는 과거 1년간의 증권 모집·매출가액 등을 고려한 금액이 30억원 미만이므로, 본 합병은 증권신고서 제출대상에 해당하지 않습니다. 이에 따라 「자본시장과 금융투자업에 관한 법률」 제130조 및 같은 법 시행령 제137조에 따른 소액공모공시서류(합병)를 제출할 예정입니다.",
+        "exevl_atn": "예",
+        "exevl_bs_rs": "「자본시장과 금융투자업에 관한 법률 시행령」 제176조의5 제8항 제2호 가목에 의거하여 주권상장법인이 그 계열회사인 주권비상장법인과 합병하는 경우로서, 주권상장법인이 동 시행령 제 176조의5 제 1항 2호 나목에 따라 산정된 합병가액에 따르는 경우이므로 합병가액의 적정성에 대하여 외부평가기관의 평가를 받았습니다.",
+        "exevl_intn": "예일회계법인",
+        "exevl_pd": "2026년 11월 04일 ~ 2026년 12월 07일",
+        "exevl_op": "본 평가인은 합병당사회사가 제시한 합병비율이 자본시장과 금융투자업에 관한 법률 시행령 제176조의5, 그리고 증권의 발행 및 공시 등에 관한 규정 제5-13조 및 동규정 시행세칙 제4조 내지 제8조에서 규정하고 있는 합병가액 산정방법에 따라 산정되었는지에 대하여 검토하였습니다.\n\n본 평가인은 본 검토업무를 수행함에 있어 합병법인의 2025년 12월 31일로 종료하는 회계연도의 한국채택국제회계기준(K-IFRS)에 따라 작성된 별도재무제표 및 주가자료, 피합병법인의 2025년 12월 31일로 종료하는 회계연도의 한국채택국제회계기준(K-IFRS)에 따라 작성된 재무제표 및 2026년 8월부터 2055년 12월까지 29년 5개월의 사업계획을 기초로 하여 검토하였습니다.\n\n본 평가인은 검토를 수행함에 있어 금융감독원이 제정한 \"외부평가업무 가이드라인(2009.6)\"과 한국공인회계사회가 제정한 \"자본시장법에 따른 외부평가업무 수행기준(2024.11)\"을 준수하였습니다. 또한, 본 평가인은 예일회계법인의 \"자본시장법에 따른 외부평가업무 품질관리규정\"을 준수하였으며, 공인회계사윤리기준의 공정 강령 요구사항을 포함한 관련 윤리적 요구사항을 준수하였습니다.\n\n본 평가인의 평가결과 합병법인이 피합병법인을 합병함에 있어서 합병비율의 기준이 되는 합병당사회사의 주당평가액은 합병법인 9,167원(액면가액 500원), 피합병법인 462원 ~ 1,400원(액면가액 500원)으로 평가되어 합병당사회사간 합병비율은 1:0.0503982 ~ 1:0.1527217입니다. 따라서 합병당사회사 간 합의한 합병비율 1:0.0980692은 적정한 것으로 판단됩니다.\n\n본 평가인의 검토결과 이러한 합병비율은 중요성의 관점에서 자본시장과 금융투자업에 관한 법률 시행령 제176조의5, 증권의 발행 및 공시 등에 관한 규정 제5-13조 및 동규정 시행세칙 제4조 내지 제8조에서 규정하고 있는 합병가액 산정방법에 위배되어 산정되었다는 점이 발견되지 아니하였습니다.",
+        "bdlst_atn": "아니오",
+        "otcpr_bdlst_sf_atn": "해당사항없음",
+        "popt_ctr_atn": "아니오",
+        "mg_mth": "메디포스트(주)가 이뮤니크(주)를 흡수합병함\n- 합병회사(존속회사) : 메디포스트(주)(코스닥 상장법인)\n- 피합병회사(소멸회사) : 이뮤니크(주)(주권 비상장법인)",
+        "mg_stn": "소규모합병",
+        "mg_pp": "메디포스트(주)는 세포치료제 연구개발 사업을 영위하는 종속회사인 이뮤니크(주)를 흡수합병하여 양사의 연구개발 역량과 경영자원을 통합하고, 사업 운영의 효율성을 제고하고자 합니다. 본 합병을 통해 연구개발 자원을 효율적으로 배분하고 의사결정 체계를 일원화하는 한편, 별도 법인 운영에 따른 관리비용을 절감함으로써 중장기적인 사업 경쟁력 강화 및 기업가치 제고를 도모하고자 합니다.",
+        "mg_rt": "메디포스트(주) : 이뮤니크(주) = 1:0.0980692",
+        "mg_rt_bs": "본건 합병당사회사인 메디포스트(주)와 이뮤니크(주)는 계열회사 관계에 있고, 메디포스트(주)는 코스닥시장에 상장되어 있는 법인이며, 이뮤니크(주)는 비상장법인인 바, 본건 합병은 자본시장법 제165조의4, 시행령 제176조의5, 발행공시규정 제5-13조 및 시행세칙 제4~8조에 따라, 합병법인(메디포스트(주), 코스닥 상장)은 기준시가를, 피합병법인(이뮤니크(주), 비상장)은 본질가치(자산가치×1 + 수익가치×1.5)÷2.5를 합병가액으로 적용하였습니다.\n\n\n1) 메디포스트(주)(합병법인)의 합병가액 산정\n\n주권상장법인의 합병가액은 「자본시장과 금융투자업에 관한 법률 시행령」 제176조의5 제1항 제2호 가목에 따라 원칙적으로 기준시가를 적용하되 기준시가가 자산가치보다 낮은 경우에는 자산가치로 할 수 있도록 되어 있습니다. 존속회사인 메디포스트(주)의 경우 기준시가가 자산가치보다 높아 기준시가를 합병가액으로 산정하였습니다.\n\n메디포스트(주)의 기준시가는 자본시장법 시행령 제176조의5 제1항 제1호에 따라 합병을 위한 이사회결의일(2026년 12월 7일)과 합병계약을 체결하는 날(2026년 12월 8일)중 앞서는 날의 전일(2026년 12월 6일)을 기산일로 하여, 최근 1개월간의 거래량 가중산술평균종가, 최근 1주일간의 거래량 가중산술평균종가, 최근일의 종가를 산술평균한 가액으로 산정하였습니다. 합병가액 산정 시, 산술평균가액에 할증 또는 할인을 적용하지 않았습니다.\n\n- 1개월 가중산술평균종가(2026년 11월 09일 ~ 2026년 12월 04일) : 8,558원\n- 1주일 가중산술평균종가(2026년 11월 30일~ 2026년 12월 04일) : 9,402원\n- 최근일 종가(2026년 12월 04일) : 9,540원\n- 기준시가(산술평균가액) : 9,167원\n- 합병가액 : 9,167원/주\n\n\n2) 이뮤니크(주)(피합병법인)의 합병가액 산정\n\n「자본시장과 금융투자업에 관한 법률 시행령」  제176조의5 및 「증권의 발행 및 공시 등에 관한 규정」 제5-13조와 동 규정 시행세칙 제4조 내지 제8조의 규정에 의거하여 주권비상장법인인 이뮤니크(주) 합병가액은 자산가치와 수익가치를 각각 1과 1.5의 비율로 가중산술평균한 가액(이하 \"본질가치\")으로 산정하였습니다.\n\n- 본질가치[(Ax1+Bx1.5)÷2.5] : 899원/주\n A. 자산가치 : 331원/주\n B. 수익가치 : 1,278원/주\n- 합병가액 : 899원/주\n\n\n3) 산출결과\n\n상기와 같이 합병법인이 피합병법인을 흡수합병함에 있어서 합병비율의 기준이 되는 합병당사회사의 보통주 주당평가액은 합병법인과 피합병법인이 각각 9,167원과 899원으로 산출되었습니다.\n\n이에 따라 합병비율은 1 : 0.0980692 (메디포스트(주) : 이뮤니크(주))로 결정되었습니다.\n\n합병가액 및 합병비율에 대한 자세한 사항은 본 공시의 첨부서류인 외부평가기관의 평가의견서를 참고하시기 바랍니다.",
+        "mgnstk_ostk_cnt": "42,333",
+        "mgptncmp_cmpnm": "이뮤니크(주) (IMMUNIQUE Inc.)",
+        "mgptncmp_mbsn": "면역세포치료제 연구개발",
+        "mgptncmp_rl_cmpn": "자회사",
+        "rbsnfdtl_tast": "2,753,650,501",
+        "rbsnfdtl_tdbt": "2,022,736,253",
+        "rbsnfdtl_teqt": "730,914,248",
+        "rbsnfdtl_cpt": "1,104,166,500",
+        "rbsnfdtl_nic": "-1,984,388,568",
+        "eadtat_intn": "서우회계법인",
+        "eadtat_op": "적정",
+        "nmgcmp_rlst_atn": "해당사항없음",
+        "mgsc_mgctrd": "2026년 12월 08일",
+        "mgsc_shddstd": "2026년 12월 22일",
+        "mgsc_mgop_rcpd_bgd": "2026년 12월 22일",
+        "mgsc_mgop_rcpd_edd": "2027년 01월 05일",
+        "mgsc_cdobprpd_bgd": "2027년 01월 07일",
+        "mgsc_cdobprpd_edd": "2027년 02월 10일",
+        "mgsc_mgdt": "2027년 02월 11일",
+        "mgsc_ergmd": "2027년 02월 12일",
+        "mgsc_mgrgsprd": "2027년 02월 12일",
+        "mgsc_nstklstprd": "2027년 03월 04일"
+      },
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "메디포스트의 회사합병결정 신규 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(폴라리스AI) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900845",
+      "published": "2026-12-07T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "폴라리스AI의 최대주주변경 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(경남제약) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900753",
+      "published": "2026-12-07T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "경남제약의 최대주주변경 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(그린플러스) [기재정정]최대주주변경을수반하는주식양수도계약체결",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900723",
+      "published": "2026-12-07T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "그린플러스의 경영권 인수계약 정정 공시."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "티슈진 임상 또 실패 … 사모펀드도 울었다",
+      "link": "https://www.mk.co.kr/news/stock/12229123",
+      "published": "2026-12-08T17:41:19+09:00",
+      "keywords": [
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "임상 실패로 인한 CB 투자 PEF 및 VC의 손실 발생 건입니다."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "US law firms warm to private equity suitors",
+      "link": "https://www.ft.com/content/d427fb68-c265-4564-b36c-28ac68f18351?syn-25a6b1a6=1",
+      "published": "2026-12-08T14:00:08+09:00",
+      "keywords": [
+        "private equity"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국 로펌들의 사모펀드 투자를 위한 구조 변화 흐름."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(성호전자) [첨부추가]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000406",
+      "published": "2026-12-07T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details": {
+        "corp_name": "성호전자",
+        "bddd": "2026년 12월 07일",
+        "od_a_at_t": "1",
+        "od_a_at_b": "0",
+        "adt_a_atn": "참석",
+        "rs_sm_atn": "아니오",
+        "ex_sm_r": "본 합병은 합병신주를 발행하지 않는 무증자합병 방식으로 진행하므로,본 합병의 과정에서는 증권신고서 제출이 필요한 증권의 모집이나 매출이 이루어지지 않습니다.",
+        "exevl_atn": "미해당",
+        "exevl_bs_rs": "자본시장과 금융투자업에 관한 법률 제165조의4 및 동법 시행령 제176조의5 제8항 제2호 나목 단서에 의거하여, 다른 회사의 발행 주식 총수를 소유하고 있는 회사가 그 다른 회사를 합병하면서 신주를 발행하지 않는 경우에는 합병가액의 적정성에 대한 외부평가기관의 평가를 받을 의무가 없는 바, 존속회사는 선행합병이 완료됨에 따라 합병기일 현재 소멸회사의 발행주식 총수를 소유하게 되어 본 합병은 이에 해당하므로 위 규정에 따라 외부평가기관의 평가를 거치지 아니하였습니다.",
+        "bdlst_atn": "해당사항없음",
+        "otcpr_bdlst_sf_atn": "해당사항없음",
+        "popt_ctr_atn": "아니오",
+        "mg_mth": "성호전자㈜가 ㈜디이에스를 흡수합병-존속회사: 성호전자㈜-소멸회사: ㈜디이에스",
+        "mg_stn": "소규모합병",
+        "mg_pp": "존속회사가 소멸회사를 통합함으로써 시너지 창출, 사업 경쟁력 강화 및 경영 효율성 제고를 하고자 합니다. 또한 지배구조 단순화를 통해 합병 후 존속회사의 지속적인 성장과 그에 따른 주주가치 극대화를 실현하고자 합니다.",
+        "mg_rt": "성호전자㈜ : ㈜디이에스 = 1.0000000 : 0.0000000(무증자 합병)",
+        "mg_rt_bs": "존속회사인 성호전자㈜는 선행합병의 완료에 따라 합병기일 현재 소멸회사인 ㈜디이에스의 발행주식 100%를  소유하게 되며, 본 합병은 존속회사가 소멸회사의 주식에 대해 신주를 발행하지 않는 무증자 방식이므로 합병비율은 1.0000000 : 0.0000000 으로 산출하였습니다.",
+        "mgptncmp_cmpnm": "㈜디이에스 (DES Co., Ltd.)",
+        "mgptncmp_mbsn": "반도체 제조 장비 제작 및 개발업",
+        "mgptncmp_rl_cmpn": "자회사",
+        "rbsnfdtl_tast": "18,125,941,164",
+        "rbsnfdtl_tdbt": "5,378,158,916",
+        "rbsnfdtl_teqt": "12,747,782,248",
+        "rbsnfdtl_cpt": "200,000,000",
+        "rbsnfdtl_sl": "27,870,687,891",
+        "rbsnfdtl_nic": "5,181,290,110",
+        "eadtat_intn": "다산회계법인",
+        "eadtat_op": "적정",
+        "nmgcmp_rlst_atn": "해당사항없음",
+        "mgsc_mgctrd": "2026년 12월 08일",
+        "mgsc_shddstd": "2026년 12월 22일",
+        "mgsc_mgop_rcpd_bgd": "2026년 12월 22일",
+        "mgsc_mgop_rcpd_edd": "2027년 01월 05일",
+        "mgsc_cdobprpd_bgd": "2027년 01월 06일",
+        "mgsc_cdobprpd_edd": "2027년 02월 10일",
+        "mgsc_mgdt": "2027년 03월 02일",
+        "mgsc_ergmd": "2027년 03월 02일",
+        "mgsc_mgrgsprd": "2027년 03월 02일"
+      },
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "성호전자의 합병 관련 첨부추가 정정 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(금양) [기재정정]주요사항보고서(회사분할결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000164",
+      "published": "2026-12-07T00:00:00+09:00",
+      "keywords": [
+        "회사분할결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "금양의 회사분할결정 기재정정 공시."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "흥국화재 후순위채 수요예측 미매각…1천억 모집에 600억 참여",
+      "link": "https://www.yna.co.kr/view/AKR20261208163200008",
+      "published": "2026-12-08T17:22:22+09:00",
+      "keywords": [
+        "매각"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "흥국화재 후순위채 발행 과정의 미매각 발생 소식입니다."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "[IPO챗] 선박 전력제어 기업 케이티이 \"데이터센터 사업 확대\"",
+      "link": "https://www.yna.co.kr/view/AKR20261208102500008",
+      "published": "2026-12-08T13:31:10+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "케이티이의 코닥 상장 추진 및 사업 계획 발표입니다."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "macro",
+      "title": "JP모건 “올해 세계 M&A 시장 2021년 이후 가장 컸다”",
+      "link": "https://www.mk.co.kr/news/stock/12228860",
+      "published": "2026-12-08T14:57:31+09:00",
+      "keywords": [
+        "사모펀드"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "글로벌 M&A 시장 동향 및 PEF 투자 비중 분석 보고서입니다."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Federal Reserve officials are set to raise interest rates by a quarter point Wednesday for the second time in three months, and a growing number of them think more increases will be needed next year",
+      "link": "https://www.wsj.com/economy/central-banking/fed-meeting-interest-rate-hike-0d2aefc9?mod=rss_socialeconomyfeed",
+      "published": "2026-12-08T19:30:00+09:00",
+      "keywords": [
+        "interest rate"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "미 연준 기준금리 인상 전망 및 통화정책 방향."
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "macro",
+      "title": "SpaceX-Tesla Merger Fails to Launch",
+      "link": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=rss_markets_main",
+      "published": "2026-12-08T06:28:00+09:00",
+      "keywords": [
+        "merger"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "테슬라·스페이스X 합병 무산 및 기술주 하락 시황."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Chinese exports jumped more than 30% from a year earlier in November, putting the country on track to surpass its $1.19 trillion trade surplus last year",
+      "link": "https://www.wsj.com/economy/trade/chinas-export-machine-roared-on-in-november-8671a9b0?mod=rss_socialeconomyfeed",
+      "published": "2026-12-08T13:13:00+09:00",
+      "keywords": [
+        "trade"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "중국 수출 급증 및 무역수지 관련 거시 경제 뉴스"
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "macro",
+      "title": "U.S. Stocks Fall as Flight From Tech Continues",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942?mod=rss_markets_main",
+      "published": "2026-12-08T08:01:00+09:00",
+      "keywords": [
+        "merger"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "머스크 기업 합병 무산에 따른 미 증시 하락 시황."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "macro",
+      "title": "與 주총 개혁 먼저…의무공개매수제는 여야 재논의",
+      "link": "https://www.mk.co.kr/news/stock/12229275",
+      "published": "2026-12-08T20:58:46+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "의무공개매수제 도입 등 자본시장법 개정 논의 현황입니다."
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "China’s Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech",
+      "link": "https://www.wsj.com/world/china/chinas-politburo-sticks-to-policy-playbook-while-quietly-sharpening-focus-on-tech-cc1b4537?mod=rss_worldnews",
+      "published": "2026-12-08T17:32:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "중국 정치국회의의 기술 분야 지원 및 거시 정책 방향."
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "China’s Export Machine Roared On in November",
+      "link": "https://www.wsj.com/economy/trade/chinas-export-machine-roared-on-in-november-8671a9b0?mod=rss_worldnews",
+      "published": "2026-12-08T13:13:00+09:00",
+      "keywords": [
+        "China",
+        "trade"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "중국 11월 수출 급증 및 무역수지 흑자 동향."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply",
+      "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_socialeconomyfeed",
+      "published": "2026-12-08T19:15:00+09:00",
+      "keywords": [
+        "yields",
+        "Treasury"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "미 국채 금리 상승 및 유로존 국채 금리 동향."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Reserve Bank of Australia Holds Rates Steady but Remains Vigilant on Inflation",
+      "link": "https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-holds-rates-steady-but-remains-vigilant-on-inflation-96dcd4da?mod=rss_socialeconomyfeed",
+      "published": "2026-12-08T13:12:00+09:00",
+      "keywords": [
+        "interest rate",
+        "inflation"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "호주 중앙은행의 기준금리 동결 및 물가 전망."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "배터리 소재업계 \"생산세액공제, 직접 환급 필요…수출에도 적용해야\"",
+      "link": "https://www.hankyung.com/article/202612087271i",
+      "published": "2026-12-08T18:25:36+09:00",
+      "keywords": [
+        "수출"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "배터리 소재 업계의 세제 혜택 및 정책 건의"
+    }
+  ]
+}
