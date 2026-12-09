@@ -44,3 +44,4 @@
 ## 관련 딜·뉴스
 - [McCormick, Unilever 식품사업과 결합(약 650억 달러)…영국 CMA, Colman's 매각을 시정조치로 검토](../2026/2026-03-31-mccormick-unilever-foods.md) — 영국 심사를 받는 미국 소비재 기업의 대형 크로스보더 거래
 - [BASF, Evonik 인수 추진 중단…주당 24유로 제안 두 차례 거절당한 뒤 철회](../2026/2026-10-30-basf-evonik.md) — 제안 단계에서 멈춘 유럽 대형 인수 시도와 비교
+- [Advent·Bain Capital, 항공부품사 Melrose에 주당 최대 705.4펜스 인수 제안](../2026/2026-12-09-advent-bain-melrose.md) — 같은 영국 확정 제안 기한이 적용되는 거래

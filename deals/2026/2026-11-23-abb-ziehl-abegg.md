@@ -44,3 +44,4 @@ ABB가 모터·드라이브 사업에 팬과 일체형 모터를 더해 공조(H
 ## 관련 딜·뉴스
 - [SoftBank의 ABB 로봇사업부 인수(EV 약 54억 달러), 중국 당국이 중국 사업 이전 불허](../2025/2025-10-08-softbank-abb-robotics.md) — 같은 회사(ABB)가 로봇 사업은 파는 반대편 거래
 - [Blackstone 데이터센터 리츠 BXDC, AWS 데이터센터 13곳 포트폴리오(약 50억 달러) 지분 75% 인수](../2026/2026-11-16-blackstone-digital-infrastructure-trust-aws-data-centers.md) — 데이터센터 수요에 기댄 같은 달 거래
+- [삼성전자, 미국 데이터센터 냉각업체 Modexus(옛 Modine)를 주당 267.35달러 현금에 인수](../2026/2026-12-08-samsung-electronics-modexus.md) — 데이터센터 냉각 수요를 노린 다음 달 대형 인수

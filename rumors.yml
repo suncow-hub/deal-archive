@@ -4,6 +4,44 @@
 # - status: 미확인 / 사실로 확인 / 부인 / 소멸
 #   (사실로 확인되면 deal 에 딜 노트 id, 30일간 새 소식이 없으면 소멸)
 # - credibility: 낮음 / 중간  (공신력 높은 출처로 확인되면 소문이 아니라 딜 노트로 간다)
+- id: 2026-12-10-sk-innovation-incheon-petrochem-vitol
+  first_seen: 2026-12-10
+  last_seen: 2026-12-10
+  title: "SK이노베이션, SK인천석유화학 지분 50% Vitol에 매각 추진설"
+  claim: "SK이노베이션이 자회사 SK인천석유화학 지분 절반을 원자재 거래회사 Vitol에 넘겨 공동경영하는 방안을 협의 중이며 연내 계약이 목표라는 보도가 나왔다. 회사는 구체적으로 확정된 바 없다는 입장이다."
+  companies: ["SK이노베이션", "SK인천석유화학", "Vitol"]
+  sources:
+    - {name: "헤럴드경제", url: "https://biz.heraldcorp.com/article/10964547", credibility: 중간}
+    - {name: "서울경제", url: "https://m.sedaily.com/article/20124769", credibility: 중간}
+  why_watch: "전체 기업가치가 약 4조 원으로 거론돼, 사실이면 SK그룹이 2조 원 안팎을 확보하는 대형 재무구조 개선 거래가 된다."
+  status: 미확인
+  status_note: ""
+  deal: null
+- id: 2026-12-10-kdb-life-ibk-pension-insurance-merger
+  first_seen: 2026-12-10
+  last_seen: 2026-12-10
+  title: "KDB생명·IBK연금보험 합병 검토설"
+  claim: "산업은행과 IBK기업은행이 보험 자회사 KDB생명과 IBK연금보험을 합치는 방안을 검토 중이라는 보도가 나왔다. 산업은행은 여러 대안을 찾고 있으나 정해진 것은 없다고 밝혔다."
+  companies: ["산업은행", "KDB생명", "IBK기업은행", "IBK연금보험"]
+  sources:
+    - {name: "한국경제 (제목 기준)", url: "https://www.hankyung.com/article/202612098693i", credibility: 중간}
+    - {name: "이비엔(EBN)", url: "https://www.ebn.co.kr/news/articleView.html?idxno=1734306", credibility: 중간}
+  why_watch: "사실이면 일곱 차례 매각에 실패한 KDB생명을 국책은행끼리 합병으로 정리하는 첫 시도가 되며, 자본확충 부담을 누가 질지가 쟁점이다."
+  status: 미확인
+  status_note: ""
+  deal: null
+- id: 2026-12-10-pif-ea-savvy-games-combination
+  first_seen: 2026-12-10
+  last_seen: 2026-12-10
+  title: "사우디 PIF, EA와 Savvy Games 결합 임박설"
+  claim: "사우디 국부펀드 PIF가 게임사 Electronic Arts와 산하 Savvy Games Group을 합치는 거래에 가까워졌다는 Financial Times 보도가 나왔다. 공식 발표는 없다."
+  companies: ["PIF", "Electronic Arts", "Savvy Games Group"]
+  sources:
+    - {name: "Financial Times (제목 기준)", url: "https://www.ft.com/content/b91adad7-1ab5-43fd-909b-de193e12491c", credibility: 중간}
+  why_watch: "사실이면 국부펀드가 가진 대형 게임 자산이 한 회사로 묶인다."
+  status: 미확인
+  status_note: ""
+  deal: null
 - id: 2026-12-09-naver-financial-dunamu-collapse-risk
   first_seen: 2026-12-09
   last_seen: 2026-12-09
@@ -320,7 +358,7 @@
   deal: null
 - id: 2026-11-14-samsung-modine-acquisition
   first_seen: 2026-11-14
-  last_seen: 2026-11-14
+  last_seen: 2026-12-10
   title: "삼성전자, 美 데이터센터 냉각업체 Modine 인수 협상설"
   claim: "삼성전자가 미국 냉난방·데이터센터 냉각업체 Modine 인수를 협상 중이며 수 주 안에 계약이 나올 수 있다는 Bloomberg 보도가 나왔다. 삼성전자는 확인해 줄 수 없다는 입장이고 가격은 알려지지 않았다."
   companies: ["삼성전자", "Modine"]
@@ -328,9 +366,9 @@
     - {name: "한국경제 (Bloomberg 인용)", url: "https://www.hankyung.com/article/2026111358131", credibility: 중간}
     - {name: "연합뉴스", url: "https://www.yna.co.kr/view/AKR20261113121300009", credibility: 중간}
   why_watch: "사실이면 2025년 FläktGroup 인수에 이은 삼성전자의 데이터센터 공조 분야 두 번째 인수로, 시가총액(약 56억 달러) 기준 하만 이후 최대 규모가 될 수 있다."
-  status: 미확인
-  status_note: ""
-  deal: null
+  status: 사실로 확인
+  status_note: "2026-12-08 삼성전자가 Modexus(옛 Modine) 인수 계약을 발표"
+  deal: 2026-12-08-samsung-electronics-modexus
 - id: 2026-11-13-kt-cloud-fundraising
   first_seen: 2026-11-13
   last_seen: 2026-11-13

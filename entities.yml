@@ -4374,3 +4374,246 @@ Colony IM:
     points:
       - "2026 Blackstone과 함께 Accor의 Essendi 지분 30.7% 인수"
     as_of: "2026-12-09"
+삼성전자:
+  type: 기업
+  country: 한국
+  aliases: ["Samsung Electronics", "Samsung"]
+  krx: "005930"
+  profile:
+    about: "한국의 반도체·스마트폰·가전 기업."
+    business: "메모리·시스템 반도체, 스마트폰, 가전, 공조"
+    edge: "메모리 반도체의 생산 규모와 기술력"
+    owner: "유가증권시장 상장사"
+    points:
+      - "2026 미국 데이터센터 냉각업체 Modexus 인수 계약 (약 145억 달러, 역대 최대)"
+    as_of: "2026-12-10"
+Modexus Solutions:
+  type: 기업
+  country: 미국
+  aliases: ["Modexus", "Modine", "Modine Manufacturing", "모덱서스"]
+  ticker: "NYSE:MOD"
+  profile:
+    about: "1916년 세워진 미국 열관리·냉각 설비 회사 (옛 Modine)."
+    business: "데이터센터 냉각, 상업용 공조"
+    edge: "데이터센터 냉각 설비 생산 기반"
+    owner: "뉴욕증권거래소 상장사. 삼성전자가 인수 계약"
+    points:
+      - "2026 삼성전자가 주당 267.35달러 현금에 인수하기로 계약"
+    as_of: "2026-12-10"
+"Gibson, Dunn & Crutcher":
+  type: 법률 자문사
+  country: 미국
+  aliases: ["Gibson Dunn"]
+  profile:
+    about: "미국의 대형 국제 로펌."
+    business: "기업 인수합병, 소송, 규제 자문"
+    edge: "대형 거래·소송 자문 경험"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-10"
+Nexans:
+  type: 기업
+  country: 유럽
+  aliases: ["넥상스"]
+  ticker: "EURONEXT:NEX"
+  profile:
+    about: "프랑스의 전선·케이블 회사."
+    business: "송배전 케이블, 건물용 전선, 전기화 설비"
+    edge: "유럽 전력망 케이블의 기술력과 생산 기반"
+    owner: "파리 증시 상장사. Bpifrance가 주요 주주"
+    points:
+      - "2026 북미 전선업체 Viakable을 44억 달러에 인수하기로 계약"
+    as_of: "2026-12-10"
+Viakable:
+  type: 기업
+  country: 기타
+  aliases: ["비아케이블"]
+  profile:
+    about: "멕시코에 기반을 둔 북미 전선·케이블 회사."
+    business: "전력·전기화용 전선"
+    edge: "매출 약 65%가 나오는 미국 시장 기반"
+    owner: "멕시코 Xignux의 자회사. Nexans가 인수 계약"
+    as_of: "2026-12-10"
+Xignux:
+  type: 기업
+  country: 기타
+  aliases: []
+  profile:
+    about: "멕시코의 산업 그룹."
+    business: "전선(Viakable, 매각 계약) 등 산업 사업"
+    edge: "북미 전력·산업재 사업 경험"
+    points:
+      - "2026 전선 자회사 Viakable을 Nexans에 매각하기로 계약"
+    as_of: "2026-12-10"
+PJT Partners:
+  type: 재무 자문사
+  country: 미국
+  aliases: []
+  ticker: "NYSE:PJT"
+  profile:
+    about: "미국의 독립 투자은행(부티크)."
+    business: "M&A 자문, 구조조정 자문"
+    edge: "대형 거래·구조조정 자문 경험"
+    owner: "뉴욕증권거래소 상장사"
+    as_of: "2026-12-10"
+Société Générale:
+  type: 재무 자문사
+  country: 유럽
+  aliases: ["Societe Generale", "SocGen", "소시에테제네랄"]
+  ticker: "EURONEXT:GLE"
+  profile:
+    about: "프랑스의 대형 은행."
+    business: "은행, 투자은행, 인수금융"
+    edge: "유럽 기업금융 네트워크"
+    owner: "파리 증시 상장사 (지분 분산)"
+    as_of: "2026-12-10"
+"White & Case":
+  type: 법률 자문사
+  country: 미국
+  aliases: []
+  profile:
+    about: "미국 뉴욕에 본사를 둔 대형 국제 로펌."
+    business: "기업 인수합병, 금융, 국제중재"
+    edge: "여러 나라에 걸친 거래 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-10"
+Advent:
+  type: PE·VC
+  country: 미국
+  aliases: ["Advent International", "어드벤트"]
+  profile:
+    about: "미국 보스턴에 본사를 둔 글로벌 사모투자 운용사."
+    business: "기업 바이아웃"
+    edge: "여러 나라에 걸친 바이아웃 경험"
+    owner: "비상장 파트너십"
+    points:
+      - "2026 Bain Capital과 영국 Melrose 인수 제안"
+    as_of: "2026-12-10"
+Melrose Industries:
+  type: 기업
+  country: 유럽
+  aliases: ["Melrose", "멜로즈"]
+  ticker: "LSE:MRO"
+  profile:
+    about: "영국의 항공 엔진·기체 부품 회사."
+    business: "GKN Aerospace를 통한 항공 부품"
+    edge: "항공 엔진·기체 부품 공급"
+    owner: "런던증권거래소 상장사"
+    points:
+      - "2026 Advent·Bain Capital 컨소시엄이 주당 최대 705.4펜스 인수 제안"
+    as_of: "2026-12-10"
+I Squared Capital:
+  type: PE·VC
+  country: 미국
+  aliases: ["I Squared"]
+  profile:
+    about: "미국의 인프라 전문 투자 운용사."
+    business: "에너지·통신·운송 등 인프라 투자"
+    edge: "인프라 자산 운영 경험"
+    as_of: "2026-12-10"
+InfraVia:
+  type: PE·VC
+  country: 유럽
+  aliases: ["InfraVia Capital Partners"]
+  profile:
+    about: "프랑스의 인프라 전문 투자 운용사."
+    business: "통신·에너지 등 인프라 투자"
+    edge: "유럽 인프라 투자 경험"
+    as_of: "2026-12-10"
+Ströer:
+  type: 기업
+  country: 유럽
+  aliases: ["Stroeer", "Stroer", "Ströer SE & Co. KGaA", "슈트뢰어"]
+  ticker: "XETR:SAX"
+  profile:
+    about: "독일의 옥외광고 회사."
+    business: "옥외광고판·디지털 스크린 광고"
+    edge: "독일 전역의 옥외광고망"
+    owner: "독일 증시 상장사. Udo Müller와 Dirk Ströer가 약 44% 보유"
+    points:
+      - "2026 I Squared·InfraVia가 주당 44.75유로 공개매수"
+    as_of: "2026-12-10"
+Clearlake Capital:
+  type: PE·VC
+  country: 미국
+  aliases: ["Clearlake"]
+  profile:
+    about: "미국 캘리포니아의 사모투자 운용사."
+    business: "기업 바이아웃, 크레딧"
+    edge: "스포츠 등 대형 바이아웃 경험"
+    owner: "비상장"
+    as_of: "2026-12-10"
+Troon:
+  type: 기업
+  country: 미국
+  aliases: ["Troon Golf", "트룬골프"]
+  profile:
+    about: "세계 최대 골프장·클럽 위탁운영 회사."
+    business: "골프장과 클럽의 운영 대행"
+    edge: "골프장을 대부분 소유하지 않고 세계 여러 곳을 운영"
+    owner: "비상장. TPG·Leonard Green이 Clearlake에 매각 계약"
+    as_of: "2026-12-10"
+"Leonard Green & Partners":
+  type: PE·VC
+  country: 미국
+  aliases: ["Leonard Green", "LGP"]
+  profile:
+    about: "미국 로스앤젤레스의 사모투자 운용사."
+    business: "소비재·서비스 기업 바이아웃"
+    edge: "소비재·서비스 분야 투자 경험"
+    owner: "비상장 파트너십"
+    as_of: "2026-12-10"
+Baird:
+  type: 재무 자문사
+  country: 미국
+  aliases: ["Robert W. Baird"]
+  profile:
+    about: "미국의 중견 투자은행·자산관리 회사."
+    business: "중견기업 M&A 자문, 자산관리"
+    edge: "중견기업 거래 자문"
+    owner: "비상장 (임직원 소유)"
+    as_of: "2026-12-10"
+"Moelis & Company":
+  type: 재무 자문사
+  country: 미국
+  aliases: ["Moelis"]
+  ticker: "NYSE:MC"
+  profile:
+    about: "미국의 독립 투자은행(부티크)."
+    business: "M&A 자문, 구조조정 자문"
+    edge: "독립 자문 중심의 거래 경험"
+    owner: "뉴욕증권거래소 상장사"
+    as_of: "2026-12-10"
+"Wachtell, Lipton, Rosen & Katz":
+  type: 법률 자문사
+  country: 미국
+  aliases: ["Wachtell", "Wachtell Lipton"]
+  profile:
+    about: "미국 뉴욕의 인수합병 전문 로펌."
+    business: "인수합병, 기업 지배구조, 소송"
+    edge: "대형 인수합병과 경영권 방어 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-10"
+Nscale:
+  type: 기업
+  country: 유럽
+  aliases: []
+  profile:
+    about: "영국의 AI용 데이터센터·클라우드 회사."
+    business: "AI용 GPU 클라우드, 데이터센터"
+    edge: "AI 연산 인프라 구축"
+    owner: "비상장"
+    points:
+      - "2026-12 자금 압박 속에 Anyscale 인수를 철회"
+    as_of: "2026-12-10"
+Anyscale:
+  type: 기업
+  country: 미국
+  aliases: []
+  profile:
+    about: "미국의 AI 소프트웨어 스타트업."
+    business: "AI 작업을 여러 컴퓨터에 나눠 돌리는 소프트웨어"
+    edge: "오픈소스 분산처리 도구 Ray를 만든 팀"
+    owner: "비상장"
+    points:
+      - "2026 Nscale의 16.5억 달러 인수가 무산"
+    as_of: "2026-12-10"

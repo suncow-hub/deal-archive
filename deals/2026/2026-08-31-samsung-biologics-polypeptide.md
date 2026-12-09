@@ -47,3 +47,4 @@
 
 ## 관련 딜·뉴스
 - [Viatris, Pacira BioSciences를 주당 36.5달러(지분가치 약 16.5억 달러)에 인수, 공개매수 개시](../2026/2026-10-08-viatris-pacira-biosciences.md) — 같은 시기 바이오 기업 공개매수 인수
+- [삼성전자, 미국 데이터센터 냉각업체 Modexus(옛 Modine)를 주당 267.35달러 현금에 인수](../2026/2026-12-08-samsung-electronics-modexus.md) — 같은 해 삼성 계열사의 해외 상장사 인수

@@ -1228,3 +1228,29 @@
   deal: 2026-12-07-securonix-opentext-cybersecurity-smbc
   related: [인수금융]
   memo: ""
+
+- id: cfius
+  term: CFIUS (외국인투자심의위원회)
+  en: Committee on Foreign Investment in the United States
+  category: 공시·규제
+  match: [CFIUS, 외국인투자심의위원회]
+  aliases: [시피우스, 국가안보 심사]
+  short: 외국 회사가 미국 회사를 살 때 미국의 안보에 문제가 없는지 따져보는 미국 정부 위원회. 문제가 있으면 거래에 조건을 달거나 막도록 할 수 있다.
+  more: 반도체·데이터·인프라처럼 민감한 분야일수록 심사가 까다롭다. 그래서 해외 기업의 미국 인수 계약에는 이 승인이 종결 조건으로 자주 들어간다.
+  example: 삼성전자의 Modexus 인수는 CFIUS 승인이 종결 조건 중 하나다.
+  deal: 2026-12-08-samsung-electronics-modexus
+  related: [반독점 심사]
+  memo: ""
+
+- id: put-call-option
+  term: 풋옵션 / 콜옵션
+  en: Put Option / Call Option
+  category: 딜 구조
+  match: [풋·콜옵션, 풋옵션, 콜옵션]
+  aliases: [put option, call option]
+  short: 풋옵션은 정해진 값에 팔 수 있는 권리, 콜옵션은 정해진 값에 살 수 있는 권리. 권리를 가진 쪽은 쓸지 말지 고를 수 있다.
+  more: 지분을 한 번에 넘기지 않고 나중에 사고팔 때 양쪽이 서로 권리를 나눠 갖는 방식으로 자주 쓰인다.
+  example: I Squared·InfraVia는 Ströer 주요 주주 지분 약 30%를 풋·콜옵션으로 인수하기로 했다.
+  deal: 2026-12-09-i-squared-infravia-stroeer
+  related: [공개매수]
+  memo: ""

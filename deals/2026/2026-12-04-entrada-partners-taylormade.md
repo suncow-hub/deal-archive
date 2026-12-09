@@ -44,3 +44,4 @@
 ## 관련 딜·뉴스
 - [Partners Group, 야구용품 업체 Rawlings 과반 지분 인수…MLB·기존 주주는 지분 유지](../2026/2026-11-19-partners-group-rawlings.md) — 같은 시기 PE의 미국 스포츠용품 브랜드 인수
 - [맥쿼리자산운용, 어펄마캐피탈로부터 화장품 ODM 화성코스메틱·나우코스 인수 완료](../2026/2026-09-19-macquarie-hwaseong-cosmetic-nowcos.md) — PE의 국내 소비재 기업 엑시트
+- [Clearlake, TPG·Leonard Green으로부터 골프장 운영사 Troon 인수](../2026/2026-12-09-clearlake-troon.md) — 같은 시기 골프 자산 PE 거래
