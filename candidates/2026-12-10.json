@@ -1,0 +1,582 @@
+{
+  "meta": {
+    "run_at": "2026-12-10T02:11:52.600092+09:00",
+    "window_start": "2026-12-08T20:11:52.600092+09:00",
+    "sources": {
+      "환율": "1일 추가 (최신 2026-12-09)",
+      "OpenDART 상세": "1건 성공, 3건 실패",
+      "OpenDART": "7건",
+      "WSJ Markets": "2/61",
+      "WSJ U.S. Business": "5/85",
+      "PR Newswire M&A": "12/20",
+      "한경 증권": "3/50",
+      "인베스트조선": "10/50",
+      "연합뉴스 마켓+": "14/120",
+      "매일경제 증권": "8/50",
+      "조선비즈": "2/100",
+      "FT M&A": "6/25",
+      "CNBC Business": "1/30",
+      "WSJ World News": "12/73",
+      "WSJ Economy": "7/36",
+      "한경 경제": "3/50",
+      "한경 국제": "1/50"
+    },
+    "gemini_tries": 11,
+    "gemini_model": "gemini-3.6-flash, gemini-3.8-flash",
+    "gemini": "성공 (81/81건 채점)",
+    "counts": {
+      "deal": 28,
+      "macro": 12,
+      "dropped": 41
+    }
+  },
+  "items": [
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Samsung to Buy Modexus for $14.5 Billion in AI Infrastructure Push",
+      "link": "https://www.wsj.com/business/deals/samsung-to-buy-modexus-solutions-9bd09d37?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-09T17:14:00+09:00",
+      "keywords": [
+        "to buy"
+      ],
+      "score": 10.0,
+      "score_by": "gemini",
+      "reason": "삼성전자의 145억 달러 규모 모덱서스 인수."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash",
+      "link": "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html",
+      "published": "2026-12-09T07:56:00+09:00",
+      "keywords": [
+        "acquire"
+      ],
+      "score": 10.0,
+      "score_by": "gemini",
+      "reason": "삼성전자의 모덱서스 인수 확정 공시 보도."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Samsung takes over US data centre cooling group in record $14.5bn swoop",
+      "link": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a?syn-25a6b1a6=1",
+      "published": "2026-12-09T10:49:33+09:00",
+      "keywords": [
+        "takeover"
+      ],
+      "score": 10.0,
+      "score_by": "gemini",
+      "reason": "삼성전자의 145억 달러 규모 역대급 M&A."
+    },
+    {
+      "source": "한경 증권",
+      "kind": "deal",
+      "title": "삼성전자, 美 모덱서스 19조에 인수…프리마켓서 하락 출발",
+      "link": "https://www.hankyung.com/article/2026120980516",
+      "published": "2026-12-09T08:08:10+09:00",
+      "keywords": [
+        "인수"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "삼성전자의 19조원 규모 대형 해외 M&A 건."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "삼성전자, 19조 M&A로 AI 인프라 투자…DX 자원배분 속도전",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980053.html",
+      "published": "2026-12-09T10:36:27+09:00",
+      "keywords": [
+        "인수",
+        "합병"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "삼성전자의 대규모 M&A 및 전략적 자원배분 분석."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "삼성전자, 美 공조업체 모덱서스 19조원에 인수…하만 넘어 최대 M&A",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980009.html",
+      "published": "2026-12-09T08:12:27+09:00",
+      "keywords": [
+        "인수",
+        "지분"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "삼성전자의 미국 공조업체 19조원 인수 상세 내용."
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
+      "link": "https://www.wsj.com/business/melrose-considering-11-44-billion-takeover-proposal-from-advent-4ae9ae18?mod=rss_markets_main",
+      "published": "2026-12-09T23:52:00+09:00",
+      "keywords": [
+        "takeover"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "Advent의 멜로즈 114억 달러 인수 제안."
+    },
+    {
+      "source": "한경 증권",
+      "kind": "deal",
+      "title": "[단독] 국책銀 보험 자회사 합친다…IBK연금보험·KDB생명 합병 추진",
+      "link": "https://www.hankyung.com/article/202612098693i",
+      "published": "2026-12-09T11:12:12+09:00",
+      "keywords": [
+        "합병"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "국책은행 자회사 간 M&A 추진 건으로 비중이 높음."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "SK이노베이션, 인천석화 지분 50% 매각 추진…원자재 큰손 비톨과 공동경영",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980185.html",
+      "published": "2026-12-09T17:33:31+09:00",
+      "keywords": [
+        "매각",
+        "지분",
+        "경영권"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "SK이노베이션의 주요 자회사 지분 매각 및 공동경영."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "[Deal Paper] 하만 닮은 삼성전자 모덱서스 M&A…'역삼각합병'으로 리스크 해소",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980072.html",
+      "published": "2026-12-09T17:15:17+09:00",
+      "keywords": [
+        "deal",
+        "합병"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "삼성전자 M&A의 역삼각합병 구조 등 상세 딜 분석."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "“펩타이드 인수땐 매출 7조 간다”…삼성바이오 목표가는 왜 하향? [오늘 나온 보고서]",
+      "link": "https://www.mk.co.kr/news/stock/12229553",
+      "published": "2026-12-09T08:54:35+09:00",
+      "keywords": [
+        "인수",
+        "유상증자"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "삼성바이오의 2.7조 유증 및 해외 CDMO 인수."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Melrose in talks over £8.8bn private equity takeover",
+      "link": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
+      "published": "2026-12-09T21:45:53+09:00",
+      "keywords": [
+        "takeover",
+        "private equity",
+        "in talks"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "글로벌 대형 PE의 88억 파운드 규모 바이아웃."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Saudi Arabia nears deal to combine EA and Savvy Games",
+      "link": "https://www.ft.com/content/b91adad7-1ab5-43fd-909b-de193e12491c?syn-25a6b1a6=1",
+      "published": "2026-12-09T06:41:31+09:00",
+      "keywords": [
+        "takeover",
+        "deal"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "사우디 PIF 산하 게임 포트폴리오 초대형 결합."
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
+      "link": "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744?mod=rss_markets_main",
+      "published": "2026-12-09T23:49:00+09:00",
+      "keywords": [
+        "to buy",
+        "deal"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "PE 간 20억 달러 규모 트룬골프 매각 합의."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Nexans Shares Fall After $4.4 Billion Deal to Buy Cable Maker Viakable",
+      "link": "https://www.wsj.com/business/earnings/nexans-to-buy-cable-maker-viakable-in-4-4-billion-deal-365c306a?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-09T18:41:00+09:00",
+      "keywords": [
+        "to buy",
+        "deal"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "넥상스의 44억 달러 규모 비아케이블 인수."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "수요예측 마치고도 한 달 새 8곳 공모 철회…리벨리온 등 IPO 대어도 내년으로",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980142.html",
+      "published": "2026-12-09T15:07:27+09:00",
+      "keywords": [
+        "IPO",
+        "IPO",
+        "상장"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "최근 IPO 시장 침체 및 주요 대어들의 철회 현황."
+    },
+    {
+      "source": "조선비즈",
+      "kind": "deal",
+      "title": "국책은행, KDB생명·IBK연금보험 합병 검토",
+      "link": "https://biz.chosun.com/stock/finance/2026/12/09/7QJJGBKFWRHFNFKCHHN23LRMOM/",
+      "published": "2026-12-09T21:16:11+09:00",
+      "keywords": [
+        "합병"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "국책은행 산하 보험사 구조조정 및 합병 검토."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "NatWest to shift £8.5bn in pensions obligations to Rothesay in record deal",
+      "link": "https://www.ft.com/content/73f28b39-371b-4927-a5fb-f5b454c79864?syn-25a6b1a6=1",
+      "published": "2026-12-09T14:00:25+09:00",
+      "keywords": [
+        "deal"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "85억 파운드 규모 연금 부채 이전 대형 딜."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(메디포스트) [첨부정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000352",
+      "published": "2026-12-08T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "국내 상장사의 주요 회사합병결정 공시."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Nscale Cans Planned Purchase of AI-Software Startup Anyscale",
+      "link": "https://www.wsj.com/business/deals/nscale-cans-planned-purchase-of-ai-software-startup-anyscale-83719acf?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-09T21:11:00+09:00",
+      "keywords": [
+        "to buy",
+        "initial public offering",
+        "deal"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "Nscale의 애니스케일 인수 철회 관련 소식."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "어렵게 상장해도 팔기 어렵다...공모주 급락에 발 묶인 FI들",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/08/2026120880115.html",
+      "published": "2026-12-09T07:00:00+09:00",
+      "keywords": [
+        "IPO",
+        "매각",
+        "지분",
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "IPO 시장 냉각에 따른 FI들의 회수(Exit) 난항."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "쿠시먼앤드웨이크필드, 수서동 로즈데일빌딩 매각 자문 완료",
+      "link": "https://www.yna.co.kr/view/AKR20261209045400008",
+      "published": "2026-12-09T09:36:22+09:00",
+      "keywords": [
+        "매각"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "2700억원 규모 강남 오피스 매각 거래."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Saudi tycoon sells part of Four Seasons hotel stake to Bill Gates",
+      "link": "https://www.ft.com/content/20e9977d-65ca-4691-962a-cb6efdfae8c1?syn-25a6b1a6=1",
+      "published": "2026-12-09T23:02:19+09:00",
+      "keywords": [
+        "stake"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "포시즌스 호텔 지분 매각 크로스보더 딜."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Nscale ditches $1.65bn acquisition to shore up finances",
+      "link": "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1",
+      "published": "2026-12-09T19:15:14+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "AI 데이터센터 관련 16.5억달러 인수 철회."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(와이지-원) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900719",
+      "published": "2026-12-09T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "국내 상장사 와이지-원의 최대주주 변경 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(코람코라이프인프라리츠) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800401",
+      "published": "2026-12-09T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "코람코라이프인프라리츠의 최대주주 변경 공시."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "코오롱 \"계열사 코오롱티슈진 주식 1천억원에 추가취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261209078000008",
+      "published": "2026-12-09T11:07:30+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "지주사의 미국 계열사 대상 1천억원 추가 지분 취득."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "자본조달 차질·IPO 지연 네오클라우드 늘고 있다",
+      "link": "https://www.yna.co.kr/view/AKR20261209072900009",
+      "published": "2026-12-09T10:52:23+09:00",
+      "keywords": [
+        "IPO",
+        "IPO"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "클라우드 기업들의 자금 조달 및 IPO 지연 현황."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "오늘밤 美금리인상보다 중요한 숫자…점도표로 내년 금리 읽기",
+      "link": "https://www.hankyung.com/article/202612090399i",
+      "published": "2026-12-10T00:05:20+09:00",
+      "keywords": [
+        "금리"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "미국 기준금리 결정 및 점도표 전망"
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "macro",
+      "title": "美퇴직연금, 대체투자 확대 길 열려",
+      "link": "https://www.mk.co.kr/news/stock/12230212",
+      "published": "2026-12-09T17:37:39+09:00",
+      "keywords": [
+        "사모펀드"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "미국 퇴직연금의 대체투자 규제 완화 흐름."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "A top aide to President Trump emailed the Federal Reserve’s board of governors with a message from the president calling for lower interest rates ahead of this week’s policy meeting",
+      "link": "https://www.wsj.com/economy/central-banking/interest-rates-trump-federal-reserve-062cecb1?mod=rss_socialeconomyfeed",
+      "published": "2026-12-09T20:41:00+09:00",
+      "keywords": [
+        "Fed",
+        "interest rate"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "연준 금리 결정 압박과 통화정책 경로"
+    },
+    {
+      "source": "조선비즈",
+      "kind": "macro",
+      "title": "‘주가 누르기 방지법’ 통과… 수혜 종목은?",
+      "link": "https://biz.chosun.com/stock/stock_general/2026/12/10/MNTGEM3BMEZTGZTGMI3WKY3DMM/",
+      "published": "2026-12-10T00:35:00+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "지주사 지배구조 및 밸류업 관련 세법 개정."
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports",
+      "link": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304?mod=rss_worldnews",
+      "published": "2026-12-09T22:35:00+09:00",
+      "keywords": [
+        "trade"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "EU의 대중 무역 규제 강화 움직임"
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "U.S. Treasury Yields Fall Ahead of Expected Fed Rate Hike",
+      "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0?mod=rss_socialeconomyfeed",
+      "published": "2026-12-09T18:20:00+09:00",
+      "keywords": [
+        "Fed",
+        "yields",
+        "Treasury"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국 국채 금리 및 통화정책 전망"
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "韓수출 '엔저 충격' 없다…환율보다 업황이 좌우",
+      "link": "https://www.hankyung.com/article/2026120900671",
+      "published": "2026-12-09T17:36:53+09:00",
+      "keywords": [
+        "환율",
+        "수출"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "엔저 환율이 한국 수출에 미치는 영향"
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "macro",
+      "title": "美5개주, 앤트로픽 지수편입 연기요청…\"변동성 커 연기금 위험\"",
+      "link": "https://www.yna.co.kr/view/AKR20261209004100091",
+      "published": "2026-12-09T04:17:43+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "AI 기업 지수 편입 관련 미국 연기금 규제 이슈."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "macro",
+      "title": "출범 앞둔 PEF연합회 ‘행동주의’ 가입자격 논란",
+      "link": "https://www.mk.co.kr/news/stock/12228918",
+      "published": "2026-12-09T07:50:00+09:00",
+      "keywords": [
+        "사모펀드"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "국내 PEF 업계 동향 및 행동주의 펀드 위상."
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Opinion | Trump’s Mystery Chip Policy",
+      "link": "https://www.wsj.com/opinion/trumps-mystery-chip-policy-d0759bf4?mod=rss_worldnews",
+      "published": "2026-12-09T07:14:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "미국의 대중 반도체 정책 불확실성"
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "China’s Industrial Spending Is Stoking a Costly ‘Arms Race’ for Everyone",
+      "link": "https://www.wsj.com/world/china/chinas-industrial-spending-is-stoking-a-costly-arms-race-for-everyone-410ac546?mod=rss_worldnews",
+      "published": "2026-12-08T20:55:00+09:00",
+      "keywords": [
+        "China",
+        "trade"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "중국 산업 보조금과 글로벌 무역 긴장"
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "China’s Inflationary Momentum Fades as Domestic Demand Stays Subdued",
+      "link": "https://www.wsj.com/economy/chinas-inflationary-momentum-fades-as-domestic-demand-stays-subdued-4fba88d6?mod=rss_socialeconomyfeed",
+      "published": "2026-12-09T13:28:00+09:00",
+      "keywords": [
+        "inflation",
+        "China"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "중국 내수 부진과 디플레이션 우려"
+    }
+  ]
+}
