@@ -1,0 +1,645 @@
+{
+  "meta": {
+    "run_at": "2026-12-11T02:11:43.199015+09:00",
+    "window_start": "2026-12-09T20:11:43.199015+09:00",
+    "sources": {
+      "환율": "1일 추가 (최신 2026-12-10)",
+      "OpenDART-B": "실패: ConnectTimeout",
+      "OpenDART-I": "실패: ConnectTimeout",
+      "OpenDART 상세": "0건 성공, 0건 실패",
+      "OpenDART": "0건",
+      "WSJ Markets": "1/61",
+      "WSJ U.S. Business": "3/85",
+      "PR Newswire M&A": "14/20",
+      "한경 증권": "0/50",
+      "인베스트조선": "14/50",
+      "연합뉴스 마켓+": "8/120",
+      "매일경제 증권": "8/50",
+      "조선비즈": "0/100",
+      "FT M&A": "7/25",
+      "CNBC Business": "0/30",
+      "WSJ World News": "8/71",
+      "WSJ Economy": "9/36",
+      "한경 경제": "5/50",
+      "한경 국제": "6/50"
+    },
+    "gemini_tries": 22,
+    "gemini_model": "gemini-3.5-flash, gemini-3.6-flash, gemini-3.8-flash",
+    "gemini": "성공 (71/71건 채점)",
+    "counts": {
+      "deal": 33,
+      "macro": 11,
+      "dropped": 27
+    }
+  },
+  "items": [
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "롯데·한화·DL, '석화 재편 1호' 여수 통합법인 출범 결의",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080201.html",
+      "published": "2026-12-10T18:21:01+09:00",
+      "keywords": [
+        "합병"
+      ],
+      "score": 10.0,
+      "score_by": "gemini",
+      "reason": "국내 석유화학 3사의 여수 사업 통합법인 출범."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "삼성, 역대 최대 19조 현금 베팅…9년만에 올인한 ‘회사’ 정체는?",
+      "link": "https://www.mk.co.kr/news/stock/12230684",
+      "published": "2026-12-10T09:21:22+09:00",
+      "keywords": [
+        "인수"
+      ],
+      "score": 10.0,
+      "score_by": "gemini",
+      "reason": "삼성전자의 19조 원 규모 역대급 초대형 크로스보더 M&A"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "이마트, 1조 규모 신종자본증권 발행…동서울터미널·센터필드 지분 매입",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080106.html",
+      "published": "2026-12-10T14:24:35+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "이마트의 1조원 자본조달 및 부동산 지분 매입."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "하만 닮은 삼성전자 모덱서스 M&A…'역삼각합병'으로 리스크 해소",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980178.html",
+      "published": "2026-12-10T07:00:00+09:00",
+      "keywords": [
+        "merger",
+        "인수",
+        "합병",
+        "경영권"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "삼성전자의 대형 해외 공조업체 M&A 구조 분석 건."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "deal",
+      "title": "[단독] HD현대, 페루에 2조 규모 국산 잠수함 수출 '초읽기'",
+      "link": "https://www.hankyung.com/article/2026121026801",
+      "published": "2026-12-10T18:03:40+09:00",
+      "keywords": [
+        "수출"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "HD현대의 2조 원 규모 페루 잠수함 수주 딜 소식이다."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "코오롱인더, 반도체·디스플레이 소재 사업 IMM PE에 매각",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080203.html",
+      "published": "2026-12-10T18:43:54+09:00",
+      "keywords": [
+        "매각",
+        "지분"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "코오롱인더의 핵심 사업부 IMM PE 매각 건."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "H&Q, 파이브가이즈 경영권 인수 확정…523억 투입해 지분 91% 확보",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080180.html",
+      "published": "2026-12-10T16:48:38+09:00",
+      "keywords": [
+        "인수",
+        "매각",
+        "지분",
+        "경영권",
+        "유상증자"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "H&Q의 파이브가이즈 국내 사업자 경영권 인수."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "업황 부침 속 원매자 찾은 SK인천석화…몸값 떠받치는 '부동산 가치'",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080092.html",
+      "published": "2026-12-10T13:55:44+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "SK인천석유화학 지분 매각 거래 건으로 유용한 딜 정보임."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "DL케미칼, 여천NCC 주식 1조1천742억원에 추가취득…지분율 50%",
+      "link": "https://www.yna.co.kr/view/AKR20261210184200008",
+      "published": "2026-12-10T21:36:51+09:00",
+      "keywords": [
+        "지분",
+        "상장"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "DL케미칼의 여천NCC 지분 추가 인수(1.1조 원 규모)."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "The London raider facing barbarians at its gate",
+      "link": "https://www.ft.com/content/88b6732c-942b-4ba9-8015-70a6141ed398?syn-25a6b1a6=1",
+      "published": "2026-12-10T14:00:21+09:00",
+      "keywords": [
+        "takeover",
+        "private equity"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "88억 파운드 규모 PE 컨소시엄의 공개 인수 제안"
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
+      "link": "https://www.wsj.com/business/melrose-considering-11-44-billion-takeover-proposal-from-advent-4ae9ae18?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-09T23:52:00+09:00",
+      "keywords": [
+        "takeover"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "Advent의 114억 달러 규모 멜로즈 인수 제안."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "ALIMENTATION COUCHE-TARD COMPLETES ACQUISITION OF CONTROLLING STAKE IN ŻABKA GROUP",
+      "link": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-completes-acquisition-of-controlling-stake-in-abka-group-302963594.html",
+      "published": "2026-12-11T00:55:00+09:00",
+      "keywords": [
+        "acquisition",
+        "stake"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "Couche-Tard의 Żabka 지분 인수 완료건."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "한화갤러리아, 파이브가이즈 운영사 350억에 매각…지분 9% 유지",
+      "link": "https://www.yna.co.kr/view/AKR20261210168900030",
+      "published": "2026-12-10T17:02:41+09:00",
+      "keywords": [
+        "매각",
+        "지분",
+        "경영권"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "한화갤러리아의 파이브가이즈 운영사 지분 매각 건."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "이마트, 신세계프라퍼티로부터 동서울터미널·센터필드 지분인수",
+      "link": "https://www.yna.co.kr/view/AKR20261210120200030",
+      "published": "2026-12-10T14:07:39+09:00",
+      "keywords": [
+        "인수",
+        "지분"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "이마트의 계열사 보유 부동산 및 펀드 지분 인수 거래."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "다올투자증권, 4년만에 태국법인 분리매각 추진",
+      "link": "https://www.mk.co.kr/news/stock/12231315",
+      "published": "2026-12-10T17:47:18+09:00",
+      "keywords": [
+        "매각"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "다올투자증권의 태국 법인 매각 추진 소식."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "'대주주·일반주주' 동일가 공개매수 올해 4건 … 모두 상장폐지",
+      "link": "https://www.mk.co.kr/news/stock/12231223",
+      "published": "2026-12-10T17:30:06+09:00",
+      "keywords": [
+        "지분",
+        "경영권",
+        "사모펀드",
+        "PEF",
+        "상장"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "PEF의 공개매수 모범 사례 및 지배구조 관련 시사점."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "H&Q, 햄버거 프랜차이즈 ‘파이브가이즈’ 575억에 품었다",
+      "link": "https://www.mk.co.kr/news/stock/12231177",
+      "published": "2026-12-10T17:13:04+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "H&Q의 파이브가이즈 운영사 인수 거래 뉴스."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "VIP운용 첫 ‘경영권 영향’ 공시 대상은 LF",
+      "link": "https://www.mk.co.kr/news/stock/12231121",
+      "published": "2026-12-10T16:36:37+09:00",
+      "keywords": [
+        "지분",
+        "경영권"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "VIP자산운용의 LF 대상 주주활동 및 경영권 영향 공시."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Leading French TV networks make second attempt to merge in €1.9bn deal",
+      "link": "https://www.ft.com/content/56865b22-6c83-448c-9fec-5c8b64b797b9?syn-25a6b1a6=1",
+      "published": "2026-12-10T19:27:18+09:00",
+      "keywords": [
+        "merge",
+        "deal"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "19억 유로 규모 유럽 주요 방송사 간 M&A 재추진"
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Bristol Myers Squibb agrees $1.8bn deal for blood cancer biotech",
+      "link": "https://www.ft.com/content/01f8637e-e2c2-489d-b184-bc0f3f7af974?syn-25a6b1a6=1",
+      "published": "2026-12-10T10:00:01+09:00",
+      "keywords": [
+        "deal"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "BMS의 18억 달러 규모 바이오텍 인수 거래"
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan",
+      "link": "https://www.wsj.com/finance/investing/bausch-health-submits-bid-to-buy-vanda-pharmaceuticals-3831f987?mod=rss_markets_main",
+      "published": "2026-12-11T01:43:00+09:00",
+      "keywords": [
+        "takeover",
+        "buyout"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "반다 제약의 적대적 M&A 방어 및 포이즌필 도입 사례."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "French Broadcasters TF1, M6 Shares Climb on Plan to Revive Tie-Up",
+      "link": "https://www.wsj.com/business/deals/french-broadcasters-tf1-m6-shares-climb-on-plan-to-revive-tie-up-3a51778d?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-10T18:48:00+09:00",
+      "keywords": [
+        "deal"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "프랑스 방송사 2.1B 달러 규모 합병 재추진건."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
+      "link": "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-09T23:49:00+09:00",
+      "keywords": [
+        "to buy",
+        "deal"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "Clearlake의 20억 달러 규모 트룬 골프 PE간 매각."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Bausch Health Announces Proposal to Acquire Vanda Pharmaceuticals for $7.00 Per Share in an All-Cash Transaction",
+      "link": "https://www.prnewswire.com/news-releases/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-in-an-all-cash-transaction-302962703.html",
+      "published": "2026-12-10T22:00:00+09:00",
+      "keywords": [
+        "acquire"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "0번 기사와 동일한 바운티 헬스의 인수 제안 건."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "올리브영 밸류 지켜야 할 CJ, IPO 준비하는 무신사…이유 있는 '뷰티' 공방",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080078.html",
+      "published": "2026-12-10T13:11:44+09:00",
+      "keywords": [
+        "IPO",
+        "IPO",
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "무신사 IPO 추진 및 올리브영과의 사업적 경쟁 대립 조명."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "크레센도·VIG에 맥쿼리도 채비…내년 PEF 펀드레이징은 '중대형' 각축전",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980141.html",
+      "published": "2026-12-10T07:00:00+09:00",
+      "keywords": [
+        "PEF"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "내년 주요 PEF 하우스들의 중대형 펀드레이징 전망 정보."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "시가합병 막차 탄 SK이노…'3000억 PRS' 정리 놓고 물밑 채비",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980128.html",
+      "published": "2026-12-10T07:00:00+09:00",
+      "keywords": [
+        "합병"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "SK이노베이션 합병 후속 자본 구조 정리 및 PRS 이슈."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "티슈진 이어 디앤디파마텍까지…바이오 베팅 사모펀드 잔혹사",
+      "link": "https://www.mk.co.kr/news/stock/12230801",
+      "published": "2026-12-10T11:00:00+09:00",
+      "keywords": [
+        "사모펀드"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "국내 바이오 메자닌 투자 손실 사례로 가치 있음"
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "PKF accounting firms in US and UK in advanced talks to merge",
+      "link": "https://www.ft.com/content/1c1a266e-b087-4d2f-8f2a-b3aae820f065?syn-25a6b1a6=1",
+      "published": "2026-12-10T08:41:30+09:00",
+      "keywords": [
+        "merge",
+        "private equity",
+        "deal"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국·영국 회계법인 간 합병 및 PE 영향 분석"
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Bell Canada announces sale of minority ownership stake in Northwestel to Sixty North Unity, financed in partnership with Canada Growth Fund",
+      "link": "https://www.prnewswire.com/news-releases/bell-canada-announces-sale-of-minority-ownership-stake-in-northwestel-to-sixty-north-unity-financed-in-partnership-with-canada-growth-fund-302962857.html",
+      "published": "2026-12-10T23:00:00+09:00",
+      "keywords": [
+        "stake"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "캐나다 통신사 지분 매각 및 정부기금 투자 건."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "한국서 판 다시 짠 글로벌 PEF…요란했던 연초, 잠잠한 연말 인사",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980084.html",
+      "published": "2026-12-10T07:00:00+09:00",
+      "keywords": [
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "글로벌 PEF들의 국내 시장 인력 및 조직 재편 동향 분석."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "엔스케일, 앤트로픽용 데이터센터 구축 일시중단…자금조달 애로",
+      "link": "https://www.yna.co.kr/view/AKR20261210131600009",
+      "published": "2026-12-10T14:47:20+09:00",
+      "keywords": [
+        "IPO",
+        "IPO"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "해외 데이터센터 업체의 IPO 연기 및 자금조달 난항 이슈."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Private equity can pay more for a prize like Melrose",
+      "link": "https://www.ft.com/content/d7441f5a-356b-4a6b-9fad-7e78a5399d53?syn-25a6b1a6=1",
+      "published": "2026-12-10T02:05:27+09:00",
+      "keywords": [
+        "private equity"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "Melrose 인수전에 대한 오피니언 및 PE 동향"
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "\"관세 압박에 美 증설 불가피…고금리에 대규모 자금조달 어려워\"",
+      "link": "https://www.hankyung.com/article/2026121027351",
+      "published": "2026-12-10T18:24:55+09:00",
+      "keywords": [
+        "금리",
+        "관세"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "관세 정책과 고금리가 기업 자금조달에 미치는 영향 보도이다."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "美 내년 최소 2회 금리인상…'동시다발 긴축'의 시대로",
+      "link": "https://www.hankyung.com/article/2026121028421",
+      "published": "2026-12-10T18:11:01+09:00",
+      "keywords": [
+        "금리"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "미국 통화정책 기조와 긴축 전개 전망 뉴스이다."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike",
+      "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-turn-higher-as-investors-absorb-feds-hawkish-shift-a143b7a7?mod=rss_socialeconomyfeed",
+      "published": "2026-12-11T02:13:00+09:00",
+      "keywords": [
+        "Fed",
+        "inflation",
+        "Treasury"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "인플레와 금리 인상에 따른 국채 수익률 곡선 변화"
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "The Federal Reserve signaled on Wednesday that it will need to raise interest rates more than it expected to cool a booming economy while betting it can avoid causing much pain in the job market",
+      "link": "https://www.wsj.com/economy/central-banking/the-fed-bets-it-can-slow-the-boom-without-breaking-it-9aaea43f?mod=rss_socialeconomyfeed",
+      "published": "2026-12-10T11:16:00+09:00",
+      "keywords": [
+        "interest rate",
+        "inflation"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "연준의 추가 금리 인상 시그널 및 정책 기조"
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "The Fed raised interest rates by a quarter point, ignoring an appeal from Trump to cut rates instead",
+      "link": "https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b?mod=rss_socialeconomyfeed",
+      "published": "2026-12-10T06:42:00+09:00",
+      "keywords": [
+        "Fed",
+        "interest rate",
+        "inflation"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "정치적 압박 속 연준의 기준금리 인상 단행"
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "美물가 끌어올리는 주범 바뀌었다…관세에서 AI·에너지로",
+      "link": "https://www.hankyung.com/article/202612103107i",
+      "published": "2026-12-10T23:29:36+09:00",
+      "keywords": [
+        "물가",
+        "관세"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국 인플레이션 원인 변화에 대한 거시 경제 분석이다."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "[단독] 현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\"",
+      "link": "https://www.hankyung.com/article/2026121026821",
+      "published": "2026-12-10T18:05:43+09:00",
+      "keywords": [
+        "관세"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "현대차의 협력사 지원책 관련 산업 정책 뉴스이다."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "트럼프, '내년 1월 만료' 미중 무역휴전에 \"연장할 것\"",
+      "link": "https://www.hankyung.com/article/2026121031157",
+      "published": "2026-12-10T23:41:54+09:00",
+      "keywords": [
+        "무역"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미중 무역휴전 연장 관련 국제정치 뉴스이다."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "'매파 본색' 워시 \"물가 안정이 우선\"…고금리 터널 길어지나",
+      "link": "https://www.hankyung.com/article/2026121027111",
+      "published": "2026-12-10T17:39:38+09:00",
+      "keywords": [
+        "금리",
+        "물가"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "Fed 주요 인사의 매파적 발언과 금리 전망 보도이다."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Consumer prices were up 3.7% in November from a year earlier, the Labor Department said Thursday",
+      "link": "https://www.wsj.com/economy/cpi-inflation-report-november-2026-6e5b4cf9?mod=rss_socialeconomyfeed",
+      "published": "2026-12-11T02:13:00+09:00",
+      "keywords": [
+        "inflation"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "미국 CPI 발표 및 물가 거시 지표"
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "[속보] 美 11월 소비자물가 전년 대비 3.7%↑…예상치 부합",
+      "link": "https://www.hankyung.com/article/2026121030937",
+      "published": "2026-12-10T22:36:11+09:00",
+      "keywords": [
+        "물가"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "미국 11월 CPI 발표 지표 전달 뉴스이다."
+    }
+  ]
+}
