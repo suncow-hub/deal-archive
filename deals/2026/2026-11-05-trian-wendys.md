@@ -43,3 +43,4 @@ Trian 측이 이미 가진 16.3%를 제외한 지분을 현금으로 사들여 �
 ## 관련 딜·뉴스
 - [Spectrum Brands·Oaktree 합작사 Empower Brands, Helen of Troy에 주당 37달러(EV 약 16억 달러) 인수 제안 공개](../2026/2026-11-04-empower-brands-helen-of-troy.md) — 같은 주 미국 소비재 상장사에 대한 인수 제안 공개
 - [Evonik, BASF의 상향 인수 제안(주당 24유로, 111.8억 유로)도 거절](../2026/2026-10-30-basf-evonik.md) — 대상 회사 이사회가 인수 제안을 거절한 사례
+- [Bausch Health의 Vanda 인수 제안…Vanda 포이즌 필 도입](../2026/2026-12-10-bausch-health-vanda.md) — 같은 방어 수단을 쓴 사례

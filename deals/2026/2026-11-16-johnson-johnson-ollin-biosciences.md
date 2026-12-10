@@ -45,3 +45,4 @@
 ## 관련 딜·뉴스
 - [Viatris, Pacira BioSciences를 주당 36.5달러(지분가치 약 16.5억 달러)에 인수, 공개매수 개시](../2026/2026-10-08-viatris-pacira-biosciences.md) — 비슷한 시기 미국 제약사의 바이오 기업 인수
 - [Sanofi, 미국 호흡기 바이오텍 Insmed를 주당 175달러 현금(지분가치 약 410억 달러)에 인수](../2026/2026-11-24-sanofi-insmed.md) — 같은 달 대형 제약사의 바이오텍 인수
+- [Bristol Myers Squibb, Halia Therapeutics 인수](../2026/2026-12-10-bristol-myers-squibb-halia-therapeutics.md) — 선급금과 마일스톤으로 나눈 바이오텍 인수

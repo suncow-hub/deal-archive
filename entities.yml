@@ -3521,8 +3521,8 @@ Bio-Techne:
     edge: "여수·대산 등 국내 대형 석유화학 생산기지"
     owner: "유가증권시장 상장사. 롯데지주 등 롯데그룹 계열이 최대주주"
     points:
-      - "여수공장을 여천NCC 1공장과 합친 통합법인 신설 추진 (2026-07 정부 승인, 보도 기준)"
-    as_of: "2026-12-03"
+      - "여수사업을 떼어 여천NCC에 합병, 통합법인 3분의 1 보유 예정 (2026-12 이사회 의결)"
+    as_of: "2026-12-11"
 여천NCC:
   type: 기업
   country: 한국
@@ -3533,8 +3533,8 @@ Bio-Techne:
     edge: "여수산단 대형 에틸렌 생산설비"
     owner: "비상장사. 한화솔루션과 DL케미칼이 50%씩 보유"
     points:
-      - "2·3공장을 멈춰 에틸렌 139만 톤을 줄이고 1공장을 롯데케미칼 여수공장과 통합 추진 (보도 기준)"
-    as_of: "2026-12-03"
+      - "2026-12 이사회가 롯데케미칼 여수사업과의 통합 계약 의결, 2027년 4월 통합법인 출범 목표"
+    as_of: "2026-12-11"
 한화솔루션:
   type: 기업
   country: 한국
@@ -4617,3 +4617,290 @@ Anyscale:
     points:
       - "2026 Nscale의 16.5억 달러 인수가 무산"
     as_of: "2026-12-10"
+"Alimentation Couche-Tard":
+  type: 기업
+  country: 기타
+  aliases: ["Couche-Tard", "쿠쉬타르", "알리멘타시옹 쿠시타르"]
+  ticker: "TSX:ATD"
+  profile:
+    about: "캐나다의 글로벌 편의점·주유소 회사."
+    business: "편의점, 주유소(Circle K 브랜드)"
+    edge: "북미·유럽에 걸친 대형 매장망과 인수 경험"
+    owner: "토론토증권거래소 상장사"
+    points:
+      - "2026-12 폴란드 Żabka 지분 약 95.58%를 공개매수로 인수 완료"
+    as_of: "2026-12-11"
+"Żabka Group":
+  type: 기업
+  country: 유럽
+  aliases: ["Żabka", "Zabka", "자브카"]
+  profile:
+    about: "폴란드의 대형 편의점 체인."
+    business: "편의점 가맹사업"
+    edge: "폴란드 전역의 촘촘한 소형 매장망"
+    owner: "Couche-Tard가 약 95.58% 보유. 바르샤바 증시 상장폐지 추진"
+    points:
+      - "CVC·Partners Group이 2026년 공개매수에 응해 투자금을 회수"
+    as_of: "2026-12-11"
+"CVC Capital Partners":
+  type: PE·VC
+  country: 유럽
+  aliases: ["CVC"]
+  profile:
+    about: "유럽의 대형 사모펀드 운용사."
+    business: "바이아웃, 크레딧, 인프라 투자"
+    edge: "유럽 기업 인수와 스포츠·소비재 투자 경험"
+    owner: "암스테르담 증시 상장사"
+    as_of: "2026-12-11"
+"TF1":
+  type: 기업
+  country: 유럽
+  aliases: ["TF1 Group", "Groupe TF1"]
+  ticker: "EURONEXT:TFI"
+  profile:
+    about: "프랑스의 대표 민영 방송사."
+    business: "지상파 방송, 무료 스트리밍, 콘텐츠 제작"
+    edge: "프랑스 민영방송 최상위 시청 점유"
+    owner: "파리 증시 상장사. Bouygues가 최대주주"
+    points:
+      - "2026-12 경쟁사 M6 인수 독점 협상. 2022년 합병은 경쟁당국 우려로 무산"
+    as_of: "2026-12-11"
+"Bouygues":
+  type: 기업
+  country: 유럽
+  aliases: ["부이그"]
+  ticker: "EURONEXT:EN"
+  profile:
+    about: "프랑스의 건설·통신·미디어 복합기업."
+    business: "건설, 에너지 서비스, 통신, 방송(TF1)"
+    edge: "건설과 통신을 함께 가진 사업 구성"
+    owner: "파리 증시 상장사"
+    as_of: "2026-12-11"
+"M6":
+  type: 기업
+  country: 유럽
+  aliases: ["Groupe M6", "M6 Group"]
+  ticker: "EURONEXT:MMT"
+  profile:
+    about: "프랑스의 민영 방송사."
+    business: "지상파 방송, 라디오, 스트리밍"
+    edge: "프랑스 민영방송 2위권 채널"
+    owner: "파리 증시 상장사. RTL Group이 약 49.5% 보유 (보도 기준)"
+    points:
+      - "2026-12 TF1·Bouygues가 인수 독점 협상"
+    as_of: "2026-12-11"
+"RTL Group":
+  type: 기업
+  country: 유럽
+  aliases: ["RTL"]
+  profile:
+    about: "룩셈부르크에 본사를 둔 유럽 방송 그룹."
+    business: "TV·라디오 방송, 스트리밍, 콘텐츠 제작"
+    edge: "독일·프랑스 등 여러 나라의 방송 채널"
+    owner: "상장사. 독일 Bertelsmann이 최대주주"
+    points:
+      - "2026-12 M6 지분을 TF1에 넘기고 합친 회사 약 15%를 갖는 협상 중"
+    as_of: "2026-12-11"
+"Digital Garage":
+  type: 기업
+  country: 일본
+  aliases: ["디지털 가라지"]
+  ticker: "TSE:4819"
+  profile:
+    about: "일본의 결제·인터넷 투자 회사."
+    business: "전자결제, 마케팅, 스타트업 투자"
+    edge: "온라인 결제 인프라와 초기 인터넷 기업 투자"
+    owner: "도쿄 증시 상장사"
+    points:
+      - "EQT와 손잡고 Kakaku.com 비상장화 추진"
+    as_of: "2026-12-11"
+"Kakaku.com":
+  type: 기업
+  country: 일본
+  aliases: ["카카쿠닷컴", "価格.com"]
+  ticker: "TSE:2371"
+  profile:
+    about: "일본의 가격비교·맛집 정보 플랫폼 회사."
+    business: "가격비교 사이트, 맛집 예약 서비스 타베로그"
+    edge: "일본 이용자가 많이 쓰는 리뷰·비교 데이터"
+    owner: "도쿄 증시 상장사. Digital Garage와 KDDI가 합쳐 약 38% 보유"
+    points:
+      - "2026-12 EQT 컨소시엄이 공개매수가를 주당 3,750엔으로 상향"
+    as_of: "2026-12-11"
+"KDDI":
+  type: 기업
+  country: 일본
+  aliases: ["케이디디아이"]
+  ticker: "TSE:9433"
+  profile:
+    about: "일본의 대형 통신사."
+    business: "이동통신(au), 인터넷, 금융 서비스"
+    edge: "일본 이동통신 주요 사업자"
+    owner: "도쿄 증시 상장사"
+    points:
+      - "Kakaku.com 주요 주주로 EQT 컨소시엄의 공개매수를 지지"
+    as_of: "2026-12-11"
+"이마트":
+  type: 기업
+  country: 한국
+  aliases: ["E-Mart", "Emart"]
+  krx: "139480"
+  profile:
+    about: "신세계그룹의 대형마트 회사."
+    business: "대형마트, 창고형 매장, 온라인·부동산 자회사"
+    edge: "전국 대형마트망"
+    owner: "유가증권시장 상장사. 정용진 회장이 최대주주"
+    points:
+      - "2026-12 자회사 신세계프라퍼티의 부동산 지분 약 1조 500억 원어치 인수 의결"
+    as_of: "2026-12-11"
+"신세계프라퍼티":
+  type: 기업
+  country: 한국
+  aliases: ["Shinsegae Property"]
+  profile:
+    about: "신세계그룹의 부동산 개발 회사."
+    business: "복합쇼핑몰 스타필드 개발·운영"
+    edge: "쇼핑몰 개발과 운영을 함께 하는 능력"
+    owner: "이마트의 100% 자회사"
+    points:
+      - "2026-12 동서울터미널·센터필드 지분을 이마트에 매각하기로"
+    as_of: "2026-12-11"
+"동서울터미널":
+  type: 기업
+  country: 한국
+  aliases: ["동서울터미널 리츠"]
+  profile:
+    about: "서울 광진구 버스터미널 부지 재개발 사업."
+    business: "터미널·오피스·상업시설 복합개발"
+    edge: "최고 39층 복합시설로 2031년 완공 목표 (보도 기준)"
+    owner: "이마트가 신세계프라퍼티 몫을 사면 95% 보유"
+    as_of: "2026-12-11"
+"센터필드":
+  type: 기업
+  country: 한국
+  aliases: ["센터필드 펀드", "Centerfield"]
+  profile:
+    about: "서울 역삼동의 대형 오피스 건물과 이를 가진 부동산 펀드."
+    business: "오피스 임대"
+    edge: "강남 테헤란로의 대형 오피스"
+    owner: "부동산 펀드. 신세계프라퍼티가 48.4% 보유 중 일부를 이마트에 매각하기로"
+    as_of: "2026-12-11"
+"코오롱인더스트리":
+  type: 기업
+  country: 한국
+  aliases: ["코오롱인더", "Kolon Industries"]
+  krx: "120110"
+  profile:
+    about: "코오롱그룹의 소재·패션 회사."
+    business: "타이어코드, 아라미드, 화학 소재, 패션"
+    edge: "산업용 섬유와 특수 화학 소재"
+    owner: "유가증권시장 상장사. 코오롱이 최대주주"
+    points:
+      - "2026-12 반도체·디스플레이 소재 사업을 IMM PE에 매각 의결"
+    as_of: "2026-12-11"
+"코오롱인더스트리 반도체·디스플레이 소재 사업":
+  type: 기업
+  country: 한국
+  aliases: []
+  profile:
+    about: "코오롱인더스트리 스페셜티 부문의 전자소재 사업."
+    business: "디스플레이 코팅 소재, OLED 봉지재, 회로기판용 드라이필름"
+    edge: "화면·회로기판용 정밀 화학 소재"
+    owner: "코오롱인더스트리 사업부. IMM PE에 매각 추진 (보도 기준)"
+    points:
+      - "AI 반도체 소재 mPPO는 매각 대상에서 빠짐"
+    as_of: "2026-12-11"
+"H&Q코리아":
+  type: PE·VC
+  country: 한국
+  aliases: ["H&Q", "에이치앤큐", "에이치앤큐코리아"]
+  profile:
+    about: "한국의 1세대 사모펀드 운용사."
+    business: "국내 기업 경영권·성장 투자"
+    edge: "오랜 국내 중견기업 투자 경험"
+    owner: "파트너십 (운용사)"
+    as_of: "2026-12-11"
+"에프지코리아":
+  type: 기업
+  country: 한국
+  aliases: ["FG Korea", "파이브가이즈 코리아"]
+  profile:
+    about: "햄버거 브랜드 파이브가이즈의 국내 운영사."
+    business: "파이브가이즈 매장 운영"
+    edge: "미국 햄버거 브랜드의 국내 운영권"
+    owner: "H&Q가 약 91%, 한화갤러리아가 약 9% 보유 예정"
+    points:
+      - "2026-12 한화갤러리아가 350억 원에 구주 매각 결정"
+    as_of: "2026-12-11"
+"한화갤러리아":
+  type: 기업
+  country: 한국
+  aliases: ["Hanwha Galleria"]
+  krx: "452260"
+  profile:
+    about: "한화그룹의 백화점 회사."
+    business: "갤러리아백화점 운영, 외식 사업"
+    edge: "압구정 명품관 등 고급 백화점"
+    owner: "유가증권시장 상장사. 한화그룹 계열"
+    points:
+      - "2026-12 파이브가이즈 운영사 경영권을 H&Q에 매각 결정"
+    as_of: "2026-12-11"
+"Bristol Myers Squibb":
+  type: 기업
+  country: 미국
+  aliases: ["BMS", "Bristol-Myers Squibb", "브리스톨 마이어스 스퀴브"]
+  ticker: "NYSE:BMY"
+  profile:
+    about: "미국의 대형 제약사."
+    business: "항암제, 혈액질환, 심혈관 치료제"
+    edge: "면역항암제 Opdivo, 항응고제 Eliquis"
+    owner: "뉴욕증권거래소 상장사"
+    points:
+      - "주력 약 특허 만료를 앞두고 2026-12 Halia 인수 계약"
+    as_of: "2026-12-11"
+"Halia Therapeutics":
+  type: 기업
+  country: 미국
+  aliases: ["Halia", "할리아"]
+  profile:
+    about: "미국의 임상 단계 바이오 회사."
+    business: "염증을 줄이는 먹는 약 개발"
+    edge: "골수형성이상증후군 치료 후보 ofirnoflast (임상 2상)"
+    owner: "비상장사. BMS가 인수 계약(2026-12)"
+    as_of: "2026-12-11"
+"Arnold & Porter":
+  type: 법률 자문사
+  country: 미국
+  aliases: ["Arnold & Porter Kaye Scholer"]
+  profile:
+    about: "미국 워싱턴 기반의 대형 로펌."
+    business: "규제·제약, 반독점, 인수합병"
+    edge: "제약·규제 분야 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-11"
+"Bausch Health":
+  type: 기업
+  country: 기타
+  aliases: ["Bausch Health Companies", "바슈헬스"]
+  ticker: "NYSE:BHC"
+  profile:
+    about: "캐나다의 제약사 (옛 Valeant)."
+    business: "위장병·신경계·피부과 약"
+    edge: "위장병 약 Xifaxan"
+    owner: "뉴욕·토론토 증시 상장사"
+    points:
+      - "2026-12 Vanda에 주당 7달러 인수 제안을 공개"
+    as_of: "2026-12-11"
+"Vanda Pharmaceuticals":
+  type: 기업
+  country: 미국
+  aliases: ["Vanda", "반다"]
+  ticker: "NASDAQ:VNDA"
+  profile:
+    about: "미국의 중소형 제약사."
+    business: "조현병·수면·멀미 등 신경계 약"
+    edge: "조현병 약 Fanapt, 신약 Bysanti"
+    owner: "나스닥 상장사"
+    points:
+      - "2026-12 Bausch Health의 인수 제안을 거절하고 포이즌 필 도입"
+    as_of: "2026-12-11"

@@ -1254,3 +1254,29 @@
   deal: 2026-12-09-i-squared-infravia-stroeer
   related: [공개매수]
   memo: ""
+
+- id: contribution-in-kind
+  term: 현물출자
+  en: Contribution in Kind
+  category: 딜 구조
+  match: [현물출자]
+  aliases: [contribution in kind]
+  short: 회사에 돈 대신 공장·사업부·부동산 같은 자산을 넣고 그 값만큼 새 주식을 받는 것.
+  more: 자산 값을 얼마로 매기느냐에 따라 받는 주식 수가 달라진다. 그래서 감정평가를 받고 법원 인가를 거치는 경우가 많다.
+  example: DL케미칼은 여천NCC에 PE 사업을 9,017억 원으로 평가해 현물출자하기로 했다.
+  deal: 2026-07-22-lotte-chemical-yeochun-ncc-yeosu-integration
+  related: [물적분할 / 인적분할]
+  memo: ""
+
+- id: tag-along
+  term: 공동매도권 (태그얼롱)
+  en: Tag-along Right
+  category: 딜 구조
+  match: [공동매도권, 태그얼롱]
+  aliases: [tag-along, 동반매도권]
+  short: 대주주가 지분을 팔 때 소수 주주도 같은 조건으로 자기 지분을 함께 팔 수 있는 권리.
+  more: 대주주만 좋은 값에 빠져나가고 소수 주주가 남겨지는 것을 막는 장치다. 반대로 대주주가 소수 주주를 끌고 나가는 권리가 동반매도청구권이다.
+  example: 파이브가이즈 운영사 지분 9%를 남긴 한화갤러리아는 H&Q가 지분을 팔 때 함께 팔 수 있다.
+  deal: 2026-12-10-hq-fg-korea
+  related: [동반매도청구권 (드래그얼롱)]
+  memo: ""
