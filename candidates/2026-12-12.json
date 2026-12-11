@@ -1,0 +1,701 @@
+{
+  "meta": {
+    "run_at": "2026-12-12T02:11:44.365537+09:00",
+    "window_start": "2026-12-10T20:11:44.365537+09:00",
+    "sources": {
+      "환율": "1일 추가 (최신 2026-12-11)",
+      "OpenDART 상세": "1건 성공, 3건 실패",
+      "OpenDART": "13건",
+      "WSJ Markets": "1/61",
+      "WSJ U.S. Business": "5/85",
+      "PR Newswire M&A": "11/20",
+      "한경 증권": "4/50",
+      "인베스트조선": "11/50",
+      "연합뉴스 마켓+": "20/120",
+      "매일경제 증권": "5/50",
+      "조선비즈": "0/100",
+      "FT M&A": "2/25",
+      "CNBC Business": "0/30",
+      "WSJ World News": "7/73",
+      "WSJ Economy": "4/36",
+      "한경 경제": "1/50",
+      "한경 국제": "5/50"
+    },
+    "gemini_tries": 7,
+    "gemini_model": "gemini-3.6-flash, gemini-3.8-flash",
+    "gemini": "성공 (81/81건 채점)",
+    "counts": {
+      "deal": 38,
+      "macro": 8,
+      "dropped": 35
+    }
+  },
+  "items": [
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "한투금융, 카디프생명 인수 계약…숙원 ‘생명보험업’ 진출",
+      "link": "https://www.mk.co.kr/news/stock/12231956",
+      "published": "2026-12-11T15:11:03+09:00",
+      "keywords": [
+        "인수",
+        "지분"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "한투금융의 카디프생명 100% 인수 SPA"
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
+      "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=rss_markets_main",
+      "published": "2026-12-11T09:03:00+09:00",
+      "keywords": [
+        "IPO",
+        "IPO"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "조 단위 대형 핀테크 IPO 추진"
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Live Nation Rival AEG Hires Bankers to Explore IPO",
+      "link": "https://www.wsj.com/business/live-nation-rival-aeg-hires-bankers-to-explore-ipo-88e588b5?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-11T07:57:00+09:00",
+      "keywords": [
+        "IPO",
+        "IPO"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "글로벌 엔터 공룡의 메가 IPO"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "한화솔루션, 한화임팩트 지분 9.7% PRS로 7495억원 확보",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/11/2026121180159.html",
+      "published": "2026-12-11T17:12:04+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "7500억 규모 PRS 구조화 거래로 실무적 중요성 큼."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "KDB생명 접은 한투, 850억원에 카디프생명 지분 100% 인수",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/11/2026121180104.html",
+      "published": "2026-12-11T14:20:52+09:00",
+      "keywords": [
+        "인수",
+        "매각",
+        "지분"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "한투지주의 카디프생명 100% 인수 확정 딜."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "시가합병 막차 탄 SK이노…'3000억 PRS' 정리 놓고 물밑 채비",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080135.html",
+      "published": "2026-12-11T07:00:00+09:00",
+      "keywords": [
+        "합병",
+        "상장"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "SK 계열사 합병 및 PRS 정리 등 구조개편 이슈."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"(종합2보)",
+      "link": "https://www.yna.co.kr/view/AKR20261211109652008",
+      "published": "2026-12-11T19:38:26+09:00",
+      "keywords": [
+        "인수"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "한투금융의 생보사 인수로 대형 금융지주 M&A 딜임."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "\"딥시크, 몸값 2천500억달러 목표로 내년 2월 상장 추진\"",
+      "link": "https://www.yna.co.kr/view/AKR20261211020700009",
+      "published": "2026-12-11T08:36:30+09:00",
+      "keywords": [
+        "IPO",
+        "IPO",
+        "상장"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "중국 AI 스타트업 딥시크의 초대형 글로벌 IPO 추진 소식."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Lego owners take control of troubled theme park group Merlin",
+      "link": "https://www.ft.com/content/3ecad157-6bf3-4244-adcb-07ed47d8e400?syn-25a6b1a6=1",
+      "published": "2026-12-11T22:52:23+09:00",
+      "keywords": [
+        "to buy",
+        "deal"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "레고 창업 가문의 멀린 엔터 바이아웃 딜"
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(SK) [기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000604",
+      "published": "2026-12-10T00:00:00+09:00",
+      "keywords": [
+        "주식교환ㆍ이전결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "대기업 지배구조 개편 관련 교환"
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(한진칼) 최대주주등소유주식변동신고서(최대주주변경시)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801280",
+      "published": "2026-12-11T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "대기업 지주사 지분 변동 공시"
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(한진칼) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801183",
+      "published": "2026-12-11T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "한진그룹 지주사 지배권 변동"
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Sun Pharma Completes Acquisition of Organon, Creating a Top 25 Global Pharmaceutical Company",
+      "link": "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html",
+      "published": "2026-12-11T22:57:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "글로벌 제약사 간 대형 인수 완료 딜."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "조원태 회장, 한진칼 최대주주 복귀…호반과 0.38% 격차",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/11/2026121180170.html",
+      "published": "2026-12-11T17:54:15+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "한진칼 지분 경쟁 및 최대주주 복귀 관련 핵심 거래."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "6년만에 뜨는 '통합' 대한항공…한진그룹 앞에 놓인 비용과 실익",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080163.html",
+      "published": "2026-12-11T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "합병",
+        "지분",
+        "경영권"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "대한항공·아시아나 빅딜 통합 마무리 및 재무 분석."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "예견됐던 홈플러스 회생절차의 민낯…시간 끌다 녹아내린 기업가치",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080139.html",
+      "published": "2026-12-11T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "우선협상대상자",
+        "본입찰"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "홈플러스 회생 M&A 현황 및 밸류에이션 분석."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "태광산업, 케이조선 인수 포기…\"공동투자자 한국카본과 이견\"",
+      "link": "https://www.yna.co.kr/view/AKR20261211167400003",
+      "published": "2026-12-11T18:40:26+09:00",
+      "keywords": [
+        "인수"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "태광산업의 케이조선 인수 철회 소식으로 중요한 M&A 무산 사례."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "조원태, 호반 제치고 다시 한진칼 최대주주…0.36%p 앞서",
+      "link": "https://www.yna.co.kr/view/AKR20261211163900003",
+      "published": "2026-12-11T18:19:51+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "한진칼 경영권 분쟁 관련 지분 추가 확보 건."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "\"자금조달 난항 엔스케일, 데이터센터 부지 매각도 검토\"",
+      "link": "https://www.yna.co.kr/view/AKR20261211022100009",
+      "published": "2026-12-11T08:28:43+09:00",
+      "keywords": [
+        "IPO",
+        "매각",
+        "IPO"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "영국 대형 데이터센터 기업의 자금조달 난항 및 자산 매각 검토."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(KX) 주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000560",
+      "published": "2026-12-11T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details": {
+        "corp_name": "KX",
+        "bddd": "2026년 12월 11일",
+        "od_a_at_t": "1",
+        "od_a_at_b": "1",
+        "adt_a_atn": "참석",
+        "rs_sm_atn": "아니오",
+        "exevl_atn": "미해당",
+        "exevl_bs_rs": "'자본시장과 금융투자업에 관한 법률 시행령' 제176조의5 제10항 1호에 따르면 다른 회사의 발행주식 총수를 소유하고 있는 회사가 다른 회사를 합병하면서 신주를 발행하지 아니하는 경우에는 외부평가기관의 평가를 요구하지 않는 바, 본 법령에 의거하여 외부평가기관의 평가를 받지 않았습니다.",
+        "bdlst_atn": "해당사항없음",
+        "otcpr_bdlst_sf_atn": "해당사항없음",
+        "popt_ctr_atn": "아니오",
+        "mg_mth": "㈜케이엑스이노베이션이 종속회사\n㈜케이엑스엔코를 흡수합병 ",
+        "mg_stn": "소규모합병",
+        "mg_pp": "운영효율성 제고 등",
+        "mg_rt": "㈜케이엑스이노베이션 : ㈜케이엑스엔코     \n1.0000000 : 0.0000000",
+        "mg_rt_bs": "합병법인인 ㈜케이엑스이노베이션은 피합병법인인 ㈜케이엑스엔코의 주식 100%을 소유하고 있으며, 합병 시 합병법인은 신주를 발행하지 않으므로 합병비율 1:0으로 산출하였습니다.",
+        "mgptncmp_cmpnm": "㈜케이엑스엔코(*주1)",
+        "mgptncmp_mbsn": "부동산 임대업 등",
+        "mgptncmp_rl_cmpn": "자회사",
+        "rbsnfdtl_tast": "15,637,199,197",
+        "rbsnfdtl_tdbt": "8,820,550,484",
+        "rbsnfdtl_teqt": "6,816,648,713",
+        "rbsnfdtl_cpt": "2,466,025,000",
+        "rbsnfdtl_sl": "15,528,659,881",
+        "rbsnfdtl_nic": "140,783,844",
+        "eadtat_intn": "신우회계법인",
+        "eadtat_op": "적정",
+        "nmgcmp_rlst_atn": "해당사항없음",
+        "mgsc_mgctrd": "2026년 12월 11일",
+        "mgsc_shddstd": "2026년 12월 31일",
+        "mgsc_mgop_rcpd_bgd": "2027년 01월 04일",
+        "mgsc_mgop_rcpd_edd": "2027년 01월 18일",
+        "mgsc_cdobprpd_bgd": "2027년 01월 22일",
+        "mgsc_cdobprpd_edd": "2027년 02월 22일",
+        "mgsc_mgdt": "2027년 02월 24일",
+        "mgsc_ergmd": "2027년 02월 25일",
+        "mgsc_mgrgsprd": "2027년 02월 26일"
+      },
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "상장사 합병 결정 공시"
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Leonardo Board Approves Potential Avio Stake Increase Amid Iceye Takeover Bid",
+      "link": "https://www.wsj.com/business/leonardo-board-approves-potential-avio-stake-increase-amid-iceye-takeover-bid-687d24df?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-11T16:01:00+09:00",
+      "keywords": [
+        "takeover",
+        "stake"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "방산 우주 기업 추가 지분 인수"
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Stellantis Scraps Sale of Canada Plant After Reaching Deal With Government",
+      "link": "https://www.wsj.com/world/americas/stellantis-scraps-sale-of-canada-plant-after-reaching-deal-with-government-7d5796ba?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-11T23:27:00+09:00",
+      "keywords": [
+        "deal"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "공장 매각 철회 및 정부 보조금 합의"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "어피너티, 락앤락 리캡 잠정 중단…\"향후 추가 조달 검토\"",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/11/2026121180068.html",
+      "published": "2026-12-11T11:06:10+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "PEF의 포트폴리오사 리캡 추진 및 중단 동향."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "IMM인베, 마스크팩 OEM '이미인' 추가 투자 유치 추진",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/11/2026121180030.html",
+      "published": "2026-12-11T09:57:14+09:00",
+      "keywords": [
+        "인수",
+        "경영권"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "PEF 포트폴리오 기업의 성장 자금 투자 유치."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "한화모멘텀, 700억원 주주배정 유상증자 결정",
+      "link": "https://www.yna.co.kr/view/AKR20261211090900008",
+      "published": "2026-12-11T13:29:22+09:00",
+      "keywords": [
+        "유상증자",
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "한화모멘텀의 700억원 규모 주주배정 유상증자 결정."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "[코스피·코스닥 전 거래일(10일) 주요공시]",
+      "link": "https://www.yna.co.kr/view/AKR20261210191700008",
+      "published": "2026-12-11T06:05:00+09:00",
+      "keywords": [
+        "매각",
+        "지분"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "한화갤러리아의 파이브가이즈 운영사 350억원 매각 공시."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Law firms Hogan Lovells and Cahill set to merge as hiring wars roil industry",
+      "link": "https://www.ft.com/content/86c84cc4-12b1-4e91-8b99-db3fafba23bc?syn-25a6b1a6=1",
+      "published": "2026-12-11T06:29:46+09:00",
+      "keywords": [
+        "merge"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "글로벌 대형 로펌 간 합병 추진"
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(샘표) [기재정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000717",
+      "published": "2026-12-10T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "지주사 합병 정정 공시"
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(샘표식품) [기재정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000688",
+      "published": "2026-12-10T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "식품 계열사 합병 정정 공시"
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(바이브컴퍼니) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900695",
+      "published": "2026-12-11T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "코스닥 상장사 최대주주 변경"
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Law Firm Cahill Gordon to Merge With Hogan Lovells Cadwalader",
+      "link": "https://www.wsj.com/us-news/law/law-firm-cahill-gordon-to-merge-with-hogan-lovells-cadwalader-59dcbb9a?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-11T03:32:00+09:00",
+      "keywords": [
+        "merge"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "글로벌 대형 로펌 간 합병"
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Norton Packaging to Merge with M&M Industries",
+      "link": "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html",
+      "published": "2026-12-11T23:30:00+09:00",
+      "keywords": [
+        "merger",
+        "merge"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "북미 플라스틱 포장재 기업 합병"
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Future Standard Announces Proposed Merger of FS Credit Opportunities Corp. and FS Specialty Lending Fund",
+      "link": "https://www.prnewswire.com/news-releases/future-standard-announces-proposed-merger-of-fs-credit-opportunities-corp-and-fs-specialty-lending-fund-302963912.html",
+      "published": "2026-12-11T06:15:00+09:00",
+      "keywords": [
+        "merger"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "대형 사모신용(Private Credit) 펀드 합병 딜."
+    },
+    {
+      "source": "한경 증권",
+      "kind": "deal",
+      "title": "한화갤러리아, '파이브가이즈' 운영사 매각에 장중 12% 급등",
+      "link": "https://www.hankyung.com/article/202612114874i",
+      "published": "2026-12-11T16:43:14+09:00",
+      "keywords": [
+        "매각"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "한화갤러리아의 자회사 매각 관련 주가 변동 뉴스."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "폴라리스우노 \"TS트릴리온 주식 305억원어치 취득…지분율 51%\"",
+      "link": "https://www.yna.co.kr/view/AKR20261211166200008",
+      "published": "2026-12-11T18:26:46+09:00",
+      "keywords": [
+        "지분",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "폴라리스우노의 TS트릴리온 경영권 지분 인수 딜."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "TS트릴리온, 150억원 유상증자…우노머티리얼즈에 제3자배정",
+      "link": "https://www.yna.co.kr/view/AKR20261211166300008",
+      "published": "2026-12-11T18:26:05+09:00",
+      "keywords": [
+        "유상증자",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "TS트릴리온의 150억원 규모 제3자배정 유상증자 발행."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "코스맥스 \"미국 계열사에 343억원 출자\"",
+      "link": "https://www.yna.co.kr/view/AKR20261211158600008",
+      "published": "2026-12-11T17:45:47+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "코스맥스의 미국 자회사 대상 343억원 규모 출자."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "이녹스첨단소재 \"종속회사 이녹스리튬 주식 500억원에 추가취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261211132400008",
+      "published": "2026-12-11T16:07:00+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "이녹스첨단소재의 종속회사 500억원 규모 주식 추가 취득."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "\"한국, 중국산 부품 세탁\"…美무역대표, 韓 자동차 기업 '비판'",
+      "link": "https://www.hankyung.com/article/2026121153867",
+      "published": "2026-12-11T21:39:17+09:00",
+      "keywords": [
+        "무역"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "미국의 한국 자동차 원산지 규제 압박"
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "macro",
+      "title": "한은 \"국내 AI 기업도 투자·거래 얽혀…자금 순환 위험 낮아\"",
+      "link": "https://www.yna.co.kr/view/AKR20261211068800002",
+      "published": "2026-12-11T15:00:02+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "한은의 국내 AI 기업 투자 및 자금 순환 위험 분석 보고서."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Week Ahead for FX, Bonds: Deluge of Rate Decisions, Key Data in Focus",
+      "link": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-deluge-of-rate-decisions-key-data-in-focus-6753bfae?mod=rss_socialeconomyfeed",
+      "published": "2026-12-11T23:34:00+09:00",
+      "keywords": [
+        "central bank"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "주요국 중앙은행의 기준금리 결정 예고"
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Fitch Lifts Global Growth Outlook on AI Boom",
+      "link": "https://www.wsj.com/economy/fitch-lifts-global-growth-outlook-on-ai-boom-2dabcee6?mod=rss_socialeconomyfeed",
+      "published": "2026-12-11T15:10:00+09:00",
+      "keywords": [
+        "GDP"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "피치의 AI發 글로벌 경제 성장률 상향"
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "트럼프 \"금리 정책 제정신 아냐\"…Fed 인상 결정 비난",
+      "link": "https://www.hankyung.com/article/2026121132847",
+      "published": "2026-12-11T07:12:56+09:00",
+      "keywords": [
+        "Fed",
+        "금리"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "트럼프의 연준 금리 인상에 대한 정치적 압박"
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff",
+      "link": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_socialeconomyfeed",
+      "published": "2026-12-11T18:39:00+09:00",
+      "keywords": [
+        "yields",
+        "Treasury"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "글로벌 국채 금리 급락 및 안전자산 선호"
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "中, 수출보다 내수·고용 '무게추'…경제 불균형 바로잡는다",
+      "link": "https://www.hankyung.com/article/2026121150691",
+      "published": "2026-12-11T17:35:43+09:00",
+      "keywords": [
+        "수출"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "중국의 내수 및 고용 중심 경제 정책 전환"
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "블랙록 CIO \"美 기준금리 인상, AI 과열 냉각 효과 미미…서민만 부담\"",
+      "link": "https://www.hankyung.com/article/2026121142057",
+      "published": "2026-12-11T11:46:52+09:00",
+      "keywords": [
+        "금리",
+        "기준금리"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "블랙록의 미 연준 금리 정책 비판 발언"
+    }
+  ]
+}
