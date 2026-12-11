@@ -1820,8 +1820,9 @@ KDB생명:
     edge: "증권·운용 중심의 투자은행 역량"
     owner: "유가증권시장 상장사"
     points:
-      - "KDB생명 인수 우선협상대상자 (2026-08 선정, 보도 기준)"
-    as_of: "2026-11-11"
+      - "KDB생명 인수는 2026-11 협상 결렬로 무산"
+      - "2026-12 카디프생명 지분 100% 인수 계약으로 생명보험업 진출 추진 (보도 기준)"
+    as_of: "2026-12-12"
 AkzoNobel:
   type: 기업
   country: 유럽
@@ -4904,3 +4905,155 @@ Anyscale:
     points:
       - "2026-12 Bausch Health의 인수 제안을 거절하고 포이즌 필 도입"
     as_of: "2026-12-11"
+"Sun Pharma":
+  type: 기업
+  country: 기타
+  aliases: ["Sun Pharmaceutical Industries", "선파마", "썬파마"]
+  ticker: "NSE:SUNPHARMA"
+  profile:
+    about: "인도 최대 제약사."
+    business: "복제약(제네릭), 전문의약품, 피부·안과 등 특수 의약품"
+    edge: "인도·미국 등 세계 판매망과 대규모 복제약 생산 능력"
+    owner: "인도 증시 상장사. 창업자 일가가 최대주주"
+    points:
+      - "2026-12 미국 제약사 Organon 인수 완료 (기업가치 117.5억 달러)"
+    as_of: "2026-12-12"
+Organon:
+  type: 기업
+  country: 미국
+  aliases: ["Organon & Co.", "오가논"]
+  profile:
+    about: "Merck(MSD)에서 2021년 분사한 미국 제약사."
+    business: "여성건강, 바이오시밀러, 특허가 끝난 기존 브랜드 의약품"
+    edge: "세계 여러 나라에 깔린 판매망과 여성건강 제품군"
+    owner: "Sun Pharma 완전자회사 (2026-12 인수 완료, 뉴욕증권거래소 상장폐지)"
+    as_of: "2026-12-12"
+"AZB & Partners":
+  type: 법률 자문사
+  country: 기타
+  aliases: []
+  profile:
+    about: "인도 로펌."
+    business: "기업 인수합병·자본시장 법률 자문"
+    edge: "인도 관련 거래 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-12"
+"Cyril Amarchand Mangaldas":
+  type: 법률 자문사
+  country: 기타
+  aliases: []
+  profile:
+    about: "인도 로펌."
+    business: "기업 인수합병·자본시장 법률 자문"
+    edge: "인도 관련 거래 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-12"
+카디프생명:
+  type: 기업
+  country: 한국
+  aliases: ["BNP파리바카디프생명", "BNP Paribas Cardif Life"]
+  profile:
+    about: "프랑스 BNP파리바 그룹 계열의 국내 소형 생명보험사."
+    business: "저축성보험, 변액보험"
+    edge: "은행 창구 판매(방카슈랑스) 중심 영업"
+    owner: "BNP파리바카디프 85%+1주, 신한은행 15%-1주. 한국투자금융지주가 100% 인수 계약 (2026-12, 보도 기준)"
+    as_of: "2026-12-12"
+"BNP Paribas Cardif":
+  type: 기업
+  country: 유럽
+  aliases: ["BNP파리바카디프", "BNP파리바 카디프"]
+  profile:
+    about: "프랑스 BNP파리바 그룹의 보험 부문."
+    business: "생명·손해보험, 신용보험"
+    edge: "은행 판매채널과 연계한 보험 영업"
+    owner: "BNP파리바 그룹 소유"
+    as_of: "2026-12-12"
+신한은행:
+  type: 기업
+  country: 한국
+  aliases: ["Shinhan Bank"]
+  profile:
+    about: "신한금융지주의 은행 자회사."
+    business: "예금·대출 등 은행업"
+    edge: "국내 대형 은행 영업망"
+    owner: "신한금융지주 100% 자회사"
+    as_of: "2026-12-12"
+한화임팩트:
+  type: 기업
+  country: 한국
+  aliases: ["Hanwha Impact"]
+  profile:
+    about: "한화그룹 계열 비상장 화학·투자 회사."
+    business: "석유화학(PTA 등), 수소·에너지 관련 투자"
+    edge: "그룹 내 화학 원료 생산과 신사업 투자 지분"
+    owner: "비상장. 한화솔루션이 2026-12 PRS 처분 후 38.25% 보유 (공시)"
+    as_of: "2026-12-12"
+태광산업:
+  type: 기업
+  country: 한국
+  aliases: ["Taekwang Industrial"]
+  krx: "003240"
+  profile:
+    about: "태광그룹의 섬유·석유화학 회사."
+    business: "섬유(스판덱스·아크릴), 석유화학"
+    edge: "섬유·화학 기초소재 생산"
+    owner: "유가증권시장 상장사"
+    points:
+      - "2026-12 한국카본과 추진하던 케이조선 인수에서 철회 (보도 기준)"
+    as_of: "2026-12-12"
+한국카본:
+  type: 기업
+  country: 한국
+  aliases: ["Hankuk Carbon"]
+  krx: "017960"
+  profile:
+    about: "LNG 운반선 보냉재 등을 만드는 복합소재 회사."
+    business: "LNG선 단열·보냉재, 탄소·유리섬유 복합소재"
+    edge: "LNG 운반선 보냉재 공급"
+    owner: "유가증권시장 상장사"
+    as_of: "2026-12-12"
+케이조선:
+  type: 기업
+  country: 한국
+  aliases: ["K조선", "K Shipbuilding"]
+  profile:
+    about: "경남 창원의 중형 조선소."
+    business: "중형 탱커 등 선박 건조"
+    edge: "중형 탱커 건조 경험"
+    points:
+      - "2026년 두 차례 태광산업 컨소시엄 인수 시도가 무산됨 (보도 기준)"
+    as_of: "2026-12-12"
+KIRKBI:
+  type: 기업
+  country: 유럽
+  aliases: ["KIRKBI A/S", "LEGO Holding", "레고 창업가문"]
+  profile:
+    about: "LEGO 창업주 Kirk Kristiansen 가문의 덴마크 투자·지주회사."
+    business: "LEGO 그룹 지분, 테마파크·부동산·지분 투자"
+    edge: "LEGO 브랜드 소유와 장기 보유 성향의 가문 자본"
+    owner: "Kirk Kristiansen 가문 소유"
+    points:
+      - "2026-12 Merlin Entertainments 잔여 지분 52.5% 인수 계약 (인수 후 100%)"
+    as_of: "2026-12-12"
+"Merlin Entertainments":
+  type: 기업
+  country: 유럽
+  aliases: ["Merlin", "멀린 엔터테인먼트"]
+  profile:
+    about: "레고랜드·마담투소 등을 운영하는 영국 테마파크·관광시설 회사."
+    business: "테마파크, 실내 관광시설, 리조트 호텔"
+    edge: "LEGO 브랜드 라이선스를 쓴 레고랜드와 세계 여러 도시의 관광시설"
+    owner: "KIRKBI 47.5%, Blackstone 32%, CPP Investments 15.5%. KIRKBI가 잔여 지분 인수 계약 (2026-12)"
+    points:
+      - "2019년 KIRKBI·Blackstone·CPP 컨소시엄이 런던 증시에서 비상장화"
+    as_of: "2026-12-12"
+"Travers Smith":
+  type: 법률 자문사
+  country: 유럽
+  aliases: []
+  profile:
+    about: "영국 런던 로펌."
+    business: "기업 인수합병·사모펀드 법률 자문"
+    edge: "영국 사모펀드·경영진 측 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-12"

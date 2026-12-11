@@ -579,6 +579,19 @@
   related: [바이아웃 (LBO), 브리지론, 사모신용]
   memo: ""
 
+- id: prs
+  term: PRS (주가수익스와프)
+  en: Price Return Swap
+  category: 자금 조달
+  match: [PRS, 주가수익스와프]
+  aliases: [Price Return Swap]
+  short: 주식을 증권사 등에 넘겨 돈을 받되, 나중에 그 주식 값이 오르거나 내린 만큼을 원래 주인이 정산하는 계약. 겉으로는 매각이지만 주가가 떨어질 위험은 판 쪽이 그대로 진다.
+  more: 계열사 지분처럼 완전히 놓기 어려운 주식을 팔지 않고 현금으로 바꿀 때 쓴다. 정산 의무가 남아 있어 사실상 주식을 맡기고 돈을 빌린 것과 비슷하게 보는 시각도 있다.
+  example: 한화솔루션은 한화임팩트 주식 약 411만 주를 PRS 계약과 함께 넘겨 약 7,495억 원을 마련했다.
+  deal: 2026-12-11-hanwha-solutions-hanwha-impact-prs
+  related: [인수금융]
+  memo: ""
+
 - id: bridge-loan
   term: 브리지론
   en: Bridge Loan

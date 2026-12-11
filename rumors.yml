@@ -4,6 +4,54 @@
 # - status: 미확인 / 사실로 확인 / 부인 / 소멸
 #   (사실로 확인되면 deal 에 딜 노트 id, 30일간 새 소식이 없으면 소멸)
 # - credibility: 낮음 / 중간  (공신력 높은 출처로 확인되면 소문이 아니라 딜 노트로 간다)
+- id: 2026-12-12-deepseek-ipo
+  first_seen: 2026-12-12
+  last_seen: 2026-12-12
+  title: "DeepSeek, 기업가치 2,500억 달러 목표로 내년 2월 상장 추진설"
+  claim: "중국 AI 스타트업 DeepSeek이 기업가치 2,500억 달러를 목표로 내년 2월 상장을 추진한다는 보도가 나왔다(제목 기준). 회사 발표는 확인되지 않았다."
+  companies: ["DeepSeek"]
+  sources:
+    - {name: "연합뉴스 (제목 기준)", url: "https://www.yna.co.kr/view/AKR20261211020700009", credibility: 중간}
+  why_watch: "사실이면 중국 AI 기업 가운데 손꼽히는 대형 IPO가 된다."
+  status: 미확인
+  status_note: ""
+  deal: null
+- id: 2026-12-12-plaid-ipo
+  first_seen: 2026-12-12
+  last_seen: 2026-12-12
+  title: "Plaid, 내년 IPO 추진설"
+  claim: "미국 핀테크 Plaid가 내년 상장을 계획하고 있다는 WSJ 보도가 나왔다(제목 기준). 회사의 공식 발표는 확인되지 않았다."
+  companies: ["Plaid"]
+  sources:
+    - {name: "WSJ (제목 기준)", url: "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e", credibility: 중간}
+  why_watch: "사실이면 오래 미뤄진 대형 핀테크 IPO가 다시 움직인다는 신호다."
+  status: 미확인
+  status_note: ""
+  deal: null
+- id: 2026-12-12-aeg-ipo-bankers
+  first_seen: 2026-12-12
+  last_seen: 2026-12-12
+  title: "AEG, IPO 검토 위해 투자은행 선정설"
+  claim: "Live Nation의 경쟁사 AEG가 상장 가능성을 검토하려고 투자은행을 고용했다는 WSJ 보도가 나왔다(제목 기준). 회사 발표는 확인되지 않았다."
+  companies: ["AEG"]
+  sources:
+    - {name: "WSJ (제목 기준)", url: "https://www.wsj.com/business/live-nation-rival-aeg-hires-bankers-to-explore-ipo-88e588b5", credibility: 중간}
+  why_watch: "사실이면 공연·스포츠 시설 기업의 대형 IPO가 된다."
+  status: 미확인
+  status_note: ""
+  deal: null
+- id: 2026-12-12-nscale-data-center-site-sale
+  first_seen: 2026-12-12
+  last_seen: 2026-12-12
+  title: "Nscale, 데이터센터 부지 매각 검토설"
+  claim: "자금 조달에 어려움을 겪는 영국 Nscale이 데이터센터 부지 매각도 검토한다는 보도가 나왔다(제목 기준). 회사 입장은 확인되지 않았다."
+  companies: ["Nscale"]
+  sources:
+    - {name: "연합뉴스 (제목 기준)", url: "https://www.yna.co.kr/view/AKR20261211022100009", credibility: 중간}
+  why_watch: "사실이면 AI 데이터센터 개발사의 자금 압박이 자산 매각으로 번지는 사례가 된다."
+  status: 미확인
+  status_note: ""
+  deal: null
 - id: 2026-12-11-blue-owl-stack-sale-shelved
   first_seen: 2026-12-11
   last_seen: 2026-12-11
@@ -329,9 +377,9 @@
   sources:
     - {name: "매일경제 (제목 기준)", url: "https://www.mk.co.kr/news/economy/12212172", credibility: 중간}
   why_watch: "사실이면 KDB생명 협상 결렬이 보도된 시점에 한투의 보험업 진출 경로가 다른 형태로 이어지는 셈이다."
-  status: 미확인
-  status_note: ""
-  deal: null
+  status: 사실로 확인
+  status_note: "2026-12-12 확인: 12월 11일 한국투자금융지주가 신한은행 보유분(15%-1주)을 포함해 카디프생명 지분 100% 인수 계약을 맺었다."
+  deal: 2026-12-11-korea-investment-holdings-cardif-life
 - id: 2026-11-18-tpg-bill-holdings-take-private
   first_seen: 2026-11-18
   last_seen: 2026-11-18

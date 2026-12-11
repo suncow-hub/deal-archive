@@ -48,3 +48,4 @@
 - [한국투자증권 6,500억 원 주주배정 유상증자 결정…한국투자금융지주가 신주 취득](../2026/2026-11-18-korea-investment-holdings-kis-rights-offering.md) — 같은 날 나온 한국투자금융지주의 다른 자본 거래
 - [신한금융지주, 롯데손해보험 지분 77.04%를 6,933억 원에 인수](../2026/2026-10-13-shinhan-financial-lotte-insurance.md) — 같은 시기 진행 중인 금융지주의 보험사 인수
 - [Aquarian의 Brighthouse Financial 인수 무산](../2025/2025-11-06-aquarian-brighthouse-financial.md) — 같은 시기 무산된 생명보험사 인수
+- [한국투자금융지주, 카디프생명 지분 100% 인수 계약…생명보험업 진출](../2026/2026-12-11-korea-investment-holdings-cardif-life.md) — 무산 뒤 한투금융이 택한 대안 보험사 인수
