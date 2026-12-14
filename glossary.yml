@@ -568,6 +568,19 @@
   related: [우선협상대상자]
   memo: ""
 
+- id: decommissioning-liability
+  term: 해체 충당부채
+  en: Decommissioning Liability
+  category: 딜 구조
+  match: [해체 충당부채, 해체 부채, decommissioning liabilities, decommissioning liability]
+  aliases: [폐쇄 비용]
+  short: 유전·발전소 같은 시설을 다 쓴 뒤 철거하고 원상복구하는 데 들 것으로 예상해 미리 장부에 잡아 둔 비용.
+  more: 오래된 에너지 자산을 사고팔 때는 이 비용을 누가 떠안느냐가 가격만큼 중요하다. 인수자가 이 부채를 넘겨받으면 매도자는 장부의 부채를 덜고, 인수자는 그만큼 싸게 사는 효과가 있다.
+  example: Serica Energy는 BP 북해 자산을 사면서 약 13억 달러로 잡힌 해당 자산의 해체 부채도 넘겨받았다.
+  deal: 2026-12-13-serica-bp-north-sea
+  related: []
+  memo: ""
+
 # ---------------- 자금 조달
 - id: acquisition-finance
   term: 인수금융
@@ -809,6 +822,19 @@
   more: 회사는 빚을 늘리지 않고 큰 돈을 조달할 수 있고, 보통주 신주를 바로 찍지 않아 기존 주주 지분이 곧바로 줄지 않는다. 투자자는 정해진 배당을 받다가 주가가 전환가보다 오르면 보통주로 바꿔 이익을 얻는다.
   example: Core & Main은 Harrington 인수 자금 일부를 CD&R의 전환우선주 7.5억 달러(연 7% 배당, 전환가 52달러)로 마련했다.
   deal: 2026-12-03-core-main-harrington-process-solutions
+  related: []
+  memo: ""
+
+- id: redeemable-preferred-shares
+  term: 상환우선주
+  en: Redeemable Preferred Shares
+  category: 자금 조달
+  match: [상환우선주, 상환 우선주, Redeemable Preferred]
+  aliases: []
+  short: 정해진 조건에 따라 회사가 나중에 돈을 돌려주고 다시 사들일 수 있는 우선주. 주식이지만 빚처럼 갚을 금액이 정해져 있다.
+  more: 배당이나 청산 때 보통주보다 먼저 돈을 받고, 정해진 시점이나 조건에 회사가 되사들인다. 인수 대가 일부를 이 주식으로 주면 인수자는 당장 현금을 덜 쓰고, 매도자는 나중에 받을 금액을 미리 정해 둘 수 있다.
+  example: Expro는 Baker Hughes 사업을 사면서 대가 일부를 청산 우선 금액 3.5억 달러짜리 비전환 상환우선주로 줬다.
+  deal: 2026-12-13-expro-baker-hughes-subsea-flexibles
   related: []
   memo: ""
 
@@ -1154,6 +1180,19 @@
   example: Gold Fields는 Northern Star 주주에게 자사 주식을 주는 인수 제안을 하면서 호주 증시 2차 상장을 추진한다고 밝혔다.
   deal: 2026-09-28-gold-fields-northern-star-resources
   related: [IPO (기업공개)]
+  memo: ""
+
+- id: golden-share
+  term: 황금주
+  en: Golden Share
+  category: 공시·규제
+  match: [황금주, Golden Share, golden share]
+  aliases: []
+  short: 정부가 가진 특별한 주식 한 주로, 지분이 적어도 회사의 중요한 결정을 막을 수 있는 권리가 붙어 있다.
+  more: 국가 안보나 필수 서비스와 관련된 회사를 민영화할 때 정부가 남겨 두는 경우가 많다. 외국 기업이 이런 회사를 인수하려면 정부가 반대하지 않도록 사업을 나누거나 현지 지배를 약속하는 구조를 만들어야 한다.
+  example: Hapag-Lloyd는 이스라엘 정부가 황금주를 가진 ZIM을 인수하면서, 황금주 대상 자산을 이스라엘 PE FIMI가 지배하는 신설 법인에 따로 넘기는 구조를 짰다.
+  deal: 2026-02-16-hapag-lloyd-zim
+  related: []
   memo: ""
 
 # ---------------- 거시경제

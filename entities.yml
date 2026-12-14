@@ -5057,3 +5057,203 @@ KIRKBI:
     edge: "영국 사모펀드·경영진 측 자문"
     owner: "파트너십 (로펌)"
     as_of: "2026-12-12"
+스틱인베스트먼트:
+  type: PE·VC
+  country: 한국
+  aliases: ["스틱인베", "스틱", "STIC Investments"]
+  krx: "026890"
+  profile:
+    about: "국내 사모펀드·벤처캐피털 운용사."
+    business: "사모펀드(PE) 바이아웃·성장투자, 벤처투자"
+    edge: "국내 상장사 경영권 인수와 장기 보유형 투자 경험"
+    owner: "미리캐피탈이 최대주주 (보도 기준)"
+    points:
+      - "2026-12 미리캐피탈과 세운 합작법인으로 유수홀딩스 경영권 인수·공개매수 추진"
+    as_of: "2026-12-15"
+미리캐피탈:
+  type: PE·VC
+  country: 한국
+  aliases: ["Miri Capital"]
+  profile:
+    about: "스틱인베스트먼트의 최대주주인 투자회사."
+    business: "지분 투자"
+    edge: "스틱인베스트먼트 경영권 보유"
+    points:
+      - "2026-12 유수홀딩스 인수용 합작법인 소프쓰리컴퍼스 지분 99.8% 보유 (보도 기준)"
+    as_of: "2026-12-15"
+유수홀딩스:
+  type: 기업
+  country: 한국
+  aliases: ["Eusu Holdings", "유수홀딩스㈜"]
+  krx: "000700"
+  profile:
+    about: "옛 한진해운 지주 부문에서 나온 코스피 상장 지주회사."
+    business: "자회사 지분 관리 (해운 IT 싸이버로지텍 등)"
+    edge: "해운·물류 IT 자회사 싸이버로지텍 보유"
+    owner: "코스피 상장사. 최대주주 측 지분 37.2%를 스틱인베스트먼트 측이 인수 계약 (2026-12)"
+    points:
+      - "2026-12 스틱 측이 주당 1만3,000원 공개매수 후 상장폐지 추진"
+    as_of: "2026-12-15"
+싸이버로지텍:
+  type: 기업
+  country: 한국
+  aliases: ["CyberLogitec"]
+  profile:
+    about: "해운·항만 운영 소프트웨어를 만드는 비상장 IT 회사."
+    business: "해운·터미널 운영 시스템 개발"
+    edge: "해운사·항만 운영 시스템 구축 경험"
+    owner: "유수홀딩스 자회사 (비상장)"
+    points:
+      - "2026-12 스틱 측이 유수홀딩스 인수와 함께 지분 23.3% 별도 공개매수"
+    as_of: "2026-12-15"
+Serica Energy:
+  type: 기업
+  country: 유럽
+  aliases: ["Serica", "세리카 에너지"]
+  profile:
+    about: "영국 북해에서 원유·가스를 생산하는 독립계 에너지 회사."
+    business: "북해 원유·가스 개발·생산"
+    edge: "대형사가 정리하는 성숙 유전 인수·운영"
+    owner: "런던 증시 상장사"
+    points:
+      - "2026-12 BP 북해 생산자산 4곳을 최대 36억 달러에 인수 계약"
+    as_of: "2026-12-15"
+BP 북해 사업:
+  type: 기업
+  country: 유럽
+  aliases: ["BP North Sea business"]
+  profile:
+    about: "BP가 영국 북해에서 운영해 온 생산자산 묶음 (ETAP, Glen Lyon, Clair, Clair Ridge)."
+    business: "원유·가스 생산"
+    edge: "서셰틀랜드 Clair 유전 등 장기 생산 자산"
+    owner: "BP 소유. Serica Energy에 매각 계약 (2026-12)"
+    as_of: "2026-12-15"
+Baker Hughes:
+  type: 기업
+  country: 미국
+  aliases: ["베이커휴즈", "Baker Hughes Company"]
+  ticker: "NASDAQ:BKR"
+  profile:
+    about: "미국의 에너지 장비·유전 서비스 회사."
+    business: "유전 장비·서비스, 가스 터빈·압축기 등 에너지 기술"
+    edge: "LNG·가스 설비 기술과 글로벌 유전 서비스망"
+    owner: "나스닥 상장사 (지분 분산)"
+    points:
+      - "2026-12 해저·플렉시블 파이프 사업을 Expro에 35억 달러에 매각, Expro 지분 약 47% 받기로"
+    as_of: "2026-12-15"
+Baker Hughes 해저·플렉시블 사업:
+  type: 기업
+  country: 미국
+  aliases: ["Baker Hughes Subsea & Flexibles", "SSPS"]
+  profile:
+    about: "Baker Hughes의 해저 프로젝트·서비스와 플렉시블 파이프 사업부."
+    business: "해저 설비 프로젝트·서비스, 유연 파이프 시스템"
+    edge: "심해 유전 프로젝트용 설비 수주잔고"
+    owner: "Baker Hughes 소유. Expro에 매각 계약 (2026-12)"
+    as_of: "2026-12-15"
+Expro:
+  type: 기업
+  country: 미국
+  aliases: ["Expro Group", "익스프로"]
+  ticker: "NYSE:XPRO"
+  profile:
+    about: "유정 시추·생산 단계 서비스를 제공하는 에너지 서비스 회사."
+    business: "유정 시험·완결·생산 지원 서비스"
+    edge: "심해 유정 서비스 경험"
+    owner: "뉴욕증권거래소 상장사. Baker Hughes 사업 인수 후 Baker Hughes가 약 47% 보유 예정"
+    points:
+      - "2026-12 Baker Hughes 해저·플렉시블 사업을 35억 달러(현금+주식)에 인수 계약"
+    as_of: "2026-12-15"
+Hapag-Lloyd:
+  type: 기업
+  country: 유럽
+  aliases: ["하팍로이드", "Hapag-Lloyd AG"]
+  ticker: "XETR:HLAG"
+  profile:
+    about: "독일 함부르크에 본사를 둔 글로벌 컨테이너 해운사."
+    business: "컨테이너 정기선 운송, 터미널"
+    edge: "세계 주요 항로를 잇는 대형 컨테이너선 네트워크"
+    owner: "프랑크푸르트 상장사"
+    points:
+      - "2026-02 이스라엘 ZIM을 주당 35달러에 인수 계약, 이스라엘 정부 승인 대기"
+    as_of: "2026-12-15"
+ZIM:
+  type: 기업
+  country: 중동
+  aliases: ["ZIM Integrated Shipping Services", "Zim", "짐"]
+  ticker: "NYSE:ZIM"
+  profile:
+    about: "이스라엘 최대 컨테이너 해운사."
+    business: "컨테이너 정기선 운송"
+    edge: "용선 위주로 운영하는 가벼운 선대 구조"
+    owner: "뉴욕증권거래소 상장사. 이스라엘 정부가 황금주 보유"
+    points:
+      - "2026-02 Hapag-Lloyd와 인수 계약, 이스라엘 승인이 남아 있음"
+    as_of: "2026-12-15"
+FIMI:
+  type: PE·VC
+  country: 중동
+  aliases: ["FIMI Opportunity Funds"]
+  profile:
+    about: "이스라엘의 사모펀드 운용사."
+    business: "이스라엘 기업 바이아웃·성장투자"
+    edge: "이스라엘 산업 기업 투자 경험"
+    points:
+      - "Hapag-Lloyd의 ZIM 인수에서 이스라엘 자산을 맡을 신설 법인 New ZIM 지배 예정"
+    as_of: "2026-12-15"
+nexfibre:
+  type: 기업
+  country: 유럽
+  aliases: ["Nexfibre"]
+  profile:
+    about: "영국의 광통신망(FTTP) 구축 회사."
+    business: "도매용 광섬유 초고속인터넷망 구축·운영"
+    edge: "Virgin Media O2와 연계된 광통신망"
+    owner: "Liberty Global, Telefónica, InfraVia 합작사"
+    points:
+      - "2026-12 Substantial Group 20억 파운드 인수가 영국 CMA에서 불허"
+    as_of: "2026-12-15"
+Substantial Group:
+  type: 기업
+  country: 유럽
+  aliases: ["Netomnia", "Substantial"]
+  profile:
+    about: "영국 대안 광통신망 회사 Netomnia, YouFibre, brsk의 모회사."
+    business: "광섬유 초고속인터넷망 구축, 소매 인터넷 서비스"
+    edge: "영국 중부·북부 지역 광통신망"
+    points:
+      - "nexfibre의 20억 파운드 인수가 2026-12 CMA에서 불허"
+    as_of: "2026-12-15"
+Liberty Global:
+  type: 기업
+  country: 유럽
+  aliases: ["리버티 글로벌"]
+  ticker: "NASDAQ:LBTYA"
+  profile:
+    about: "유럽 여러 나라에서 케이블·통신 사업에 투자하는 통신 그룹."
+    business: "유선·이동통신, 케이블 방송 투자"
+    edge: "Telefónica와 영국 Virgin Media O2 공동 소유"
+    owner: "나스닥 상장사"
+    as_of: "2026-12-15"
+Telefónica:
+  type: 기업
+  country: 유럽
+  aliases: ["Telefonica", "텔레포니카"]
+  ticker: "BME:TEF"
+  profile:
+    about: "스페인 최대 통신사."
+    business: "유선·이동통신, 인터넷"
+    edge: "스페인·영국·독일·남미 통신 사업"
+    owner: "마드리드 상장사"
+    as_of: "2026-12-15"
+CityFibre:
+  type: 기업
+  country: 유럽
+  aliases: ["시티파이버"]
+  profile:
+    about: "영국 최대 규모의 독립 광통신망 회사."
+    business: "도매용 광섬유 통신망 구축·운영"
+    edge: "통신사들에 망을 빌려주는 도매 전문 구조"
+    points:
+      - "CMA는 nexfibre 거래가 없었다면 CityFibre가 Substantial을 인수했을 것으로 판단 (2026-12)"
+    as_of: "2026-12-15"
