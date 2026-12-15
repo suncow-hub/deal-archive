@@ -44,3 +44,4 @@ Insmed 발행주식 전부를 사들이는 합병 계약으로, 양사 이사회
 ## 관련 딜·뉴스
 - [Johnson & Johnson, 안과 바이오텍 Ollin Biosciences를 최대 33억 달러에 인수…선급금 22억 달러](../2026/2026-11-16-johnson-johnson-ollin-biosciences.md) — 같은 달 대형 제약사의 바이오텍 인수
 - [Viatris, Pacira BioSciences를 주당 36.5달러(지분가치 약 16.5억 달러)에 인수, 공개매수 개시](../2026/2026-10-08-viatris-pacira-biosciences.md) — 상장 바이오 기업 현금 인수 비교 사례
+- [AstraZeneca, 비만 희귀질환 바이오텍 Rhythm Pharmaceuticals를 주당 128달러 현금+CVR 최대 14달러(최대 112억 달러)에 인수](../2026/2026-12-15-astrazeneca-rhythm-pharmaceuticals.md) — 같은 시기 유럽 대형 제약사의 미국 바이오텍 현금 인수

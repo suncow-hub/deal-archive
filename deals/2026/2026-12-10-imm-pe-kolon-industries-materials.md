@@ -46,3 +46,4 @@
 - [IMM PE, 에어퍼스트를 컨티뉴에이션 펀드로 이관 추진](../2026/2026-11-04-imm-pe-airfirst-continuation-fund.md) — 같은 IMM PE의 반도체 관련 투자
 - [DL케미칼, 카리플렉스를 글랜우드PE에 매각 추진](../2026/2026-11-04-glenwood-pe-cariflex.md) — 국내 화학사가 비핵심 사업을 PE에 파는 사례
 - [Mitsui Chemicals·일본정책투자은행, JSR 인수](../2026/2026-11-09-mitsui-chemicals-jsr.md) — 같은 시기 반도체 소재 사업 거래
+- [AP시스템·제이앤PE, 삼성전자 1차 협력사 우익반도체 지분 100%를 약 1,300억 원에 인수](../2026/2026-12-15-ap-systems-jn-pe-wooik-semiconductor.md) — 같은 주 PE가 참여한 국내 반도체 소재·부품 거래

@@ -581,6 +581,19 @@
   related: []
   memo: ""
 
+- id: cvr
+  term: CVR (조건부가치권)
+  en: Contingent Value Right
+  category: 딜 구조
+  match: [CVR, 조건부가치권, Contingent Value Right]
+  aliases: []
+  short: 인수할 때 지금 주는 돈과 별도로, 신약 승인 같은 정해진 일이 나중에 실제로 일어나면 주주에게 돈을 더 주기로 한 약속.
+  more: 사는 쪽과 파는 쪽이 앞날을 다르게 볼 때 가격 차이를 메우는 방법이다. 제약·바이오 인수에서 자주 쓰이며, 조건이 이뤄지지 않으면 추가로 받는 돈은 없다. 언아웃과 비슷하지만 상장사 주주 전체에게 권리로 나눠 준다는 점이 다르다.
+  example: AstraZeneca–Rhythm은 주당 현금 128달러에 더해, 규제 마일스톤을 달성하면 주당 최대 14달러를 더 주는 CVR을 붙였다.
+  deal: 2026-12-15-astrazeneca-rhythm-pharmaceuticals
+  related: [언아웃, 인수 프리미엄]
+  memo: ""
+
 # ---------------- 자금 조달
 - id: acquisition-finance
   term: 인수금융

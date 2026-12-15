@@ -3,7 +3,7 @@
 상태: "무산"
 신뢰도: "보도 기준"
 발표일: 2026-08-13
-최종 업데이트: 2026-12-05
+최종 업데이트: 2026-12-16
 지역: ["한국"]
 규모 구간: "비공개"
 규모(원화): "비공개"
@@ -16,7 +16,7 @@
 매도자: ["산업은행"]
 재무 자문: []
 법률 자문: []
-출처: ["https://www.asiatoday.co.kr/kn/view.php?key=20260813010004786", "https://biz.sbs.co.kr/amp/article/20000328620", "https://www.investchosun.com/site/data/html_dir/2026/10/19/2026101980169.html", "https://www.investchosun.com/site/data/html_dir/2026/11/10/2026111080125.html", "https://www.investchosun.com/site/data/html_dir/2026/11/18/2026111880011.html", "https://www.investchosun.com/site/data/html_dir/2026/11/18/2026111880080.html", "https://dealsite.co.kr/articles/173036", "https://news.mtn.co.kr/article/2026111808491225403"]
+출처: ["https://www.asiatoday.co.kr/kn/view.php?key=20260813010004786", "https://biz.sbs.co.kr/amp/article/20000328620", "https://www.investchosun.com/site/data/html_dir/2026/10/19/2026101980169.html", "https://www.investchosun.com/site/data/html_dir/2026/11/10/2026111080125.html", "https://www.investchosun.com/site/data/html_dir/2026/11/18/2026111880011.html", "https://www.investchosun.com/site/data/html_dir/2026/11/18/2026111880080.html", "https://dealsite.co.kr/articles/173036", "https://news.mtn.co.kr/article/2026111808491225403", "https://www.yna.co.kr/view/AKR20261215168100002", "https://www.dt.co.kr/article/12100792"]
 비교: {대가 구성: "현금", 인수자 성격: "전략적", 메모: "인수 가격과 매각 지분율은 확인되지 않음. 산업은행이 별도로 약 5,000억 원 증자를 검토한다는 보도가 있었음"}
 일정: []
 정정: []
@@ -42,6 +42,7 @@
 - 2026-11-10: 본계약 전 막바지 조건 협상에서 양측이 맞서고 있다는 보도가 나왔다.
 - 2026-11-18: 인베스트조선이 협상 결렬을 보도했으나 당사자·타 매체 확인은 안 됐다. 결렬 시점·사유·산업은행 후속 계획은 확인되지 않음.
 - 2026-12-05: 산업은행이 11-18 협상 결렬을 밝혔다는 보도를 여러 매체(딜사이트·MTN)에서 확인해 상태를 무산으로 바꿨다. 인수 후 자본확충 규모를 둘러싼 이견이 원인으로 보도됐다.
+- 2026-12-15: 산업은행이 KDB생명에 약 1조 원 유상증자를 추진해 자본 건전성을 높이고 조기 재매각 여건을 만들겠다는 계획이 여러 매체에 보도됐다. 증자 시기·방식과 재매각 일정은 확인되지 않음.
 
 ## 관련 딜·뉴스
 - [삼성화재, 영국 특수보험사 Canopius 지분 40%→80.6%로 확대 계약…KKR·KIC와 잔여 60% 인수](../2026/2026-11-09-samsung-fire-canopius.md) — 같은 시기 국내 금융사의 보험사 경영권 인수

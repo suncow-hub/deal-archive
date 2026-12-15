@@ -5257,3 +5257,119 @@ CityFibre:
     points:
       - "CMA는 nexfibre 거래가 없었다면 CityFibre가 Substantial을 인수했을 것으로 판단 (2026-12)"
     as_of: "2026-12-15"
+AstraZeneca:
+  type: 기업
+  country: 유럽
+  aliases: [아스트라제네카, AstraZeneca PLC]
+  ticker: "LSE:AZN"
+  profile:
+    about: "영국에 본사를 둔 글로벌 대형 제약사."
+    business: "항암제, 심혈관·신장·대사 질환, 호흡기, 면역, 희귀질환 치료제"
+    edge: "항암제 중심의 신약 파이프라인과 전 세계 판매망"
+    owner: "런던·스톡홀름·나스닥 상장사 (지분 분산)"
+    points:
+      - "2026-12 Rhythm Pharmaceuticals를 최대 112억 달러에 인수 계약하며 희귀 비만 치료제 확보"
+    as_of: "2026-12-16"
+Rhythm Pharmaceuticals:
+  type: 기업
+  country: 미국
+  aliases: [Rhythm, 리듬 파마슈티컬스]
+  ticker: "NASDAQ:RYTM"
+  profile:
+    about: "유전성·희귀 비만 질환 치료제를 만드는 미국 바이오텍."
+    business: "MC4R 경로 비만 치료제 Imcivree(setmelanotide)"
+    edge: "시상하부성 비만, 바데-비들 증후군 등 희귀 비만 적응증으로 미국·유럽 허가를 받은 치료제"
+    owner: "나스닥 상장사. 2026-12-15 AstraZeneca와 인수 계약 (2027년 상반기 종결 예정)"
+    points:
+      - "AstraZeneca 인수가는 주당 현금 128달러 + CVR 최대 14달러"
+    as_of: "2026-12-16"
+Trump Media & Technology Group:
+  type: 기업
+  country: 미국
+  aliases: [Trump Media, TMTG, 트럼프 미디어]
+  ticker: "NASDAQ:DJT"
+  profile:
+    about: "소셜미디어 Truth Social을 운영하는 미국 상장사."
+    business: "소셜미디어(Truth Social), 스트리밍, 금융 서비스"
+    edge: "도널드 트럼프 대통령과 연결된 플랫폼이라는 상징성"
+    points:
+      - "핵융합 기업 TAE Technologies와 전액 주식 합병, 2026-12-14 양사 주주 승인"
+    as_of: "2026-12-16"
+TAE Technologies:
+  type: 기업
+  country: 미국
+  aliases: [TAE, 티에이이 테크놀로지스]
+  profile:
+    about: "핵융합 발전을 개발하는 미국 비상장 기업."
+    business: "핵융합 발전 기술 개발"
+    edge: "오래 이어온 핵융합 실험 장치 개발 경험"
+    points:
+      - "Trump Media와 전액 주식 합병해 Trump Media의 100% 자회사가 될 예정 (2026-12-18까지 종결 예정)"
+    as_of: "2026-12-16"
+AP시스템:
+  type: 기업
+  country: 한국
+  aliases: [에이피시스템, APS시스템, AP Systems]
+  krx: "265520"
+  profile:
+    about: "디스플레이·반도체 제조 장비를 만드는 한국 상장사."
+    business: "디스플레이용 레이저 장비, 반도체 열처리 장비"
+    edge: "디스플레이 레이저 공정 장비 기술"
+    owner: "코스닥 상장사"
+    points:
+      - "2026-12 제이앤PE와 함께 메모리 후공정 업체 우익반도체 100% 인수 계약 (AP시스템 69.23%)"
+    as_of: "2026-12-16"
+제이앤PE:
+  type: PE·VC
+  country: 한국
+  aliases: [제이앤프라이빗에쿼티, J&PE]
+  profile:
+    about: "국내 사모펀드 운용사."
+    business: "사모펀드 투자"
+    edge: "전략적 투자자와 함께 지분을 나눠 사는 공동 인수 참여"
+    points:
+      - "2026-12 AP시스템과 함께 우익반도체 지분 30.77% 인수 계약"
+    as_of: "2026-12-16"
+우익반도체:
+  type: 기업
+  country: 한국
+  aliases: []
+  profile:
+    about: "삼성전자 1차 협력사로 알려진 반도체 메모리 후공정 업체 (보도 기준)."
+    business: "메모리 반도체 후공정"
+    edge: "삼성전자 1차 협력사 지위 (보도 기준)"
+    owner: "비상장사. 2026-12 AP시스템(69.23%)·제이앤PE(30.77%)가 인수 계약 (보도 기준)"
+    as_of: "2026-12-16"
+MDA Space:
+  type: 기업
+  country: 기타
+  aliases: [MDA, MDA Space Ltd.]
+  ticker: "TSX:MDA"
+  profile:
+    about: "캐나다 우주 기술 기업."
+    business: "위성 제조, 우주 로봇, 지구 관측·위성 데이터"
+    edge: "우주 로봇팔(Canadarm) 등 오랜 우주 하드웨어 경험"
+    owner: "토론토 증권거래소 상장사"
+    points:
+      - "2026-12 프랑스 위성 데이터 기업 CLS 지분 약 70% 인수 완료"
+    as_of: "2026-12-16"
+CLS:
+  type: 기업
+  country: 유럽
+  aliases: [Collecte Localisation Satellites]
+  profile:
+    about: "프랑스의 위성 기반 지구 관측 데이터·위성 IoT 서비스 기업."
+    business: "AI 기반 지구 관측 데이터 분석, 위성 IoT 위치추적"
+    edge: "위성 데이터를 분석 서비스로 바꾸는 역량"
+    owner: "MDA Space가 약 70%, 프랑스 우주청 CNES가 약 30% 보유 (2026-12 인수 완료 기준)"
+    as_of: "2026-12-16"
+CNES:
+  type: 정부·기관
+  country: 유럽
+  aliases: [프랑스 국립우주연구센터, 프랑스 우주청]
+  profile:
+    about: "프랑스 정부의 우주 정책·개발 기관."
+    business: "우주 프로그램 기획·연구 개발"
+    edge: "프랑스 우주 산업의 정책·연구 중심 기관"
+    owner: "프랑스 정부 기관"
+    as_of: "2026-12-16"
