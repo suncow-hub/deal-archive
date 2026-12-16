@@ -1,0 +1,453 @@
+{
+  "meta": {
+    "run_at": "2026-12-17T02:11:42.413571+09:00",
+    "window_start": "2026-12-15T20:11:42.413571+09:00",
+    "sources": {
+      "환율": "1일 추가 (최신 2026-12-16)",
+      "OpenDART 상세": "1건 성공, 3건 실패",
+      "OpenDART": "12건",
+      "WSJ Markets": "1/61",
+      "WSJ U.S. Business": "9/85",
+      "PR Newswire M&A": "14/20",
+      "한경 증권": "3/50",
+      "인베스트조선": "10/50",
+      "연합뉴스 마켓+": "11/120",
+      "매일경제 증권": "5/50",
+      "조선비즈": "0/100",
+      "FT M&A": "5/25",
+      "CNBC Business": "0/30",
+      "WSJ World News": "10/74",
+      "WSJ Economy": "5/36",
+      "한경 경제": "2/50",
+      "한경 국제": "5/50"
+    },
+    "gemini_tries": 10,
+    "gemini_model": "gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash",
+    "gemini": "성공 (82/82건 채점)",
+    "counts": {
+      "deal": 16,
+      "macro": 12,
+      "dropped": 54
+    }
+  },
+  "items": [
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Marlboro Maker Altria, Japan Tobacco Make $37 Billion Approach for Imperial Brands",
+      "link": "https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-17T01:49:00+09:00",
+      "keywords": [
+        "takeover"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "370억 달러 규모의 담배 공룡 기업 간 대형 M&A 제안입니다."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Imperial Brands gets fresh £28.5bn takeover offer",
+      "link": "https://www.ft.com/content/2e267d3d-3db7-41cc-80b6-24e12e50a836?syn-25a6b1a6=1",
+      "published": "2026-12-17T01:55:08+09:00",
+      "keywords": [
+        "takeover",
+        "bid for"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "글로벌 담배 대기업의 285억 파운드 메가 M&A"
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Akzo Nobel, Axalta Outline $25 Billion Merger Details",
+      "link": "https://www.wsj.com/business/deals/akzo-nobel-axalta-outline-leadership-structure-ahead-of-25-billion-merger-c9763145?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-16T23:51:00+09:00",
+      "keywords": [
+        "merger"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "250억 달러 규모의 페인트·화학 대기업 인수합병 딜입니다."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "실트론 인수 나선 두산, 에너빌리티 지분 절반 묶인다…주가 급락 탓 물량 불어",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680062.html",
+      "published": "2026-12-16T10:57:51+09:00",
+      "keywords": [
+        "인수",
+        "지분",
+        "인수금융"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "두산의 SK실트론 인수금융 및 담보 설정."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "삼성생명 지분으로 1조 조달한 이마트, 메리츠 '급전'부터 끈다",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/15/2026121580119.html",
+      "published": "2026-12-16T07:00:00+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "대기업의 대규모 자금조달 및 차입금 상환 건"
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
+      "link": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1",
+      "published": "2026-12-16T02:11:47+09:00",
+      "keywords": [
+        "takeover"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "글로벌 담배 대기업 간 초대형 M&A 건이다."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "First Majestic Silver to Acquire Endeavour Silver in $2.6 Billion Stock Deal",
+      "link": "https://www.wsj.com/business/deals/first-majestic-silver-to-acquire-endeavour-silver-in-2-6-billion-stock-deal-eafbad5b?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-16T21:37:00+09:00",
+      "keywords": [
+        "acquire",
+        "deal"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "26억 달러 규모의 캐나다 은 광산 기업 간 주식 교환 딜입니다."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "BT Group’s Rescue Deal for Telecom Rival TalkTalk Cleared by U.K. Government",
+      "link": "https://www.wsj.com/business/telecom/bt-groups-rescue-deal-for-telecom-rival-talktalk-cleared-by-u-k-government-16316ee3?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-16T17:16:00+09:00",
+      "keywords": [
+        "deal"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "영국 통신사 BT의 TalkTalk 구제 인수 승인 소식입니다."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "CJ포디플렉스, 1750억 투자유치…당초 목표比 450억 줄어",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680180.html",
+      "published": "2026-12-16T19:06:27+09:00",
+      "keywords": [
+        "유상증자",
+        "투자유치"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "CJ포디플렉스의 1750억 프리IPO 증자."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(네오위즈) 주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000303",
+      "published": "2026-12-16T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details": {
+        "corp_name": "네오위즈",
+        "bddd": "2026년 12월 16일",
+        "od_a_at_t": "3",
+        "rs_sm_atn": "아니오",
+        "ex_sm_r": "본 합병은 합병신주를 발행하지 않는 무증자합병 방식이므로,\n본 합병의 과정에서는 증권의 모집이나 매출이 없어 증권신고서 제출이 면제됩니다. ",
+        "exevl_atn": "미해당",
+        "exevl_bs_rs": "「자본시장과 금융투자업에 관한 법률」 제165조의4 및 동법 시행령 제176조의5 \n제10항 제1호에 의하여, 다른 회사의 발행주식총수를 소유하고 있는 회사가 \n그 다른 회사를 합병하면서 신주를 발행하지 않는 경우에는 합병가액의 적정성에 \n대한 외부평가기관의 평가를 받을 의무가 없는 바, 본 합병은 이에 해당하므로 \n위 규정에 따라 외부평가기관의 평가를 거치지 아니하였습니다. ",
+        "bdlst_atn": "해당사항없음",
+        "otcpr_bdlst_sf_atn": "해당사항없음",
+        "popt_ctr_atn": "아니오",
+        "mg_mth": "㈜네오위즈가 ㈜겜플리트와 ㈜네오팝을 흡수합병\n- 존속법인: ㈜네오위즈\n- 소멸법인: ㈜겜플리트, ㈜네오팝",
+        "mg_stn": "소규모합병",
+        "mg_pp": "경영효율성 제고",
+        "mg_rt": "㈜네오위즈 : ㈜겜플리트 = 1.0000000 : 0.0000000\n㈜네오위즈 : ㈜네오팝 = 1.0000000 : 0.0000000",
+        "mg_rt_bs": "합병법인인 ㈜네오위즈는 피합병법인인 ㈜겜플리트와 ㈜네오팝의 발행주식 100%를 \n소유하고 있으며, 본 합병은 ㈜네오위즈가 ㈜겜플리트 및 ㈜네오팝 주식에 대해 신주를 \n발행하지 않는 무증자 방식이므로 합병비율은 각각 1.0000000 : 0.0000000으로 산출하였습니다. ",
+        "mgptncmp_cmpnm": "㈜겜플리트\n(㈜네오팝에 대한 사항은 '19. 기타 투자판단과 관련한 중요사항'을 참고하시기 바랍니다.)",
+        "mgptncmp_mbsn": "게임 소프트웨어 개발",
+        "mgptncmp_rl_cmpn": "자회사",
+        "rbsnfdtl_tast": "1,458,992,215",
+        "rbsnfdtl_tdbt": "487,030,802",
+        "rbsnfdtl_teqt": "971,961,413",
+        "rbsnfdtl_cpt": "25,000,000",
+        "rbsnfdtl_sl": "1,597,748,367",
+        "rbsnfdtl_nic": "183,224,126",
+        "nmgcmp_rlst_atn": "해당사항없음",
+        "mgsc_mgctrd": "2026년 12월 17일",
+        "mgsc_shddstd": "2026년 12월 31일",
+        "mgsc_mgop_rcpd_bgd": "2026년 12월 31일",
+        "mgsc_mgop_rcpd_edd": "2027년 01월 14일",
+        "mgsc_cdobprpd_bgd": "2027년 01월 18일",
+        "mgsc_cdobprpd_edd": "2027년 02월 18일",
+        "mgsc_mgdt": "2027년 02월 25일",
+        "mgsc_ergmd": "2027년 02월 26일",
+        "mgsc_mgrgsprd": "2027년 03월 09일"
+      },
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "게임 상장사 네오위즈의 회사합병 결정 공시입니다."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "HD현대마린솔루션 \"싱가포르 주식 3천379억원에 추가취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261216169100008",
+      "published": "2026-12-16T21:00:02+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "대기업 계열사의 3천억원대 해외 자회사 출자"
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Hearn family explores £1bn-plus sale of boxing and darts empire",
+      "link": "https://www.ft.com/content/3818f71a-5d12-41b2-beb2-d4c447a3ed04?syn-25a6b1a6=1",
+      "published": "2026-12-16T23:04:22+09:00",
+      "keywords": [
+        "deal"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "영국 스포츠 미디어 기업의 10억 파운드 매각 추진"
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "SKF to acquire Dynamox; accelerating growth in services and AI-driven predictive maintenance",
+      "link": "https://www.prnewswire.com/news-releases/skf-to-acquire-dynamox-accelerating-growth-in-services-and-ai-driven-predictive-maintenance-302969482.html",
+      "published": "2026-12-17T00:50:00+09:00",
+      "keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "스웨덴 SKF의 AI 예측보전 솔루션 기업 인수 딜입니다."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Washington Harbour Partners Acquires Foxtrot to Scale Mission-Critical AI",
+      "link": "https://www.prnewswire.com/news-releases/washington-harbour-partners-acquires-foxtrot-to-scale-mission-critical-ai-302968426.html",
+      "published": "2026-12-17T00:30:00+09:00",
+      "keywords": [
+        "acquires",
+        "acquisition"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "사모펀드의 AI 엔지니어링 기업 인수 소식입니다."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Körber and Infios agree on transition of Global Solutions business, sharpening strategic focus for both companies",
+      "link": "https://www.prnewswire.com/news-releases/korber-and-infios-agree-on-transition-of-global-solutions-business-sharpening-strategic-focus-for-both-companies-302968330.html",
+      "published": "2026-12-16T19:51:00+09:00",
+      "keywords": [
+        "acquire"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "KKR 합작법인 관련 사업부 이전 거래."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "다비오, 코스닥 신규 상장…18일 거래 개시",
+      "link": "https://www.yna.co.kr/view/AKR20261216163200008",
+      "published": "2026-12-16T17:25:44+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "국내 신규 코스닥 상장 소식"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "2026년 M&A 자문 삼일 1위·JP모건 2위…대기업 빅딜에 치열했던 순위 경쟁",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/15/2026121580155.html",
+      "published": "2026-12-16T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "합병"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "국내 M&A 자문사 연간 리그테이블 순위."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "빅딜에 '극과 극' 갈린 외국계 IB들…내년에도 삼성·SK 관리 고민",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/15/2026121580165.html",
+      "published": "2026-12-16T07:00:00+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "대기업 빅딜 중심 외국계 IB 시장 분석."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "IPO 죽고 유증만 남았다…NH 주관 반토막에 한투 '머쓱한 1위'",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/15/2026121580091.html",
+      "published": "2026-12-16T07:00:00+09:00",
+      "keywords": [
+        "IPO",
+        "유상증자",
+        "IPO",
+        "상장"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "연간 ECM 주관 실적 및 시장 침체 분석."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "빅4 회계법인 먹여 살리는 건 딜부문…30조 엔시날 삼일, 매각 자문 앞세운 삼정",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/15/2026121580166.html",
+      "published": "2026-12-16T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "매각",
+        "합병"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "빅4 회계법인의 딜 부문 성장 및 사업 구조."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "macro",
+      "title": "'홈플 사태' MBK 제재 연내 불발…마지막 금융위 안건서 빠져",
+      "link": "https://www.yna.co.kr/view/AKR20261216106200008",
+      "published": "2026-12-16T14:06:42+09:00",
+      "keywords": [
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "대형 PEF 및 포트폴리오사 관련 금융당국 제재 이슈"
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Japan Export Growth Slows But Rises for 15th Straight Month on AI Boost",
+      "link": "https://www.wsj.com/economy/japan-export-growth-slows-but-rises-for-15th-straight-month-on-ai-boost-f5497a22?mod=rss_worldnews",
+      "published": "2026-12-16T11:38:00+09:00",
+      "keywords": [
+        "interest rate",
+        "central bank"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "일본 수출 흐름과 중앙은행 금리 인상 가능성이다."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Fed’s Bowman: I Am More Focused on Upside Risks to Inflation",
+      "link": "https://www.wsj.com/economy/central-banking/feds-bowman-i-am-more-focused-on-upside-risks-to-inflation-4ae085d0?mod=rss_socialeconomyfeed",
+      "published": "2026-12-16T23:41:00+09:00",
+      "keywords": [
+        "Fed",
+        "inflation"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국 연준 위원의 인플레이션 및 금리 관련 발언이다."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "New York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year",
+      "link": "https://www.wsj.com/economy/central-banking/new-york-feds-williams-further-tightening-will-likely-be-appropriate-next-year-bcf4577a?mod=rss_socialeconomyfeed",
+      "published": "2026-12-16T03:35:00+09:00",
+      "keywords": [
+        "Fed",
+        "inflation"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "뉴욕 연준 총재의 통화긴축 지속 가능성 발언이다."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "美 의회는 빗장 더 잠그자는데…트럼프 \"中에 반도체수출 늘릴 용의\"",
+      "link": "https://www.hankyung.com/article/202612164862i",
+      "published": "2026-12-16T21:16:23+09:00",
+      "keywords": [
+        "수출"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국의 대중 반도체 수출 규제 완화 가능성 보도이다."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "수출업체 弗 매도 줄자 이틀 새 30원 오른 환율",
+      "link": "https://www.hankyung.com/article/2026121646031",
+      "published": "2026-12-16T18:05:24+09:00",
+      "keywords": [
+        "환율",
+        "수출"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "원/달러 환율 급등 및 외환시장 동향 보도이다."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "트럼프 \"中에 더 많은 반도체 수출할 의향 있다\"",
+      "link": "https://www.hankyung.com/article/2026121646671",
+      "published": "2026-12-16T18:02:54+09:00",
+      "keywords": [
+        "수출"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "트럼프의 대중 반도체 수출 관련 정책 발언이다."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "中 목소리만 들린 미중 정상회담…美, 반도체 수출 확대 시사 [이상은의 워싱턴나우]",
+      "link": "https://www.hankyung.com/article/202612164701i",
+      "published": "2026-12-16T18:00:56+09:00",
+      "keywords": [
+        "수출"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미중 정상회담 및 반도체 공급망 관련 뉴스이다."
+    }
+  ]
+}
