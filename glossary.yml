@@ -542,6 +542,32 @@
   related: []
   memo: ""
 
+- id: break-fee
+  term: 위약금 (Break Fee)
+  en: Break Fee
+  category: 딜 구조
+  match: [위약금, Break Fee]
+  aliases: [termination fee, 계약 해지 수수료]
+  short: 인수 계약이 정해진 이유로 깨졌을 때 한쪽이 상대에게 물어 주기로 미리 정한 돈.
+  more: 대상 회사가 더 좋은 제안을 받아 갈아타거나 주주총회에서 이사회가 추천을 바꾸는 경우처럼, 계약을 깬 쪽이 상대의 시간·비용 손해를 메워 준다. 보통 거래 금액의 몇 % 수준으로 정하며, 양쪽이 같은 금액을 내기로 하면 두 회사를 모두 거래에 묶어 두는 효과가 있다.
+  example: First Majestic Silver–Endeavour Silver 주식교환 인수에서는 어느 쪽이든 계약을 깨면 상대에게 1.06억 달러를 내기로 했다.
+  deal: 2026-12-16-first-majestic-silver-endeavour-silver
+  related: [역위약금]
+  memo: ""
+
+- id: plan-of-arrangement
+  term: 법원 승인 합병 절차 (Plan of Arrangement)
+  en: Plan of Arrangement
+  category: 딜 구조
+  match: [Plan of Arrangement, plan of arrangement]
+  aliases: [어레인지먼트]
+  short: 캐나다 등에서 주주총회 찬성과 법원 승인을 받아 회사 인수·합병을 한 번에 끝내는 절차.
+  more: 주주 3분의 2 이상 찬성을 받고 법원이 공정하다고 승인하면, 반대한 주주까지 포함해 모든 주식이 정해진 조건으로 넘어간다. 공개매수처럼 주주 하나하나에게서 주식을 모을 필요가 없어 캐나다 인수 거래에서 흔히 쓴다.
+  example: First Majestic Silver의 Endeavour Silver 인수가 이 방식으로 진행된다.
+  deal: 2026-12-16-first-majestic-silver-endeavour-silver
+  related: []
+  memo: ""
+
 - id: right-of-first-refusal
   term: 우선매수권
   en: Right of First Refusal (ROFR)
@@ -1205,6 +1231,19 @@
   more: 국가 안보나 필수 서비스와 관련된 회사를 민영화할 때 정부가 남겨 두는 경우가 많다. 외국 기업이 이런 회사를 인수하려면 정부가 반대하지 않도록 사업을 나누거나 현지 지배를 약속하는 구조를 만들어야 한다.
   example: Hapag-Lloyd는 이스라엘 정부가 황금주를 가진 ZIM을 인수하면서, 황금주 대상 자산을 이스라엘 PE FIMI가 지배하는 신설 법인에 따로 넘기는 구조를 짰다.
   deal: 2026-02-16-hapag-lloyd-zim
+  related: []
+  memo: ""
+
+- id: administration
+  term: 법정관리 (Administration)
+  en: Administration
+  category: 공시·규제
+  match: [법정관리]
+  aliases: [administration, 기업회생]
+  short: 빚을 갚지 못하는 회사를 법원이 정한 관리인이 대신 맡아 살리거나 정리하는 절차.
+  more: 영국의 administration에서는 관리인이 회사를 운영하면서 사업을 통째로 또는 나눠 팔아 채권자에게 돌려줄 돈을 마련한다. 인수자는 회사 빚을 떠안지 않고 필요한 사업만 살 수 있는 대신, 고객 이탈과 영업 손실 위험을 감수한다.
+  example: BT Group은 법정관리에 들어간 TalkTalk의 소비자 사업과 도매 사업을 관리인으로부터 사들였다.
+  deal: 2026-10-05-bt-group-talktalk
   related: []
   memo: ""
 

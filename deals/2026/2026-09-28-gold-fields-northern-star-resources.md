@@ -44,3 +44,4 @@
 
 ## 관련 딜·뉴스
 - [BASF, Evonik 인수 추진 중단…주당 24유로 제안 두 차례 거절당한 뒤 철회](../2026/2026-10-30-basf-evonik.md) — 대상 이사회가 거절한 뒤 조건을 올려 다시 제안한 구도
+- [First Majestic Silver, Endeavour Silver 주식교환 인수](../2026/2026-12-16-first-majestic-silver-endeavour-silver.md) — 같은 시기 은 광산 회사끼리의 통합

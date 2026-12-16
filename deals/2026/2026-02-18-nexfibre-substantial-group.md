@@ -45,3 +45,4 @@ nexfibre가 Substantial Group 지분 100%를 사는 거래로 2026-02 발표됐�
 ## 관련 딜·뉴스
 - [Verizon, 광통신망 Fidium 65억 달러·Array 주파수 15억 달러 인수…총 80억 달러](../2026/2026-12-07-verizon-fidium.md) — 같은 시기 대형 통신사의 광통신망 인수
 - [AkzoNobel·Axalta 250억 달러 합병, 영국 CMA 1단계 심사서 자동차 보수용 도료 경쟁 우려 지적…회사는 2027년 초 종결 목표 유지](../2025/2025-11-18-akzonobel-axalta.md) — 같은 규제기관(CMA)의 합병 심사
+- [BT, 법정관리 TalkTalk 인수 정부 승인](../2026/2026-10-05-bt-group-talktalk.md) — 같은 영국 브로드밴드 시장에서 공익을 이유로 승인된 거래

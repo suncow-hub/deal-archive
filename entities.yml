@@ -5373,3 +5373,119 @@ CNES:
     edge: "프랑스 우주 산업의 정책·연구 중심 기관"
     owner: "프랑스 정부 기관"
     as_of: "2026-12-16"
+BT Group:
+  type: 기업
+  country: 유럽
+  aliases: [BT, British Telecom, 브리티시텔레콤]
+  ticker: "LSE:BT.A"
+  profile:
+    about: "영국 최대 유·무선 통신 회사."
+    business: "브로드밴드·이동통신(EE), 기업 통신, 망 도매(Openreach)"
+    edge: "영국 전국 유선망을 가진 Openreach와 이동통신 EE를 함께 보유"
+    owner: "런던증권거래소 상장사"
+    points:
+      - "2026-10 법정관리 중인 TalkTalk 소비자·도매 사업 인수에 합의, 2026-12 정부 승인"
+    as_of: "2026-12-17"
+TalkTalk:
+  type: 기업
+  country: 유럽
+  aliases: [TalkTalk Group, 토크토크]
+  profile:
+    about: "영국의 가정용 브로드밴드·통신 서비스 회사."
+    business: "가정용 브로드밴드, 도매 통신 사업(PXC)"
+    edge: "240만 명이 넘는 가정용 고객 기반 (2026-10 보도 기준)"
+    owner: "비상장사. 2026-10 법정관리에 들어가 BT Group이 사업 인수에 합의"
+    as_of: "2026-12-17"
+First Majestic Silver:
+  type: 기업
+  country: 기타
+  aliases: [First Majestic, 퍼스트 머제스틱]
+  ticker: "NYSE:AG"
+  profile:
+    about: "멕시코 광산을 주로 운영하는 캐나다 은 생산 회사."
+    business: "은·금 채굴과 생산"
+    edge: "멕시코 내 여러 은 광산 운영 경험, Gatos Silver 인수 등 인수로 키운 규모"
+    owner: "토론토·뉴욕 증권거래소 상장사"
+    points:
+      - "2026-12 Endeavour Silver를 약 26억 달러 주식교환으로 인수하기로 합의"
+    as_of: "2026-12-17"
+Endeavour Silver:
+  type: 기업
+  country: 기타
+  aliases: [Endeavour Silver Corp, 엔데버 실버]
+  ticker: "NYSE:EXK"
+  profile:
+    about: "멕시코·페루에서 은 광산을 운영·개발하는 캐나다 회사."
+    business: "은·금 채굴과 광산 개발"
+    edge: "멕시코 은 광산 운영 경험, 페루 Minera Kolpa 인수로 넓힌 지역"
+    owner: "토론토·뉴욕 증권거래소 상장사"
+    points:
+      - "2026-12 First Majestic Silver에 주식교환 방식으로 인수되기로 합의 (주당 0.752주)"
+    as_of: "2026-12-17"
+Japan Tobacco:
+  type: 기업
+  country: 일본
+  aliases: [JT, JT Group, 일본담배산업, 日本たばこ産業]
+  ticker: "TSE:2914"
+  profile:
+    about: "일본 최대 담배 회사이자 세계적인 담배 기업."
+    business: "궐련·가열식 담배 제조·판매, 제약·식품 일부"
+    edge: "Winston·Camel(미국 외) 등 글로벌 브랜드와 해외 사업망"
+    owner: "도쿄증권거래소 상장사. 일본 정부(재무대신)가 최대주주"
+    points:
+      - "2026-12 Altria와 함께 Imperial Brands 공동 인수 제안 (보도 기준)"
+    as_of: "2026-12-17"
+CJ CGV:
+  type: 기업
+  country: 한국
+  aliases: [CGV]
+  krx: "079160"
+  profile:
+    about: "한국 1위 멀티플렉스 극장 회사."
+    business: "극장 운영(국내·해외), 특별관 기술(CJ 4D플렉스)"
+    edge: "국내 최대 극장망과 4DX·ScreenX 같은 특별관 기술"
+    owner: "유가증권시장 상장사. CJ그룹 계열"
+    as_of: "2026-12-17"
+CJ 4D플렉스:
+  type: 기업
+  country: 한국
+  aliases: [CJ포디플렉스, CJ 4DPLEX, 씨제이포디플렉스]
+  profile:
+    about: "오감 체험 상영관(4DX)과 다면 상영관(ScreenX) 기술을 만드는 CJ CGV 자회사."
+    business: "특별 상영관 기술·장비 공급, 특별관용 콘텐츠"
+    edge: "4DX·ScreenX 기술을 세계 극장에 공급하는 사업 구조"
+    owner: "비상장사. CJ CGV 자회사"
+    points:
+      - "2026-12 상장 전 투자 유치를 1,750억 원 규모로 마무리 (보도 기준)"
+    as_of: "2026-12-17"
+국민성장펀드:
+  type: 정부·기관
+  country: 한국
+  aliases: [국민성장 펀드]
+  profile:
+    about: "정부 주도로 첨단산업 등에 투자하는 정책 펀드."
+    business: "전략 산업 기업 지분·대출 투자"
+    edge: "정책 자금을 앵커로 넣어 민간 투자를 끌어들이는 구조"
+    owner: "정부·정책금융기관 주도 (민간 자금 함께 참여)"
+    as_of: "2026-12-17"
+National Bank Financial:
+  type: 재무 자문사
+  country: 기타
+  aliases: [National Bank of Canada Financial Markets, National Bank of Canada Capital Markets, 내셔널뱅크파이낸셜]
+  profile:
+    about: "캐나다 내셔널은행(National Bank of Canada)의 투자은행·증권 부문."
+    business: "인수합병 자문, 주식·채권 발행 주관"
+    edge: "캐나다 자원·광산 기업 거래 자문 경험"
+    owner: "National Bank of Canada 계열"
+    as_of: "2026-12-17"
+Raymond James:
+  type: 재무 자문사
+  country: 미국
+  aliases: [Raymond James Ltd, Raymond James Financial, 레이먼드제임스]
+  ticker: "NYSE:RJF"
+  profile:
+    about: "미국의 종합 증권·투자은행 그룹."
+    business: "자산관리, 투자은행(인수합병 자문·증권 발행), 은행"
+    edge: "중견 기업 거래와 북미 광산 분야 자문"
+    owner: "뉴욕증권거래소 상장사"
+    as_of: "2026-12-17"
