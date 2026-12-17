@@ -1,0 +1,743 @@
+{
+  "meta": {
+    "run_at": "2026-12-18T02:01:50.196264+09:00",
+    "window_start": "2026-12-16T20:01:50.196264+09:00",
+    "sources": {
+      "환율": "1일 추가 (최신 2026-12-17)",
+      "OpenDART 상세": "1건 성공, 2건 실패",
+      "OpenDART": "15건",
+      "WSJ Markets": "2/61",
+      "WSJ U.S. Business": "11/85",
+      "PR Newswire M&A": "18/20",
+      "한경 증권": "2/50",
+      "인베스트조선": "18/50",
+      "연합뉴스 마켓+": "16/120",
+      "매일경제 증권": "11/50",
+      "조선비즈": "1/100",
+      "FT M&A": "7/25",
+      "CNBC Business": "0/30",
+      "WSJ World News": "8/74",
+      "WSJ Economy": "3/36",
+      "한경 경제": "4/50",
+      "한경 국제": "7/50"
+    },
+    "gemini_tries": 13,
+    "gemini_model": "gemini-3.5-flash, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash",
+    "gemini": "성공 (110/110건 채점)",
+    "counts": {
+      "deal": 40,
+      "macro": 12,
+      "dropped": 58
+    }
+  },
+  "items": [
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "SK이노, SK인천석화 지분 50% 비톨에 매각…9185억 규모",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/17/2026121780162.html",
+      "published": "2026-12-17T17:17:57+09:00",
+      "keywords": [
+        "매각",
+        "지분"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "9185억원 규모 SK인천석유화학 지분 매각 거래"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "IMM PE, 에어퍼스트 컨티뉴 펀드 연내 결성…기존 출자자 절반은 재투자",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680119.html",
+      "published": "2026-12-17T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "지분",
+        "인수금융"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "IMM PE의 1.8조원 규모 에어퍼스트 컨티뉴에이션 펀드 결성"
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+      "link": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
+      "published": "2026-12-17T04:06:40+09:00",
+      "keywords": [
+        "deal"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "엔비디아의 대형 칩 매각 및 월가 파이낸싱."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(에어부산) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800668",
+      "published": "2026-12-17T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "대한항공-아시아나 통합 연계 대주주 변경."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(아시아나IDT) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800622",
+      "published": "2026-12-17T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "아시아나IDT 최대주주 변경 발생 건."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
+      "link": "https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-17T17:16:00+09:00",
+      "keywords": [
+        "takeover"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "360억 달러 규모 담배업계 초대형 M&A."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Giorgio Armani Sells 15% Stake to L’Oreal, EssilorLuxottica, Heirs Following Designer’s Death Last Year",
+      "link": "https://www.wsj.com/business/retail/giorgio-armani-sells-15-stake-to-loreal-essilorluxottica-heirs-following-designers-death-last-year-61a0eb22?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-17T02:57:00+09:00",
+      "keywords": [
+        "stake"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "아르마니 지분 15% 매각 글로벌 딜."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
+      "link": "https://www.prnewswire.com/news-releases/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations-302970826.html",
+      "published": "2026-12-17T23:01:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "로켓랩의 이리듐 인수를 통한 우주산업 밸류체인 통합 딜임."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "SK에코플랜트, SK TES 매각 시동…반도체 중심 재편 마지막 퍼즐",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/17/2026121780110.html",
+      "published": "2026-12-17T14:40:15+09:00",
+      "keywords": [
+        "인수",
+        "매각"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "SK에코플랜트의 사업재편 관련 SK TES 매각 추진"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "센트로이드가 미덥잖은 F&F…테일러메이드 팔리면 회수, 아니면 다음 기회 모색",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/17/2026121780086.html",
+      "published": "2026-12-17T13:26:46+09:00",
+      "keywords": [
+        "인수",
+        "매각"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "F&F의 테일러메이드 인수/우선매수권 관련 M&A 행보"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "삼성생명 지분으로 1조 조달한 이마트, 메리츠 '급전'부터 끈다",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680131.html",
+      "published": "2026-12-17T07:00:00+09:00",
+      "keywords": [
+        "매각",
+        "지분"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "이마트의 삼성생명 지분 담보 자금조달 및 자회사 자산 매입"
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "오픈AI, 2월말 IPO 서류 공개 논의…\"'마통' 확대는 차질\"",
+      "link": "https://www.yna.co.kr/view/AKR20261217030300009",
+      "published": "2026-12-17T08:41:47+09:00",
+      "keywords": [
+        "IPO",
+        "IPO",
+        "상장"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "오픈AI의 IPO 추진 추진 경과 및 대출 차질 관련 소식"
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "대형병원 납품업체 줄매각 … 의료유통 M&A 판 커진다",
+      "link": "https://www.mk.co.kr/news/stock/12236934",
+      "published": "2026-12-17T17:28:23+09:00",
+      "keywords": [
+        "매각"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "의료유통 간납사들의 연쇄 M&A 및 대형병원 동참 흐름"
+    },
+    {
+      "source": "조선비즈",
+      "kind": "deal",
+      "title": "카카오뱅크, 마스턴캐피탈 인수… 내년 중 캐피털 자회사 출범",
+      "link": "https://biz.chosun.com/stock/finance/2026/12/17/PEXAFTLLBRDUHEJXPGR2LU7SZ4/",
+      "published": "2026-12-17T15:19:40+09:00",
+      "keywords": [
+        "인수"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "카카오뱅크의 마스턴캐피탈 인수 및 자회사화."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "The biggest London takeover in a decade?",
+      "link": "https://www.ft.com/content/b0c4b9a6-fd5a-45d7-9542-1eed9b113e85?syn-25a6b1a6=1",
+      "published": "2026-12-17T14:00:26+09:00",
+      "keywords": [
+        "takeover",
+        "bid for"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "임페리얼 브랜즈를 둘러싼 메가 딜 인수전."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(SK) [기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000592",
+      "published": "2026-12-17T00:00:00+09:00",
+      "keywords": [
+        "주식교환ㆍ이전결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "SK 지배구조 개편 관련 중요 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(아시아나IDT) 최대주주등소유주식변동신고서(최대주주변경시)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800709",
+      "published": "2026-12-17T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "아시아나 계열 편입 관련 주식 변동 보고."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "CGI Agrees to Buy French IT Services Firm Aubay in $1 Billion Deal",
+      "link": "https://www.wsj.com/business/deals/cgi-agrees-to-buy-french-it-services-firm-aubay-in-roughly-1-billion-4905bab4?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-17T21:02:00+09:00",
+      "keywords": [
+        "to buy",
+        "agrees to buy",
+        "deal"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "CGI의 10억 달러 규모 유럽 IT기업 인수."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Cerberus Completes Acquisition of Airbus' U.S. Space Systems Business and Becomes Republic Space",
+      "link": "https://www.prnewswire.com/news-releases/cerberus-completes-acquisition-of-airbus-us-space-systems-business-and-becomes-republic-space-302970747.html",
+      "published": "2026-12-17T23:30:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "세르베루스의 에어버스 우주사업부 인수 완성 딜임."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+      "link": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+      "published": "2026-12-17T23:00:00+09:00",
+      "keywords": [
+        "acquire"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "팔로알토의 AI 보안 스타트업 인수 건으로 업계 트렌드 반영함."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "팰리서의 '나눠먹기' 2라운드, 범삼성가 자산까지 확장",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/17/2026121780107.html",
+      "published": "2026-12-17T14:14:22+09:00",
+      "keywords": [
+        "매각",
+        "지분"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "행동주의 펀드의 신세계 보유 삼성생명 지분 매각 요구"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "알리페이, 또 카카오페이 EB 발행…골드만삭스의 블록딜 사전공시 '우회로'",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/17/2026121780034.html",
+      "published": "2026-12-17T10:02:30+09:00",
+      "keywords": [
+        "인수",
+        "매각",
+        "지분",
+        "블록딜"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "알리페이의 교환사채(EB) 및 대차거래 활용 블록딜 구조"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "팰리서, 신세계에 주주서한…삼성생명 지분 매각·주주환원율 70% 요구",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/17/2026121780009.html",
+      "published": "2026-12-17T08:18:24+09:00",
+      "keywords": [
+        "매각",
+        "지분"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "행동주의 펀드 팰리서의 신세계 대상 주주서한 발송"
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "스틱인베, 스케일업펀드 첫 투자…'데이터센터' 이온에 700억원",
+      "link": "https://www.yna.co.kr/view/AKR20261217118200008",
+      "published": "2026-12-17T14:24:18+09:00",
+      "keywords": [
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "스틱인베스트먼트 1조원 펀드의 데이터센터 기업 700억 첫 투자"
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "메가박스·콘텐트리중앙 회생안 제출…자회사 매각시계 빨라진다",
+      "link": "https://www.mk.co.kr/news/stock/12236689",
+      "published": "2026-12-17T15:23:59+09:00",
+      "keywords": [
+        "매각"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "중앙그룹 회생절차 진행 및 주요 자회사 매각 본격화"
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(에어부산) 최대주주등소유주식변동신고서(최대주주변경시)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800672",
+      "published": "2026-12-17T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "에어부산 대주주 변경 관련 중복 공시."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "저PBR주 리스트 펼쳐 든 PEF…다음 공개매수 대상은",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680117.html",
+      "published": "2026-12-17T07:00:00+09:00",
+      "keywords": [
+        "PEF"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "PEF의 저PBR 대상 상장사 자진상폐 공개매수 동향"
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "中 CXMT, 통신장비업체 ZTE에 4천551억 투자…지분 3% 확보",
+      "link": "https://www.yna.co.kr/view/AKR20261217167900089",
+      "published": "2026-12-17T17:29:49+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "중국 CXMT의 ZTE 대상 4551억원 규모 지분 투자"
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "NC \"키프로스 계열사 주식 1천683억원에 추가취득…지분율 100%\"",
+      "link": "https://www.yna.co.kr/view/AKR20261217151100008",
+      "published": "2026-12-17T16:11:08+09:00",
+      "keywords": [
+        "지분",
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "NC소프트의 해외 계열사 대상 1.68천억원 규모 지분 투자"
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "삼성전자의 로봇회사 인수 정보로 주식거래 前직원 등 12명 기소",
+      "link": "https://www.yna.co.kr/view/AKR20261217139100004",
+      "published": "2026-12-17T15:39:32+09:00",
+      "keywords": [
+        "인수"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "삼성전자의 레인보우로보틱스 M&A 관련 미공개정보 이용 사례"
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "'1조 규모 케이스케일업 펀드'…스틱인베, 첫 투자처는 이온",
+      "link": "https://www.mk.co.kr/news/stock/12236985",
+      "published": "2026-12-17T17:33:28+09:00",
+      "keywords": [
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "스틱인베스트먼트의 이온 700억원 투자 중복 보도"
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "스틱인베, 국민성장펀드 첫 투자처로 전력·냉각社 이온 낙점",
+      "link": "https://www.mk.co.kr/news/stock/12236676",
+      "published": "2026-12-17T15:08:52+09:00",
+      "keywords": [
+        "IPO",
+        "사모펀드",
+        "IPO"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "스틱인베스트먼트의 이온 투자 딜 중복 기사"
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "비상장 오픈AI·안두릴 투자해볼까…‘무기한선물 ETF’ 미국출시 시동",
+      "link": "https://www.mk.co.kr/news/stock/12236587",
+      "published": "2026-12-17T13:30:57+09:00",
+      "keywords": [
+        "지분",
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "오픈AI 등 비상장기업 연계 파생 ETF 신규 출시 동향"
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Poundland bought out of administration in rescue deal",
+      "link": "https://www.ft.com/content/288408b6-8bec-4e3c-8063-f727bb3b0fdf?syn-25a6b1a6=1",
+      "published": "2026-12-17T18:20:40+09:00",
+      "keywords": [
+        "deal"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "영국 파운드랜드의 기업회생 M&A 인수."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "‘Not for the faint-hearted’: What happens when Apollo buys your airline",
+      "link": "https://www.ft.com/content/e4417947-dc10-4fb5-9375-2734f1d5021c?syn-25a6b1a6=1",
+      "published": "2026-12-17T14:00:09+09:00",
+      "keywords": [
+        "private equity"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "PE 아폴로의 항공사 인수 및 경영 방식 조명."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(KX) [기재정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000396",
+      "published": "2026-12-16T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "KX의 합병 결정 정정 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(아이비젼웍스) 최대주주변경을수반하는주식양수도계약체결",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900956",
+      "published": "2026-12-16T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "스팩합병 상장사의 경영권 매각 계약 체결."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Deloitte Acquires Thinktiv, Expanding Product and Commercial Due Diligence and Growth-Focused Strategy Capabilities",
+      "link": "https://www.prnewswire.com/news-releases/deloitte-acquires-thinktiv-expanding-product-and-commercial-due-diligence-and-growth-focused-strategy-capabilities-302970917.html",
+      "published": "2026-12-18T00:35:00+09:00",
+      "keywords": [
+        "acquires",
+        "acquisition",
+        "private equity"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "딜로이트의 PE 실사 및 컨설팅 역량 강화를 위한 M&A임."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Newmark Expands Canadian Brokerage Business with Acquisition of ENCOR Advisors",
+      "link": "https://www.prnewswire.com/news-releases/newmark-expands-canadian-brokerage-business-with-acquisition-of-encor-advisors-302969961.html",
+      "published": "2026-12-17T22:45:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "상장 부동산 서비스 기업의 캐나다 자회사 인수 딜임."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
+      "link": "https://www.yna.co.kr/view/AKR20261217174400008",
+      "published": "2026-12-17T17:56:28+09:00",
+      "keywords": [
+        "유상증자",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "폴라리스AI파마의 75억원 규모 제3자배정 유상증자"
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Why Europe’s Central Banks Are Cooling on Rate Hikes",
+      "link": "https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c?mod=rss_worldnews",
+      "published": "2026-12-17T23:52:00+09:00",
+      "keywords": [
+        "central bank"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "유럽 주요 중앙은행들의 금리 인상 사이클 점검."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "美 이어 유럽도 금리 인상…내년 물가 전망 대폭 상향",
+      "link": "https://www.hankyung.com/article/202612177515i",
+      "published": "2026-12-17T23:24:46+09:00",
+      "keywords": [
+        "금리",
+        "물가"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "미국과 유럽의 글로벌 기준금리 인상 및 물가 전망."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "정상회담 하루 뒤…\"美中 무역휴전 연장\"",
+      "link": "https://www.hankyung.com/article/2026121772401",
+      "published": "2026-12-17T18:07:11+09:00",
+      "keywords": [
+        "무역"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "미중 무역 갈등 완화는 크로스보더 M&A 호재."
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "EU, India Sign ‘Mother of All Deals’ to Boost Trade",
+      "link": "https://www.wsj.com/world/europe/eu-india-sign-mother-of-all-deals-to-boost-trade-f3f5fda5?mod=rss_worldnews",
+      "published": "2026-12-17T02:29:00+09:00",
+      "keywords": [
+        "trade"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "EU와 인도 간 대규모 무역 협정 체결."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "美이어 유럽도 금리인상…영란은행은 '깜짝 동결'",
+      "link": "https://www.hankyung.com/article/202612177508i",
+      "published": "2026-12-17T23:13:09+09:00",
+      "keywords": [
+        "금리"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "글로벌 중앙은행 금리 엇갈림은 조달비용 직결."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "미중 회담 하루 넘게 지나서야 \"무역휴전 연장\" 발표 까닭은 [이상은의 워싱턴나우]",
+      "link": "https://www.hankyung.com/article/202612177108i",
+      "published": "2026-12-17T17:56:09+09:00",
+      "keywords": [
+        "무역"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미중 무역분쟁 완화 배경 분석 기사."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "美 재무장관 \"Fed, 백미러만 본다\"…과잉 긴축 경계 목소리",
+      "link": "https://www.hankyung.com/article/2026121765277",
+      "published": "2026-12-17T15:08:03+09:00",
+      "keywords": [
+        "Fed"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국 금리 피크아웃 기대감 및 통화정책 전망."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "macro",
+      "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
+      "link": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-17T07:28:00+09:00",
+      "keywords": [
+        "in talks"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "구글의 대규모 벌금 합의 건으로 빅테크 규제 리스크를 반영함."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "macro",
+      "title": "The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-meta-fined-nearly-300-million-for-online-ad-practices-f6b88bae?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-16T21:36:00+09:00",
+      "keywords": [
+        "merger"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "Meta 과징금 및 무인 배달 M&A 규제 조사 등 거시 이슈임."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "IPO 한파에도 조직 키운 증권사들…'인력 이탈' 방지",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680105.html",
+      "published": "2026-12-17T07:00:00+09:00",
+      "keywords": [
+        "IPO",
+        "IPO"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "IPO 침체기 속 증권사 조직 및 인력 이탈 방지 동향"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "25곳 중 23곳 '적자'…IPO 의무 인수분 손실에 몸 사리는 증권사들",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680104.html",
+      "published": "2026-12-17T07:00:00+09:00",
+      "keywords": [
+        "IPO",
+        "인수",
+        "IPO"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "IPO 의무 인수분 손실에 따른 증권사 리스크 관리 실태"
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "macro",
+      "title": "티끌 모아 태산, 개미 모아 대주주…ETF로 어깨 올라간 운용사들",
+      "link": "https://www.mk.co.kr/news/stock/12236275",
+      "published": "2026-12-17T07:23:43+09:00",
+      "keywords": [
+        "지분",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "ETF 성장에 따른 기관 의결권 영향력 확대."
+    }
+  ]
+}
