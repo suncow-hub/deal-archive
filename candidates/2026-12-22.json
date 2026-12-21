@@ -1,0 +1,773 @@
+{
+  "meta": {
+    "run_at": "2026-12-22T02:01:56.791122+09:00",
+    "window_start": "2026-12-18T20:01:56.791122+09:00",
+    "sources": {
+      "환율": "2일 추가 (최신 2026-12-21)",
+      "OpenDART 상세": "2건 성공, 6건 실패",
+      "OpenDART": "17건",
+      "WSJ Markets": "3/61",
+      "WSJ U.S. Business": "7/85",
+      "PR Newswire M&A": "11/20",
+      "한경 증권": "실패: HTTPError",
+      "인베스트조선": "4/50",
+      "연합뉴스 마켓+": "22/120",
+      "매일경제 증권": "15/50",
+      "조선비즈": "0/100",
+      "FT M&A": "5/25",
+      "CNBC Business": "1/30",
+      "WSJ World News": "7/72",
+      "WSJ Economy": "2/36",
+      "한경 경제": "실패: HTTPError",
+      "한경 국제": "실패: HTTPError"
+    },
+    "gemini_tries": 27,
+    "gemini_model": "",
+    "gemini": "실패 (재시도 27번, 대기 15분). 오류: ServerError",
+    "counts": {
+      "deal": 40,
+      "macro": 9,
+      "dropped": 43
+    }
+  },
+  "items": [
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(아티스트컴퍼니) [기재정정]주요사항보고서(영업양도결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000378",
+      "published": "2026-12-21T00:00:00+09:00",
+      "keywords": [
+        "영업양도결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(샘표) [기재정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000285",
+      "published": "2026-12-21T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(샘표식품) [기재정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000272",
+      "published": "2026-12-21T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(CS) 주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000108",
+      "published": "2026-12-21T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details": {
+        "corp_name": "CS",
+        "bddd": "2026년 12월 21일",
+        "adt_a_atn": "참석",
+        "rs_sm_atn": "아니오",
+        "exevl_atn": "미해당",
+        "exevl_bs_rs": "'자본시장과 금융투자업에 관한 법률 시행령' 제176조의5 제10항 제1호에 따르면 다른 회사의 발행주식 총수를 소유하고 있는 회사가 다른 회사를 합병하면서 신주를 발행하지 아니하는 경우에는 외부평가기관의 평가를 요구하지 않는 바, 본 법령에 의거하여 외부평가기관의 평가를 받지 않았습니다.",
+        "bdlst_atn": "해당사항없음",
+        "otcpr_bdlst_sf_atn": "해당사항없음",
+        "popt_ctr_atn": "아니오",
+        "mg_mth": "(주)씨에스가 미래정보기술(주)를 흡수합병\n- 존속회사 : 주식회사 씨에스\n- 소멸회사 : 미래정보기술 주식회사",
+        "mg_stn": "소규모합병",
+        "mg_pp": "경영 효율성 제고 및 사업 경쟁력 강화",
+        "mg_rt": "(주)씨에스 : 미래정보기술(주) = 1.0000000:0.0000000",
+        "mg_rt_bs": "합병회사인 (주)씨에스는 피합병회사인 미래정보기술(주)의 주식을 100% 소유하고 있으며, 합병회사는 피합병회사의 주식에 대해 신주를 발행하지 않으므로 합병비율을\n1.0000000 : 0.0000000으로 산출하였습니다.",
+        "mgptncmp_cmpnm": "미래정보기술 주식회사 ",
+        "mgptncmp_mbsn": "영상감시장치 제조 및 개발업 등",
+        "mgptncmp_rl_cmpn": "자회사",
+        "rbsnfdtl_tast": "17,442,363,064",
+        "rbsnfdtl_tdbt": "5,553,153,320",
+        "rbsnfdtl_teqt": "11,889,209,744",
+        "rbsnfdtl_cpt": "150,000,000",
+        "rbsnfdtl_sl": "34,085,284,827",
+        "rbsnfdtl_nic": "1,719,268,976",
+        "eadtat_intn": "세정회계법인",
+        "eadtat_op": "한정",
+        "nmgcmp_rlst_atn": "해당사항없음",
+        "mgsc_mgctrd": "2026년 12월 22일",
+        "mgsc_shddstd": "2027년 01월 05일",
+        "mgsc_mgop_rcpd_bgd": "2027년 01월 05일",
+        "mgsc_mgop_rcpd_edd": "2027년 01월 19일",
+        "mgsc_cdobprpd_bgd": "2027년 01월 22일",
+        "mgsc_cdobprpd_edd": "2027년 02월 24일",
+        "mgsc_mgdt": "2027년 02월 28일",
+        "mgsc_ergmd": "2027년 03월 02일",
+        "mgsc_mgrgsprd": "2027년 03월 03일"
+      },
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(SCL사이언스) [기재정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000238",
+      "published": "2026-12-18T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(한국철강) [기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000246",
+      "published": "2026-12-18T00:00:00+09:00",
+      "keywords": [
+        "주식교환ㆍ이전결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(현대지에프홀딩스) 주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000127",
+      "published": "2026-12-18T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details": {
+        "corp_name": "현대지에프홀딩스",
+        "bddd": "2026년 12월 18일",
+        "od_a_at_t": "4",
+        "od_a_at_b": "0",
+        "rs_sm_atn": "아니오",
+        "ex_sm_r": "본 합병은 합병신주를 발행하지 않는 무증자합병 방식으로 진행하므로 본 합병의 과정에서 증권신고서 제출이 필요한 증권의 모집이나 매출이 이루어지지 않습니다.",
+        "exevl_atn": "미해당",
+        "exevl_bs_rs": "자본시장과 금융투자업에 관한 법률 제165조의 4 및 동법 시행령 제176조의5제10항 제1호는 다른 회사의 발행주식 총수를 소유하고 있는 회사가 그 다른 회사를 합병하면서 신주를 발행하지 않는 경우에는 합병가액등의 적정성에 대한 외부평가기관의 평가를 요구하지 않는 것으로 규정하고 있는 바, 본 합병은 이에 해당하므로 위 규정에 따라 외부평가기관의 평가를 거치지 아니하였습니다.",
+        "bdlst_atn": "해당사항없음",
+        "otcpr_bdlst_sf_atn": "해당사항없음",
+        "popt_ctr_atn": "아니오",
+        "mg_mth": "(주)현대지에프홀딩스가 (주)현대홈쇼핑지주를 흡수합병 - 존속회사: (주)현대지에프홀딩스 - 소멸회사: (주)현대홈쇼핑지주",
+        "mg_stn": "소규모합병",
+        "mg_pp": "완전자회사의 흡수합병을 통한 경영효율성 제고",
+        "mg_rt": "(주)현대지에프홀딩스:(주)현대홈쇼핑지주\n=1.0000000:0.0000000",
+        "mg_rt_bs": "합병법인인 (주)현대지에프홀딩스는 피합병법인인 (주)현대홈쇼핑지주 주식을 100% 소유하고 있으며, 합병 시 합병법인은 피합병법인의 주식에 대해 신주를 발행하지 않으므로 합병비율을 1.0000000:0.0000000으로 산출하였습니다.",
+        "mgptncmp_cmpnm": "(주)현대홈쇼핑지주",
+        "mgptncmp_mbsn": "자회사, 피투자회사 지분의 관리 및 투자 등을 포함한 투자사업",
+        "mgptncmp_rl_cmpn": "자회사",
+        "rbsnfdtl_tast": "1,225,121,357,411",
+        "rbsnfdtl_teqt": "1,225,121,357,411",
+        "rbsnfdtl_cpt": "40,705,180,000",
+        "nmgcmp_rlst_atn": "해당사항없음",
+        "mgsc_mgctrd": "2026년 12월 24일",
+        "mgsc_shddstd": "2027년 01월 06일",
+        "mgsc_mgop_rcpd_bgd": "2027년 01월 06일",
+        "mgsc_mgop_rcpd_edd": "2027년 01월 20일",
+        "mgsc_cdobprpd_bgd": "2027년 01월 22일",
+        "mgsc_cdobprpd_edd": "2027년 02월 22일",
+        "mgsc_mgdt": "2027년 02월 23일",
+        "mgsc_ergmd": "2027년 02월 23일",
+        "mgsc_mgrgsprd": "2027년 02월 24일"
+      },
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(현대모비스) [기재정정]주요사항보고서(회사분할결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022",
+      "published": "2026-12-18T00:00:00+09:00",
+      "keywords": [
+        "회사분할결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(육일씨엔에쓰) [기재정정]최대주주변경을수반하는주식양수도계약체결",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900868",
+      "published": "2026-12-21T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(아미코젠) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900464",
+      "published": "2026-12-21T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(육일씨엔에쓰) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218901016",
+      "published": "2026-12-18T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(프리티) 최대주주등소유주식변동신고서(최대주주변경시)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800882",
+      "published": "2026-12-18T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(프리티) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800755",
+      "published": "2026-12-18T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(서울전자통신) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900723",
+      "published": "2026-12-18T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(현대퓨처넷) 최대주주등소유주식변동신고서(최대주주변경시)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800529",
+      "published": "2026-12-18T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(한섬) 최대주주등소유주식변동신고서(최대주주변경시)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800519",
+      "published": "2026-12-18T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 7.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "25곳 중 23곳 '적자'…IPO 의무 인수분 손실에 몸 사리는 증권사들",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/18/2026121880200.html",
+      "published": "2026-12-21T07:00:00+09:00",
+      "keywords": [
+        "IPO",
+        "인수",
+        "IPO",
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "스틱 크레딧, ‘베이컨 1위’ 에쓰푸드에 700억원 투자",
+      "link": "https://www.mk.co.kr/news/stock/12239394",
+      "published": "2026-12-21T16:23:34+09:00",
+      "keywords": [
+        "IPO",
+        "사모펀드",
+        "PEF",
+        "IPO"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
+      "link": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272?mod=rss_markets_main",
+      "published": "2026-12-21T21:01:00+09:00",
+      "keywords": [
+        "acquire",
+        "deal"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Capital One to Acquire Vehicle-Shopping Site Cars.com",
+      "link": "https://www.wsj.com/business/autos/capital-one-nears-deal-for-vehicle-shopping-site-cars-com-d781fcb6?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-21T22:30:00+09:00",
+      "keywords": [
+        "acquire",
+        "deal"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "French Telecom Companies Sign Nearly $21.7 Billion Deal to Buy Drahi’s SFR",
+      "link": "https://www.wsj.com/business/telecom/french-telecom-companies-sign-nearly-21-7-billion-deal-to-buy-drahis-sfr-313fb437?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-21T17:08:00+09:00",
+      "keywords": [
+        "to buy",
+        "deal"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose",
+      "link": "https://www.wsj.com/business/deals/german-aircraft-engine-supplier-mtu-aero-weighs-bid-for-u-k-s-melrose-81a307be?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-19T02:04:00+09:00",
+      "keywords": [
+        "bid for",
+        "deal"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "김현승 베인캐피탈 전무, 파트너 승진…한국서 4인 체제로",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/21/2026122180149.html",
+      "published": "2026-12-21T15:33:44+09:00",
+      "keywords": [
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "“실적 추정 모델 알려주세요”…M&A 시장서도 문의 받는 반도체 애널리스트",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/18/2026121880202.html",
+      "published": "2026-12-21T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "합병"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "공모가 낮추고 물량도 줄이고…조달액 3분의 1 포기한 연말 IPO 시장",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/18/2026121880108.html",
+      "published": "2026-12-20T07:00:00+09:00",
+      "keywords": [
+        "IPO",
+        "IPO"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
+      "link": "https://www.yna.co.kr/view/AKR20261221161300008",
+      "published": "2026-12-21T20:31:41+09:00",
+      "keywords": [
+        "지분",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "비트맥스, 460억원 제3자배정 유상증자",
+      "link": "https://www.yna.co.kr/view/AKR20261221160700008",
+      "published": "2026-12-21T20:31:27+09:00",
+      "keywords": [
+        "유상증자",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "앱튼, 117억원 유상증자…비트맥스㈜에 제3자배정",
+      "link": "https://www.yna.co.kr/view/AKR20261221160000008",
+      "published": "2026-12-21T20:30:49+09:00",
+      "keywords": [
+        "유상증자",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "코어라인소프트, 13억500만원 제3자배정 유상증자",
+      "link": "https://www.yna.co.kr/view/AKR20261221138800008",
+      "published": "2026-12-21T16:40:22+09:00",
+      "keywords": [
+        "유상증자",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "스틱인베스트먼트, 육가공기업 에쓰푸드에 700억원 투자",
+      "link": "https://www.yna.co.kr/view/AKR20261221115200008",
+      "published": "2026-12-21T15:10:28+09:00",
+      "keywords": [
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "이번 연말엔 ‘산타랠리’ 없을지도…수요일 밤 美 발표에 주목하는 이유",
+      "link": "https://www.mk.co.kr/news/stock/12238855",
+      "published": "2026-12-21T06:06:58+09:00",
+      "keywords": [
+        "IPO",
+        "IPO"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Kering writes down stake in Valentino",
+      "link": "https://www.ft.com/content/b4bc66cf-669d-433a-b773-5342d13069bf?syn-25a6b1a6=1",
+      "published": "2026-12-21T19:29:57+09:00",
+      "keywords": [
+        "to buy",
+        "stake"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Germany’s Diehl family enters race for TK Elevator business",
+      "link": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1",
+      "published": "2026-12-19T18:35:09+09:00",
+      "keywords": [
+        "private equity",
+        "deal"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "CNBC Business",
+      "kind": "deal",
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "published": "2026-12-22T01:36:03+09:00",
+      "keywords": [
+        "acquisition",
+        "to buy"
+      ],
+      "score": 5.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
+      "link": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main",
+      "published": "2026-12-21T21:06:00+09:00",
+      "keywords": [
+        "deal"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
+      "link": "https://www.wsj.com/finance/a-4-billion-buyout-collapsed-in-a-wrangle-over-tougher-scrutiny-of-life-insurers-ed3729ac?mod=rss_markets_main",
+      "published": "2026-12-21T10:00:00+09:00",
+      "keywords": [
+        "buyout"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
+      "link": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-21T22:05:00+09:00",
+      "keywords": [
+        "to buy"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "IHH Healthcare Drops Pursuit of TPG’s Malaysian Hospital Assets",
+      "link": "https://www.wsj.com/business/deals/ihh-healthcare-drops-pursuit-of-tpgs-malaysian-hospital-assets-e21e559c?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-21T18:24:00+09:00",
+      "keywords": [
+        "initial public offering"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Kering to Take $1.28 Billion Hit From Valentino Stake Write-Down",
+      "link": "https://www.wsj.com/business/retail/kering-to-take-1-28-billion-hit-from-valentino-stake-write-down-0c3ad2d8?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-21T16:23:00+09:00",
+      "keywords": [
+        "stake"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "IM Cannabis Completes Acquisition of 51% of Space Defense Innovations for Approximately US$3.27 Million, Based on US$6.4 Million Valuation; SDI Operates in the European Tactical UAS Market",
+      "link": "https://www.prnewswire.com/news-releases/im-cannabis-completes-acquisition-of-51-of-space-defense-innovations-for-approximately-us3-27-million-based-on-us6-4-million-valuation-sdi-operates-in-the-european-tactical-uas-market-302972740.html",
+      "published": "2026-12-21T21:06:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "President Trump said that he would “like to” fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her",
+      "link": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialeconomyfeed",
+      "published": "2026-12-19T07:46:00+09:00",
+      "keywords": [
+        "Fed",
+        "interest rate",
+        "central bank"
+      ],
+      "score": 6.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Great-Power Rivalry Has Arrived at the South Pole",
+      "link": "https://www.wsj.com/world/great-power-rivalry-has-arrived-at-the-south-pole-097196f9?mod=rss_worldnews",
+      "published": "2026-12-21T23:24:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "‘Dune’ Crosses a ‘Political Red Line’ in China With Nod to Dalai Lama",
+      "link": "https://www.wsj.com/world/china/dune-crosses-a-political-red-line-in-china-with-nod-to-dalai-lama-b20ce419?mod=rss_worldnews",
+      "published": "2026-12-21T18:57:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Why U.S. Allies Want Nuclear-Powered Subs",
+      "link": "https://www.wsj.com/world/asia/why-u-s-allies-want-nuclear-powered-subs-c6a1ce11?mod=rss_worldnews",
+      "published": "2026-12-18T20:09:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Opinion | Vladimir Putin Takes Questions",
+      "link": "https://www.wsj.com/opinion/vladimir-putin-takes-questions-5a5c65f9?mod=rss_worldnews",
+      "published": "2026-12-21T06:46:00+09:00",
+      "keywords": [
+        "war"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+      "link": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=rss_worldnews",
+      "published": "2026-12-19T05:04:00+09:00",
+      "keywords": [
+        "war"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Why Trump’s Trade Shocks Will Ripple Long After He Leaves Office",
+      "link": "https://www.wsj.com/economy/trade/eight-charts-showing-how-trumps-trade-breakup-will-outlast-him-7494854f?mod=rss_worldnews",
+      "published": "2026-12-19T04:02:00+09:00",
+      "keywords": [
+        "trade"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Best High-Yield Savings Accounts of December 2026: Up to 5.00%",
+      "link": "https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account?mod=rss_worldnews",
+      "published": "2026-12-21T23:01:00+09:00",
+      "keywords": [
+        "interest rate"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Watch WSJ Brussels Bureau Chief Dan Michaels explain how Trump’s trade policies have created a long-lasting economic rift between the U.S. and its allies",
+      "link": "https://www.wsj.com/economy/trade/eight-charts-showing-how-trumps-trade-breakup-will-outlast-him-7494854f?mod=rss_socialeconomyfeed",
+      "published": "2026-12-19T04:02:00+09:00",
+      "keywords": [
+        "trade"
+      ],
+      "score": 4.0,
+      "score_by": "keyword",
+      "reason": ""
+    }
+  ]
+}
