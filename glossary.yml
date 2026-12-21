@@ -1384,3 +1384,42 @@
   deal: 2026-12-10-hq-fg-korea
   related: [동반매도청구권 (드래그얼롱)]
   memo: ""
+
+- id: second-step-merger
+  term: 2단계 합병
+  en: Second-step Merger
+  category: 딜 구조
+  match: ["2단계 합병"]
+  aliases: ["백엔드 합병", "back-end merger"]
+  short: "공개매수로 과반 주식을 먼저 산 뒤, 응모하지 않은 나머지 주식을 합병으로 한꺼번에 정리하는 방식."
+  more: "미국에서는 공개매수로 충분한 지분을 모으면 주주총회를 따로 열지 않고 합병할 수 있는 경우가 많아, 처음부터 주총을 거치는 합병보다 빨리 끝날 수 있다."
+  example: "Capital One은 Cars.com 주식을 주당 17달러에 공개매수한 뒤 남은 주식을 합병으로 정리한다."
+  deal: 2026-12-21-capital-one-cars-com
+  related: ["공개매수"]
+  memo: ""
+
+- id: deconsolidation
+  term: 연결 제외
+  en: Deconsolidation
+  category: 공시·규제
+  match: ["연결 제외", "연결 대상에서 빠"]
+  aliases: ["연결 대상 제외", "탈연결"]
+  short: "모회사가 지배력을 잃어, 자회사의 매출과 빚을 더 이상 자기 재무제표에 합쳐 적지 않게 되는 것."
+  more: "모회사 재무제표에서 그 회사의 빚이 빠지지만 매출과 이익도 함께 빠진다. 남은 지분에 해당하는 이익만 따로 반영한다."
+  example: "SK인천석유화학은 지분 50%가 Vitol에 넘어가면 SK이노베이션의 연결 대상에서 빠질 전망이다."
+  deal: 2026-12-17-vitol-sk-incheon-petrochem
+  related: []
+  memo: ""
+
+- id: term-loan
+  term: 텀론
+  en: Term Loan
+  category: 자금 조달
+  match: ["텀론"]
+  aliases: ["기간대출"]
+  short: "정해진 금액을 한 번에 빌려 약속한 기간 안에 갚는 대출."
+  more: "필요할 때 꺼내 쓰고 갚기를 반복하는 한도 대출(리볼빙)과 달리 한 번 갚으면 다시 빌릴 수 없다. 인수금융에서는 보통 둘을 함께 쓴다."
+  example: "에어퍼스트 컨티뉴에이션 펀드의 인수금융은 텀론 약 1조 원과 한도대출 3,500억 원으로 짜였다."
+  deal: 2026-11-04-imm-pe-airfirst-continuation-fund
+  related: ["인수금융"]
+  memo: ""

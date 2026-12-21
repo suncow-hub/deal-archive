@@ -1949,10 +1949,10 @@ California Department of Financial Protection and Innovation:
     about: "부산 김해공항을 거점으로 하는 저비용항공사(LCC)."
     business: "국내선·단거리 국제선 여객 운송"
     edge: "김해공항 기반 노선망"
-    owner: "유가증권시장 상장사. 최대주주는 아시아나항공"
+    owner: "유가증권시장 상장사. 최대주주는 대한항공 58.40% (보도 기준)"
     points:
       - "진에어에 흡수합병돼 소멸 예정. 합병비율 진에어 1 : 에어부산 0.2862684 (보도 기준)"
-    as_of: "2026-11-13"
+    as_of: "2026-12-22"
 에어서울:
   type: 기업
   country: 한국
@@ -2987,7 +2987,8 @@ SK이노베이션:
     owner: "유가증권시장 상장사. 최대주주 SK㈜"
     points:
       - "2026-08 상장 자회사 SKIET 흡수합병 결의, 합병기일 2027-01-01"
-    as_of: "2026-11-26"
+      - "2026-12 SK인천석유화학 지분 50%를 Vitol에 매각하기로 결정 (보도 기준)"
+    as_of: "2026-12-22"
 SK아이이테크놀로지:
   type: 기업
   country: 한국
@@ -3103,8 +3104,8 @@ Imperial Brands:
     edge: "여러 나라에 걸친 담배 브랜드 포트폴리오"
     owner: "런던증권거래소 상장사"
     points:
-      - "2026-11 Altria가 인수 제안 검토 공식화 (12-24까지 결정)"
-    as_of: "2026-11-27"
+      - "2026-11 Altria가 인수 제안 검토 공식화. Japan Tobacco와의 4차 제안까지 거절 (12-24까지 결정)"
+    as_of: "2026-12-22"
 Perella Weinberg Partners:
   type: 재무 자문사
   country: 미국
@@ -3473,8 +3474,8 @@ KMCT:
     edge: "국내 최대 국제선 노선망과 대형 화물기 사업"
     owner: "유가증권시장 상장사. 지주사 한진칼이 최대주주"
     points:
-      - "아시아나항공을 흡수합병해 2026-12-17 통합 항공사 출범 예정 (보도 기준)"
-    as_of: "2026-12-03"
+      - "2026-12-17 아시아나항공을 흡수합병해 통합 항공사로 출범 (보도 기준)"
+    as_of: "2026-12-22"
 아시아나항공:
   type: 기업
   country: 한국
@@ -3484,10 +3485,10 @@ KMCT:
     about: "한국 2위 대형 항공사."
     business: "국제·국내 여객 운송, 항공 화물"
     edge: "스타얼라이언스 소속 국제선 노선망"
-    owner: "유가증권시장 상장사. 대한항공이 최대주주"
+    owner: "2026-12-17 대한항공에 흡수합병돼 소멸 (보도 기준)"
     points:
-      - "대한항공에 흡수합병돼 소멸할 예정 (합병비율 1:0.2736432, 보도 기준)"
-    as_of: "2026-12-03"
+      - "합병비율 대한항공 1 : 아시아나 0.2736432 (보도 기준)"
+    as_of: "2026-12-22"
 Merck KGaA:
   type: 기업
   country: 유럽
@@ -4501,7 +4502,8 @@ Melrose Industries:
     owner: "런던증권거래소 상장사"
     points:
       - "2026 Advent·Bain Capital 컨소시엄이 주당 최대 705.4펜스 인수 제안"
-    as_of: "2026-12-10"
+      - "2026-12-18 MTU Aero Engines도 인수 제안 검토를 공식 확인"
+    as_of: "2026-12-22"
 I Squared Capital:
   type: PE·VC
   country: 미국
@@ -5489,3 +5491,246 @@ Raymond James:
     edge: "중견 기업 거래와 북미 광산 분야 자문"
     owner: "뉴욕증권거래소 상장사"
     as_of: "2026-12-17"
+SFR:
+  type: 기업
+  country: 유럽
+  aliases: ["Société française du radiotéléphone"]
+  profile:
+    about: "프랑스의 대형 이동통신·초고속인터넷 회사."
+    business: "이동통신, 초고속인터넷, 기업용 통신"
+    edge: "프랑스 전역의 통신망과 가입자 기반"
+    owner: "Altice France 소유. Bouygues Telecom·Iliad·Orange에 매각 계약 (2026-12)"
+    as_of: "2026-12-22"
+Altice France:
+  type: 기업
+  country: 유럽
+  aliases: ["알티스 프랑스"]
+  profile:
+    about: "SFR을 운영하는 프랑스 통신 그룹."
+    business: "통신 서비스와 관련 자회사 보유"
+    edge: "SFR 브랜드와 통신 인프라 자회사"
+    owner: "Patrick Drahi가 지배하는 비상장사 (보도 기준)"
+    points:
+      - "2026-12 SFR 자산 대부분을 203.5억 유로에 매각 계약"
+    as_of: "2026-12-22"
+Bouygues Telecom:
+  type: 기업
+  country: 유럽
+  aliases: ["부이그텔레콤"]
+  profile:
+    about: "프랑스 통신사. 건설·미디어 그룹 Bouygues의 통신 계열사."
+    business: "이동통신, 초고속인터넷"
+    edge: "가정용 인터넷과 이동통신을 묶은 서비스"
+    owner: "Bouygues 계열"
+    points:
+      - "SFR 공동 인수에서 대금의 약 42%를 부담"
+    as_of: "2026-12-22"
+Iliad:
+  type: 기업
+  country: 유럽
+  aliases: ["iliad Group", "Free-iliad Group", "Free", "일리아드"]
+  profile:
+    about: "'Free' 브랜드를 쓰는 프랑스 통신 그룹."
+    business: "이동통신, 초고속인터넷 (프랑스·이탈리아·폴란드)"
+    edge: "낮은 요금으로 시장에 들어와 점유율을 넓힌 사업 방식"
+    owner: "비상장사. 창업자 Xavier Niel이 최대주주"
+    points:
+      - "SFR 공동 인수에서 대금의 약 31%를 부담"
+    as_of: "2026-12-22"
+Orange:
+  type: 기업
+  country: 유럽
+  aliases: ["오랑주", "France Télécom"]
+  ticker: "EURONEXT:ORA"
+  profile:
+    about: "프랑스 최대 통신사."
+    business: "이동통신, 초고속인터넷, 기업용 통신 (유럽·아프리카)"
+    edge: "프랑스 1위 통신망과 아프리카 사업"
+    owner: "파리 증시 상장사. 프랑스 정부가 주요 주주"
+    points:
+      - "SFR 공동 인수에서 대금의 약 27%를 부담"
+    as_of: "2026-12-22"
+Trane Technologies:
+  type: 기업
+  country: 미국
+  aliases: ["Trane", "트레인 테크놀로지스"]
+  ticker: "NYSE:TT"
+  profile:
+    about: "냉난방 공조 설비를 만드는 글로벌 기업."
+    business: "상업·주거용 공조, 운송용 냉동 장비"
+    edge: "대형 건물 공조 설비와 서비스망"
+    owner: "뉴욕증권거래소 상장사"
+    points:
+      - "2026-12 냉각탑 업체 Baltimore Aircoil을 67.5억 달러에 인수 계약"
+    as_of: "2026-12-22"
+Baltimore Aircoil Company:
+  type: 기업
+  country: 미국
+  aliases: ["Baltimore Aircoil", "BAC"]
+  profile:
+    about: "1938년 세워진 냉각탑·열 제거 설비 업체."
+    business: "냉각탑, 증발식 응축기 등 열 제거 장비"
+    edge: "건물·산업시설·데이터센터의 열을 밖으로 내보내는 기술"
+    owner: "Amsted Industries 소유. Trane Technologies에 매각 계약 (2026-12)"
+    as_of: "2026-12-22"
+Amsted Industries:
+  type: 기업
+  country: 미국
+  aliases: ["Amsted"]
+  profile:
+    about: "직원들이 우리사주 제도로 소유한 미국 산업재 기업."
+    business: "철도·차량 부품, 건설·산업용 부품"
+    edge: "여러 산업 부품 사업을 거느린 구조"
+    owner: "직원 소유 비상장사 (우리사주 제도)"
+    as_of: "2026-12-22"
+DuPont:
+  type: 기업
+  country: 미국
+  aliases: ["듀폰", "DuPont de Nemours"]
+  ticker: "NYSE:DD"
+  profile:
+    about: "미국의 특수소재 기업."
+    business: "의료·수처리·산업용 특수소재"
+    edge: "의료기기 포장에 쓰는 Tyvek 등 소재 브랜드"
+    owner: "뉴욕증권거래소 상장사"
+    points:
+      - "2026-12 의료 포장업체 Nelipak을 16.25억 달러에 인수 계약"
+    as_of: "2026-12-22"
+Nelipak:
+  type: 기업
+  country: 미국
+  aliases: ["Nelipak Healthcare Packaging", "Nelipak Corporation", "넬리팩"]
+  profile:
+    about: "의료기기·의약품용 포장재 업체."
+    business: "의료기기용 성형 트레이, 멸균 포장재"
+    edge: "의료 규격에 맞춘 포장 설계와 생산"
+    owner: "Kohlberg 소유. DuPont에 매각 계약 (2026-12)"
+    as_of: "2026-12-22"
+Kohlberg & Company:
+  type: PE·VC
+  country: 미국
+  aliases: ["Kohlberg", "콜버그"]
+  profile:
+    about: "미국의 중견기업 전문 사모펀드 운용사 (KKR과 다른 회사)."
+    business: "중견기업 바이아웃"
+    edge: "중견기업 인수 뒤 추가 인수로 키우는 투자"
+    owner: "비상장사"
+    as_of: "2026-12-22"
+Capital One:
+  type: 기업
+  country: 미국
+  aliases: ["Capital One Financial", "캐피털원"]
+  ticker: "NYSE:COF"
+  profile:
+    about: "미국의 대형 은행·카드 회사."
+    business: "신용카드, 자동차 대출, 소매·상업은행"
+    edge: "데이터 기반 소비자 대출과 카드 결제망"
+    owner: "뉴욕증권거래소 상장사"
+    points:
+      - "2026-12 자동차 플랫폼 Cars.com을 약 9.93억 달러에 인수 계약"
+    as_of: "2026-12-22"
+Cars.com:
+  type: 기업
+  country: 미국
+  aliases: ["Cars Commerce", "카즈닷컴"]
+  ticker: "NYSE:CARS"
+  profile:
+    about: "미국의 온라인 자동차 매매 정보 플랫폼."
+    business: "차량 매물 정보, 딜러용 소프트웨어"
+    edge: "차를 찾는 소비자와 딜러를 잇는 이용자 기반"
+    owner: "뉴욕증권거래소 상장사. Capital One에 매각 계약 (2026-12)"
+    as_of: "2026-12-22"
+Vitol:
+  type: 기업
+  country: 유럽
+  aliases: ["비톨"]
+  profile:
+    about: "세계 최대급 에너지·원자재 거래회사."
+    business: "원유·석유제품·가스 거래, 정유·발전 투자"
+    edge: "전 세계 원유 조달과 제품 판매망"
+    owner: "임직원이 소유한 비상장사"
+    points:
+      - "2026-12 SK인천석유화학 지분 50% 인수 계약 (보도 기준)"
+    as_of: "2026-12-22"
+SK인천석유화학:
+  type: 기업
+  country: 한국
+  aliases: ["SK Incheon Petrochem", "SK인천석화", "인천석화"]
+  profile:
+    about: "인천에 정유·석유화학 공장을 둔 SK 계열사."
+    business: "원유 정제, 파라자일렌(PX) 등 석유화학 제품 생산"
+    edge: "정유와 석유화학을 함께 하는 수도권 공장"
+    owner: "SK이노베이션 자회사. 지분 50%를 Vitol에 매각 계약 (2026-12, 보도 기준)"
+    as_of: "2026-12-22"
+Giorgio Armani:
+  type: 기업
+  country: 유럽
+  aliases: ["Armani", "아르마니", "Giorgio Armani S.p.A."]
+  profile:
+    about: "이탈리아의 고급 패션 그룹."
+    business: "의류·잡화, 화장품·안경 라이선스, 호텔"
+    edge: "창업자 이름을 건 독립 브랜드"
+    owner: "비상장사. 창업자가 세운 재단과 일가가 지배"
+    points:
+      - "2026-12 지분 15%를 L'Oréal·EssilorLuxottica·일가에 매각하기로 발표"
+    as_of: "2026-12-22"
+Fondazione Giorgio Armani:
+  type: 기업
+  country: 유럽
+  aliases: ["Giorgio Armani Foundation", "아르마니 재단"]
+  profile:
+    about: "Giorgio Armani 그룹의 지배 지분을 가진 재단."
+    business: "그룹 지분 보유와 경영 원칙 유지"
+    edge: "창업자의 유언을 집행하는 최대주주 지위"
+    owner: "창업자가 세운 재단"
+    as_of: "2026-12-22"
+"L'Oréal":
+  type: 기업
+  country: 유럽
+  aliases: ["로레알", "L'Oreal"]
+  ticker: "EURONEXT:OR"
+  profile:
+    about: "세계 최대 화장품 회사."
+    business: "화장품, 헤어케어, 향수"
+    edge: "대중부터 고급까지 갖춘 브랜드와 라이선스 사업"
+    owner: "파리 증시 상장사. 창업자 후손 Bettencourt Meyers 가문이 최대주주"
+    points:
+      - "Armani 화장품 라이선스 사업자로 2026-12 Armani 지분 10% 인수 발표"
+    as_of: "2026-12-22"
+EssilorLuxottica:
+  type: 기업
+  country: 유럽
+  aliases: ["에실로룩소티카"]
+  ticker: "EURONEXT:EL"
+  profile:
+    about: "세계 최대 안경·렌즈 회사."
+    business: "안경테·선글라스·렌즈 제조, 안경 유통"
+    edge: "Ray-Ban 등 브랜드와 전 세계 매장망"
+    owner: "파리 증시 상장사. Del Vecchio 가문 지주사 Delfin이 최대주주"
+    points:
+      - "Armani 안경 라이선스 사업자로 2026-12 Armani 지분 2% 인수 발표"
+    as_of: "2026-12-22"
+MTU Aero Engines:
+  type: 기업
+  country: 유럽
+  aliases: ["MTU", "MTU에어로엔진"]
+  ticker: "XETR:MTX"
+  profile:
+    about: "독일의 항공기 엔진 부품·정비 회사."
+    business: "항공 엔진 부품 개발·생산, 엔진 정비"
+    edge: "대형 엔진 제조사와의 공동 개발, 민간 엔진 정비"
+    owner: "프랑크푸르트 상장사"
+    points:
+      - "2026-12-18 Melrose 인수 제안 검토를 공식 확인"
+    as_of: "2026-12-22"
+Piper Sandler:
+  type: 재무 자문사
+  country: 미국
+  aliases: ["Piper Sandler Companies", "파이퍼샌들러"]
+  ticker: "NYSE:PIPR"
+  profile:
+    about: "미국의 중견 투자은행."
+    business: "인수합병 자문, 주식·채권 발행 주관"
+    edge: "헬스케어·금융 분야 중견기업 거래"
+    owner: "뉴욕증권거래소 상장사"
+    as_of: "2026-12-22"

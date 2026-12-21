@@ -4,6 +4,55 @@
 # - status: 미확인 / 사실로 확인 / 부인 / 소멸
 #   (사실로 확인되면 deal 에 딜 노트 id, 30일간 새 소식이 없으면 소멸)
 # - credibility: 낮음 / 중간  (공신력 높은 출처로 확인되면 소문이 아니라 딜 노트로 간다)
+- id: 2026-12-22-diehl-tk-elevator
+  first_seen: 2026-12-22
+  last_seen: 2026-12-22
+  title: "독일 Diehl 가문, TK Elevator 사업 인수전 참여설"
+  claim: "독일 Diehl 가문이 엘리베이터 회사 TK Elevator 관련 사업의 인수 경쟁에 뛰어들었다는 보도가 나왔다. 대상 범위와 금액은 확인되지 않았다."
+  companies: ["Diehl", "TK Elevator"]
+  sources:
+    - {name: "FT (제목 기준)", url: "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996", credibility: 중간}
+  why_watch: "사실이면 PE가 가진 대형 산업재 회사의 사업 매각에 독일 가족기업이 전략적 인수자로 나서는 사례가 된다."
+  status: 미확인
+  status_note: ""
+  deal: null
+- id: 2026-12-22-tpg-asia-onehealthcare-sale
+  first_seen: 2026-12-22
+  last_seen: 2026-12-22
+  title: "TPG, 말레이시아 병원 매각 대신 상장 선회설…IHH는 인수 포기 보도"
+  claim: "TPG가 말레이시아 병원 사업 Asia OneHealthcare의 매각 대신 상장 쪽으로 기울고 있고, 인수 후보였던 IHH Healthcare는 인수 추진을 접었다는 보도가 나왔다."
+  companies: ["TPG", "Asia OneHealthcare", "IHH Healthcare"]
+  sources:
+    - {name: "WSJ (제목 기준)", url: "https://www.wsj.com/business/deals/ihh-healthcare-drops-pursuit-of-tpgs-malaysian-hospital-assets-e21e559c", credibility: 중간}
+    - {name: "Bloomberg (제목 기준)", url: "https://www.bloomberg.com/news/articles/2026-12-11/tpg-is-said-to-lean-toward-asia-onehealthcare-ipo-as-sale-cools", credibility: 중간}
+  why_watch: "사실이면 동남아 대형 병원 자산의 PE 엑시트가 매각에서 상장으로 바뀌는 흐름을 보여준다."
+  status: 미확인
+  status_note: ""
+  deal: null
+- id: 2026-12-22-sk-ecoplant-sk-tes-sale
+  first_seen: 2026-12-22
+  last_seen: 2026-12-22
+  title: "SK에코플랜트, SK TES 매각 착수설"
+  claim: "SK에코플랜트가 전자폐기물 재활용 자회사 SK TES의 매각 작업에 나섰다는 보도가 나왔다. 회사 발표와 매각 조건은 확인되지 않았다."
+  companies: ["SK에코플랜트", "SK TES"]
+  sources:
+    - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/12/17/2026121780110.html", credibility: 중간}
+  why_watch: "사실이면 SK에코플랜트가 환경 사업을 정리하고 반도체 중심으로 재편하는 작업의 마지막 단계가 된다."
+  status: 미확인
+  status_note: ""
+  deal: null
+- id: 2026-12-22-nvidia-anthropic-chip-financing
+  first_seen: 2026-12-22
+  last_seen: 2026-12-22
+  title: "NVIDIA, Anthropic에 170억 달러 칩 공급 금융거래 임박설"
+  claim: "NVIDIA가 월가 자금을 활용한 구조로 Anthropic에 약 170억 달러어치 칩을 파는 거래에 가까워졌다는 보도가 나왔다. 두 회사의 발표는 확인되지 않았다."
+  companies: ["NVIDIA", "Anthropic"]
+  sources:
+    - {name: "FT (제목 기준)", url: "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e", credibility: 중간}
+  why_watch: "사실이면 AI 칩 구매 자금을 외부 금융으로 조달하는 방식이 더 커지는 사례가 된다."
+  status: 미확인
+  status_note: ""
+  deal: null
 - id: 2026-12-17-hearn-matchroom-sale
   first_seen: 2026-12-17
   last_seen: 2026-12-17
@@ -18,16 +67,16 @@
   deal: null
 - id: 2026-12-16-armani-stake-sale
   first_seen: 2026-12-16
-  last_seen: 2026-12-16
+  last_seen: 2026-12-22
   title: "Armani, 지분 매각 협상 막바지설…기업가치 최대 55억 유로"
   claim: "Giorgio Armani 그룹이 기업가치 최대 55억 유로 수준으로 일부 지분을 매각하는 협상이 막바지라는 보도가 나왔다. 회사 발표는 확인되지 않았다."
   companies: ["Giorgio Armani"]
   sources:
     - {name: "FT (제목 기준)", url: "https://www.ft.com/content/18d3cba8-6c01-4108-9828-909259d719fa", credibility: 중간}
   why_watch: "사실이면 독립 경영을 지켜온 이탈리아 대표 패션 기업의 첫 외부 지분 매각이 된다."
-  status: 미확인
-  status_note: ""
-  deal: null
+  status: 사실로 확인
+  status_note: "2026-12-22 확인. 재단이 12-16 지분 15% 매각을 발표"
+  deal: 2026-12-16-loreal-essilorluxottica-giorgio-armani
 - id: 2026-12-15-astrazeneca-rhythm-acquisition
   first_seen: 2026-12-15
   last_seen: 2026-12-15
@@ -115,7 +164,7 @@
   deal: null
 - id: 2026-12-10-sk-innovation-incheon-petrochem-vitol
   first_seen: 2026-12-10
-  last_seen: 2026-12-15
+  last_seen: 2026-12-22
   title: "SK이노베이션, SK인천석유화학 지분 50% Vitol에 매각 추진설"
   claim: "SK이노베이션이 자회사 SK인천석유화학 지분 절반을 원자재 거래회사 Vitol에 넘겨 공동경영하는 방안을 협의 중이며 연내 계약이 목표라는 보도가 나왔다. 회사는 구체적으로 확정된 바 없다는 입장이다."
   companies: ["SK이노베이션", "SK인천석유화학", "Vitol"]
@@ -125,9 +174,9 @@
     - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080092.html", credibility: 중간}
     - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/12/13/2026121380041.html", credibility: 중간}
   why_watch: "전체 기업가치가 약 4조 원으로 거론돼, 사실이면 SK그룹이 2조 원 안팎을 확보하는 대형 재무구조 개선 거래가 된다."
-  status: 미확인
-  status_note: ""
-  deal: null
+  status: 사실로 확인
+  status_note: "2026-12-22 확인. SK이노베이션 이사회가 12-17 지분 50%를 약 9,185억 원에 매각하기로 승인 (보도 기준)"
+  deal: 2026-12-17-vitol-sk-incheon-petrochem
 - id: 2026-12-10-kdb-life-ibk-pension-insurance-merger
   first_seen: 2026-12-10
   last_seen: 2026-12-10
@@ -402,8 +451,8 @@
     - {name: "머니투데이 (제목 기준)", url: "https://www.mt.co.kr/index.php/industry/2026/11/20/2026112016350353841", credibility: 중간}
     - {name: "아시아경제 (제목 기준, 전환 검토로 보도)", url: "https://view.asiae.co.kr/article/2026112011452073114", credibility: 중간}
   why_watch: "사실이면 SK하이닉스가 일본 낸드 경쟁사 키옥시아의 직접 주주로 올라서는 셈이라 낸드 업계 재편 논의에 영향을 준다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2026-12-22 기준 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-11-19-hybe-keyholder-acquisition
   first_seen: 2026-11-19
@@ -415,8 +464,8 @@
     - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/11/18/2026111880183.html", credibility: 중간}
     - {name: "연합뉴스 (삼성증권 분석 인용, 제목 기준)", url: "https://www.yna.co.kr/view/AKR20261119026700008", credibility: 중간}
   why_watch: "사실이면 한국 엔터 대기업이 일본 아이돌 IP를 인수로 확보하는 크로스보더 사례가 된다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2026-12-22 기준 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-11-19-shinhan-bank-cardif-life-stake
   first_seen: 2026-11-19
@@ -452,8 +501,8 @@
     - {name: "Financial Times (제목 기준)", url: "https://www.ft.com/content/92e1c14a-f836-40b0-8d9e-0ed1c1d2fea9", credibility: 중간}
     - {name: "GuruFocus", url: "https://www.gurufocus.com/news/9204408/chevron-cvx-nears-5-billion-acquisition-of-beacon-offshore-energy", credibility: 낮음}
   why_watch: "사실이면 대형 석유사가 PE 보유 해상 생산 자산을 사들이는 거래로, 올해 Blackstone이 검토하던 매각이 성사되는 셈이다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2026-12-22 기준 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-11-17-brookfield-kkr-eyewa
   first_seen: 2026-11-17
@@ -464,8 +513,8 @@
   sources:
     - {name: "Financial Times (제목 기준)", url: "https://www.ft.com/content/a240f6b7-724c-4ad5-a4b1-2e04897e2fe8", credibility: 중간}
   why_watch: "사실이면 글로벌 대형 PE가 중동 소비재 유통 지분을 두고 맞붙는 사례가 된다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2026-12-22 기준 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-11-14-samsung-modine-acquisition
   first_seen: 2026-11-14
@@ -517,8 +566,8 @@
     - {name: "Bloomberg (Yahoo Finance 영상, 소식통 인용)", url: "https://finance.yahoo.com/video/anthropic-said-guide-ipo-price-142915559.html", credibility: 중간}
     - {name: "WSJ (제목 기준)", url: "https://www.wsj.com/finance/anthropic-plans-to-raise-ipo-price-after-strong-demand-1a6b0af1", credibility: 중간}
   why_watch: "사실이면 공모 규모와 상장 기업가치가 희망가 상단 기준(약 1조 달러)보다 커진다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2026-12-22 기준 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-11-07-monzo-fundraising
   first_seen: 2026-11-07

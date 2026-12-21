@@ -1,9 +1,9 @@
 ---
-제목: "Advent·Bain Capital, 항공부품사 Melrose에 주당 최대 705.4펜스(지분가치 약 87.9억 파운드) 인수 제안…이사회 권고 의향"
+제목: "Advent·Bain Capital, 항공부품사 Melrose에 주당 최대 705.4펜스(지분가치 약 87.9억 파운드) 인수 제안…이사회 권고 의향, 독일 MTU도 경쟁 제안 검토"
 상태: "검토·협상"
 신뢰도: "공시 확정"
 발표일: 2026-12-09
-최종 업데이트: 2026-12-10
+최종 업데이트: 2026-12-22
 지역: ["유럽", "미국"]
 규모 구간: "5조~20조"
 규모(원화): "약 15.1조 원 (제안가 기준)"
@@ -16,10 +16,11 @@
 매도자: []
 재무 자문: ["Goldman Sachs", "Rothschild & Co"]
 법률 자문: ["Simpson Thacher & Bartlett"]
-출처: ["https://www.investments.halifax.co.uk/research-centre/news-centre/article/?id=36406001&type=rns", "https://www.investegate.co.uk/announcement/rns/melrose-industries--mro/possible-offer-for-melrose-industries-plc/9916552", "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a"]
+출처: ["https://www.investments.halifax.co.uk/research-centre/news-centre/article/?id=36406001&type=rns", "https://www.investegate.co.uk/announcement/rns/melrose-industries--mro/possible-offer-for-melrose-industries-plc/9916552", "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a", "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-evaluates-possible-offer-for-melrose-industries/", "https://www.investegate.co.uk/announcement/rns/melrose-industries--mro/statement-re-melrose-industries-plc-/9934701"]
 비교: {지분가치(억원): 151315, 대가 구성: "현금", 인수자 성격: "재무적", 메모: "주당 현금 700펜스+기말배당 최대 5.4펜스. 확정 제안이 아니며 프리미엄은 공시에 없음"}
 일정: 
   - {날짜: "2027-01-06", 내용: "영국 규정상 확정 제안 또는 포기 발표 기한 (런던 시간 오후 5시)"}
+  - {날짜: "2027-01-15", 내용: "MTU Aero Engines의 확정 제안 또는 포기 발표 기한 (런던 시간 오후 5시)"}
 정정: []
 ---
 
@@ -28,6 +29,8 @@
 
 ## 딜 구조
 주당 현금 700펜스에 기말배당 최대 5.4펜스를 더한 조건이다. 여러 차례 앞선 제안 끝에 나온 값으로, 이사회는 같은 조건의 확정 제안이 오면 만장일치로 권고할 뜻을 밝히고 확인 실사를 허용했다. 컨소시엄은 2027년 1월 6일까지 확정 제안이나 포기를 밝혀야 한다. Melrose 측 자문은 [[Goldman Sachs]]·[[Rothschild & Co]], 법률은 [[Simpson Thacher & Bartlett]]이다. 컨소시엄 측 자문사와 자금 조달은 확인되지 않음.
+
+독일 항공엔진 회사 [[MTU Aero Engines]]도 12월 16일 Melrose 이사회에 접촉했고, 전체 지분 인수를 초기 단계에서 검토 중이라고 18일 공식 확인했다. 가격과 조건은 밝히지 않았다.
 
 ## 밸류에이션
 지분가치 약 87.9억 파운드 외에 EV·배수·프리미엄은 확인되지 않음.
@@ -40,6 +43,7 @@ GKN 항공사업을 가진 영국 대형 상장사를 글로벌 PE가 비상장�
 
 ## 진행 이력
 - 2026-12-09: Melrose가 Advent·Bain Capital 컨소시엄의 인수 제안을 공시했다. 확정 제안 기한은 2027년 1월 6일이다.
+- 2026-12-18: MTU Aero Engines가 Melrose 인수 제안을 검토 중이라고 공식 확인했다. 기한은 2027년 1월 15일이며 가격은 제시하지 않았다.
 
 ## 관련 딜·뉴스
 - [Altria, 영국 Imperial Brands 인수 제안 검토 공식 확인…현금 제안 유력, 12월 24일까지 결정](../2026/2026-11-26-altria-imperial-brands.md) — 같은 영국 규정(28일 확정 제안 기한)이 적용되는 진행 중 거래

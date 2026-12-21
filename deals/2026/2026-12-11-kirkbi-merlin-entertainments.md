@@ -44,3 +44,4 @@ KIRKBI의 LEGO Holding이 인수 주체다. 인수 전 지분은 KIRKBI 47.5%, B
 ## 관련 딜·뉴스
 - [Apollo 펀드·CPP Investments, 캐나다 발전사 Capital Power를 주당 85캐나다달러 현금(지분가치 약 140억·EV 약 210억 캐나다달러)에 인수해 비상장화](../2026/2026-12-03-apollo-cpp-investments-capital-power.md) — 같은 매도자 CPP Investments의 비슷한 시기 거래
 - [Accor, 호텔 자산 보유사 Essendi 지분 30.7%를 Blackstone·Colony IM 컨소시엄에 매각 완료…선지급 6.75억 유로+언아웃 최대 3억 유로](../2026/2026-04-01-blackstone-colony-im-essendi.md) — Blackstone이 참여한 레저·호텔 자산 거래
+- [L'Oréal·EssilorLuxottica, Giorgio Armani 지분 15% 인수](../2026/2026-12-16-loreal-essilorluxottica-giorgio-armani.md) — 창업가문 지배 구조가 핵심인 유럽 거래

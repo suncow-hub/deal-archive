@@ -43,3 +43,4 @@ BT가 TalkTalk 관리인으로부터 사업을 사들이는 구조다. 인수 �
 
 ## 관련 딜·뉴스
 - [영국 CMA, nexfibre의 Substantial Group 인수 불허](../2026/2026-02-18-nexfibre-substantial-group.md) — 같은 영국 브로드밴드 시장에서 경쟁 심사 결과가 반대로 나온 거래
+- [Bouygues Telecom·Iliad·Orange, SFR을 기업가치 203.5억 유로에 공동 인수](../2026/2026-12-19-bouygues-iliad-orange-sfr.md) — 유럽 통신사가 경쟁사를 사들이는 거래

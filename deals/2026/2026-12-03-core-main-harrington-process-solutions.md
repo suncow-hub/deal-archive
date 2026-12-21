@@ -43,3 +43,4 @@ Bain Capital의 PE 엑시트이면서, 상장 전략적 인수자가 다른 PE(C
 
 ## 관련 딜·뉴스
 - [Clariant, 미국 특수화학사 Ashland를 주당 74달러 현금(EV 약 47억 달러)에 인수…CD&R이 Clariant에 지분 투자](../2026/2026-11-30-clariant-ashland.md) — CD&R이 전략적 인수자에게 지분 자금을 대 인수를 돕는 같은 구도
+- [DuPont, 의료기기 포장업체 Nelipak을 Kohlberg로부터 현금 16.25억 달러에 인수](../2026/2026-12-21-dupont-nelipak.md) — PE가 전략적 인수자에게 판 비슷한 시기 엑시트

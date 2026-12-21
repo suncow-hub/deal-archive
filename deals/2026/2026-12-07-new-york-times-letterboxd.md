@@ -43,3 +43,4 @@ The Athletic(2022, 5.5억 달러), Wordle, Wirecutter에 이어 뉴스 밖의 �
 
 ## 관련 딜·뉴스
 - [다우키움·CJ 컨소시엄, 중앙일보 신주 인수](../2026/2026-11-04-daou-tech-cj-joongang-ilbo.md) — 같은 시기 언론사 관련 인수
+- [Capital One, Cars.com을 주당 17달러 현금에 인수](../2026/2026-12-21-capital-one-cars-com.md) — 다른 업종 기업의 플랫폼 인수

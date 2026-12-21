@@ -43,3 +43,4 @@ Frontier 인수에 이어 Verizon이 유선 파이버망을 계속 사들이며 
 ## 관련 딜·뉴스
 - 시장 소문으로 먼저 나왔던 건 — 2026-12-01 Verizon, Fidium 약 60억 달러 인수 협상설 (사이트 '소문' 탭)
 - [Quebecor, Telus에 약 310억 캐나다달러 규모 결합 제안](../2026/2026-11-16-quebecor-telus.md) — 같은 시기 북미 통신사 재편
+- [Bouygues Telecom·Iliad·Orange, SFR을 기업가치 203.5억 유로에 공동 인수](../2026/2026-12-19-bouygues-iliad-orange-sfr.md) — 비슷한 시기 유럽 통신 통합
