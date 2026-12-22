@@ -1,0 +1,492 @@
+{
+  "meta": {
+    "run_at": "2026-12-23T02:01:53.377985+09:00",
+    "window_start": "2026-12-21T20:01:53.377985+09:00",
+    "sources": {
+      "환율": "1일 추가 (최신 2026-12-22)",
+      "OpenDART 상세": "1건 성공, 4건 실패",
+      "OpenDART": "8건",
+      "WSJ Markets": "3/61",
+      "WSJ U.S. Business": "7/85",
+      "PR Newswire M&A": "17/20",
+      "한경 증권": "2/50",
+      "인베스트조선": "4/50",
+      "연합뉴스 마켓+": "19/120",
+      "매일경제 증권": "8/50",
+      "조선비즈": "0/100",
+      "FT M&A": "3/25",
+      "CNBC Business": "2/30",
+      "WSJ World News": "9/70",
+      "WSJ Economy": "2/36",
+      "한경 경제": "5/50",
+      "한경 국제": "5/50"
+    },
+    "gemini_tries": 32,
+    "gemini_model": "gemini-3.5-flash, gemini-3.6-flash, gemini-3.7-flash",
+    "gemini": "성공 (74/74건 채점)",
+    "counts": {
+      "deal": 22,
+      "macro": 12,
+      "dropped": 40
+    }
+  },
+  "items": [
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Imperial Brands rejects new £29bn takeover proposal",
+      "link": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+      "published": "2026-12-22T00:55:36+09:00",
+      "keywords": [
+        "takeover"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "290억 파운드 규모 대형 M&A 거절 건."
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "Shell to Sell Stake in Silicon Ranch to Apollo for $1.46 Billion",
+      "link": "https://www.wsj.com/business/energy-oil/shell-to-sell-stake-in-silicon-ranch-to-apollo-for-1-46-billion-4a69f35d?mod=rss_markets_main",
+      "published": "2026-12-22T22:35:00+09:00",
+      "keywords": [
+        "stake"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "Shell의 14.6억 달러 규모 지분 매각 대형 딜임."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Germany’s SAP Sets Sights on $2.3 Billion AI Business-Planning Startup",
+      "link": "https://www.wsj.com/business/deals/germanys-sap-sets-sights-on-2-3-billion-ai-business-planning-startup-5f0e044c?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-22T18:54:00+09:00",
+      "keywords": [
+        "acquire",
+        "deal"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "SAP의 23억 달러 규모 AI 스타트업 인수 추진 보도임."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Chubb to Acquire ASSA Seguros, Grupo ASSA's Insurance Business and the #1 Privately Held Insurer in Central America, for $1.2 Billion",
+      "link": "https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
+      "published": "2026-12-22T23:00:00+09:00",
+      "keywords": [
+        "acquire"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "Chubb의 12억 달러 규모 중남미 보험사 인수임."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
+      "link": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+      "published": "2026-12-22T16:30:00+09:00",
+      "keywords": [
+        "acquire"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "글로벌 IT 공룡 SAP의 인수 협상 건으로 중요도가 높음."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "SAP targets French AI start-up in biggest deal for 8 years",
+      "link": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186?syn-25a6b1a6=1",
+      "published": "2026-12-22T20:26:30+09:00",
+      "keywords": [
+        "acquisition",
+        "deal"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "SAP의 프랑스 AI 스타트업 대형 인수 추진."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "France’s Safran Signs $570 Million Deal for American Engine-Parts Maker TGS",
+      "link": "https://www.wsj.com/business/deals/frances-safran-signs-570-million-deal-for-american-engine-parts-maker-tgs-39662387?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-22T16:27:00+09:00",
+      "keywords": [
+        "acquire",
+        "deal"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "프랑스 Safran의 5.7억 달러 미국 방산 부품사 인수임."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Copenhagen Infrastructure Partners acquires 50% stake in 1.4 GW Scottish offshore wind project from SSE",
+      "link": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973439.html",
+      "published": "2026-12-22T16:24:00+09:00",
+      "keywords": [
+        "acquires",
+        "stake"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "해외 대형 해상풍력 프로젝트 지분 인수 거래임."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "UCK, 병원용 필링 ‘라라필’ 에이치투메디 품는다",
+      "link": "https://www.mk.co.kr/news/stock/12240301",
+      "published": "2026-12-22T14:40:20+09:00",
+      "keywords": [
+        "인수",
+        "지분"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "국내 PEF의 350억원 규모 바이아웃 인수."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "“1686억 들여 글로벌 리워드 앱 품는다”…IBK증권, 엔씨 목표가 34만→25만원",
+      "link": "https://www.mk.co.kr/news/stock/12239919",
+      "published": "2026-12-22T07:30:22+09:00",
+      "keywords": [
+        "인수"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "엔씨소프트의 해외 기업 1,686억 인수 분석."
+    },
+    {
+      "source": "CNBC Business",
+      "kind": "deal",
+      "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+      "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+      "published": "2026-12-23T00:46:19+09:00",
+      "keywords": [
+        "stake"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "미디어기업 지분 33.3% 매각 거래."
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
+      "link": "https://www.wsj.com/business/deals/access-industries-to-buy-brian-robertss-stake-in-versant-media-0e7d7353?mod=rss_markets_main",
+      "published": "2026-12-22T23:29:00+09:00",
+      "keywords": [
+        "to buy",
+        "stake"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국 미디어 기업 지분 인수 거래 보도임."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "THE WENDY'S COMPANY TO ACQUIRE 163 MERITAGE RESTAURANTS",
+      "link": "https://www.prnewswire.com/news-releases/the-wendys-company-to-acquire-163-meritage-restaurants-302973686.html",
+      "published": "2026-12-22T23:15:00+09:00",
+      "keywords": [
+        "acquire"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "Wendy's의 163개 매장 인수 거래 발표임."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "AAR completes acquisition of controlling interest in MRO Holdings",
+      "link": "https://www.prnewswire.com/news-releases/aar-completes-acquisition-of-controlling-interest-in-mro-holdings-302973645.html",
+      "published": "2026-12-22T22:16:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "AAR의 MRO Holdings 경영권 지분 인수 완료 보도임."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Secomea welcomes Eurazeo as new growth partner",
+      "link": "https://www.prnewswire.com/news-releases/secomea-welcomes-eurazeo-as-new-growth-partner-302973622.html",
+      "published": "2026-12-22T21:46:00+09:00",
+      "keywords": [
+        "acquire",
+        "stake"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "Eurazeo의 덴마크 기업 경영권 인수 계약임."
+    },
+    {
+      "source": "한경 증권",
+      "kind": "deal",
+      "title": "데스틴파워, 코스닥 상장 첫날 공모가 대비 183% 급등",
+      "link": "https://www.hankyung.com/article/2026122244496",
+      "published": "2026-12-22T09:08:13+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "코스닥 상장 첫날 주가 동향을 다룬 IPO 관련 뉴스임."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(중앙오션) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900908",
+      "published": "2026-12-22T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "국내 상장사의 지배구조 관련 최대주주 변경 공시임."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Access Industries Affiliate to Buy BRCC's Versant Stake",
+      "link": "https://www.prnewswire.com/news-releases/access-industries-affiliate-to-buy-brccs-versant-stake-302973614.html",
+      "published": "2026-12-22T22:30:00+09:00",
+      "keywords": [
+        "to buy",
+        "stake"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "2번 후보와 동일 거래에 대한 중복 보도임."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "제논, 코스닥 신규 상장…24일 거래 개시",
+      "link": "https://www.yna.co.kr/view/AKR20261222173700008",
+      "published": "2026-12-22T18:48:24+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "코스닥 신규 상장 승인 단신임."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "제이에스링크, 100억원 제3자배정 유상증자",
+      "link": "https://www.yna.co.kr/view/AKR20261222169500008",
+      "published": "2026-12-22T17:40:27+09:00",
+      "keywords": [
+        "유상증자",
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "100억원 규모 제3자배정 유상증자 공시임."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "AK홀딩스 \"자회사 에이케이아이에스 주식 303억원에 추가취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261222156100008",
+      "published": "2026-12-22T16:47:23+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "AK홀딩스의 자회사 지분 추가 취득 건임."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "덕산일렉테라, 코스닥 노크 … 동생도 중복상장 문턱 넘나",
+      "link": "https://www.mk.co.kr/news/stock/12240562",
+      "published": "2026-12-22T17:36:01+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "2차전지 소재 기업의 코스닥 상장 추진."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "저PBR주 리스트 펼쳐 든 PEF…다음 공개매수 대상은",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/21/2026122180152.html",
+      "published": "2026-12-22T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "합병",
+        "경영권",
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "PEF의 저PBR 상장사 공개매수 및 바이아웃 동향임."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "현대차 원가절감 여파…車부품사 투자·매각 꼬일대로 꼬였다",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/21/2026122180127.html",
+      "published": "2026-12-22T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "매각",
+        "경영권"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "자동차 부품사 M&A 시장 난항 및 업계 동향 분석임."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "macro",
+      "title": "종투사 모험자본 인정 범위 확대…창업·벤처 사모펀드 포함",
+      "link": "https://www.yna.co.kr/view/AKR20261222074200002",
+      "published": "2026-12-22T12:00:10+09:00",
+      "keywords": [
+        "사모펀드"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "종투사 모험자본 인정 범위 확대 등 자본시장 규제 변화임."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "macro",
+      "title": "코스닥 1·2부로 쪼갠 '승강제' 하반기 시행 … 선진국지수 편입 시도",
+      "link": "https://www.mk.co.kr/news/stock/12240589",
+      "published": "2026-12-22T17:42:04+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "코스닥 시장 개편 및 승강제 도입 제도 변화."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "美 Fed 소통 방식 대수술 임박…불붙는 점도표 존폐 논쟁",
+      "link": "https://www.hankyung.com/article/202612225432i",
+      "published": "2026-12-22T15:50:10+09:00",
+      "keywords": [
+        "Fed"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "연준 점도표 개편 논의는 금리 전망 핵심 변수."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "macro",
+      "title": "반도체·방산·원전 코스닥 상장 지원…맞춤형 심사 도입",
+      "link": "https://www.yna.co.kr/view/AKR20261222110300008",
+      "published": "2026-12-22T14:42:03+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "한국거래소의 주요 첨단산업 코스닥 상장 심사 완화 규제임."
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "China’s Lock on Critical Minerals Is an Achilles’ Heel for U.S. Policymakers",
+      "link": "https://www.wsj.com/world/asia/chinas-lock-on-critical-minerals-is-an-achilles-heel-for-u-s-policymakers-dfb0d1f8?mod=rss_worldnews",
+      "published": "2026-12-22T12:47:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "중국 핵심 광물 공급망 이슈와 미 규제 영향."
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
+      "link": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?mod=rss_worldnews",
+      "published": "2026-12-22T22:24:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미 국회의 대중 AI 반도체 수출 통제 법안."
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "South Korea Raises Growth, Inflation Forecasts for 2026, 2027",
+      "link": "https://www.wsj.com/economy/south-korea-raises-growth-inflation-forecasts-for-2026-2027-e711cf84?mod=rss_worldnews",
+      "published": "2026-12-22T11:04:00+09:00",
+      "keywords": [
+        "inflation"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "한국 경제 성장률 및 반도체 업황 전망 반영."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "美 반도체 봉쇄에 미·중 무역휴전 흔들…中 반격카드는?",
+      "link": "https://www.hankyung.com/article/202612226420i",
+      "published": "2026-12-22T21:47:19+09:00",
+      "keywords": [
+        "무역"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미중 반도체 갈등 격화로 산업 전반 파급 주목."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "美 의회 만장일치로 반도체 수출통제 강화 의결했지만…고개드는 '현실론' [워싱턴나우+]",
+      "link": "https://www.hankyung.com/article/202612225918i",
+      "published": "2026-12-22T17:05:33+09:00",
+      "keywords": [
+        "수출"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미 반도체 통제 실효성 논란 및 통상 이슈."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "美 은행 유동성 규제 개편 '제동'…국채 수요 위축 우려도",
+      "link": "https://www.hankyung.com/article/202612224581i",
+      "published": "2026-12-22T09:37:41+09:00",
+      "keywords": [
+        "국채"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미 은행 유동성 규제 및 국채 시장 영향 분석."
+    }
+  ]
+}
