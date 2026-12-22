@@ -131,6 +131,7 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 16px 48px; }
   .deals td { border: 0; padding: 2px 0; }
   .deals td.d-date, .deals td.d-size, .deals td.d-meta { display: inline; font-size: 12.5px; }
   .deals td.d-date::after, .deals td.d-size::after { content: " · "; color: var(--ink-3); }
+  .deals td.d-size { white-space: normal; }   /* 긴 금액 설명이 화면 밖으로 나가지 않게 */
   .deals td.d-statuscell { display: inline; }
   .deals tr:hover td { background: none; }
   .axis { grid-template-columns: 1fr; gap: 4px; }
