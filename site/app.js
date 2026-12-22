@@ -26,6 +26,11 @@
   const isOwner = () => { try { return localStorage.getItem(OWNER_KEY) === "1"; } catch { return false; } };
   const setOwner = (on) => { try { on ? localStorage.setItem(OWNER_KEY, "1") : localStorage.removeItem(OWNER_KEY); } catch { /* 저장 불가 */ } };
   const REPO = "https://github.com/suncow-hub/deal-archive";
+  // 메모는 이 공개 사이트가 아니라 주인의 개인 페이지에 쌓인다. 그 페이지 코드는 #/?edit=1&desk=<코드> 로 한 번 받아 이 브라우저에만 둔다.
+  const DESK_KEY = "da_desk";
+  const deskCode = () => { try { return localStorage.getItem(DESK_KEY) || ""; } catch { return ""; } };
+  const setDesk = (code) => { try { if (/^[A-Za-z0-9]+$/.test(code)) localStorage.setItem(DESK_KEY, code); } catch { /* 저장 불가 */ } };
+  const memoLink = (d) => (isOwner() && deskCode() ? `<a class="editbtn" href="https://claude.ai/artifact/${deskCode()}#da-${encodeURIComponent(d.id)}" target="_blank" rel="noopener">메모</a>` : "");
 
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const enc = encodeURIComponent;
@@ -50,7 +55,7 @@
     window.scrollTo(0, 0);
     hideTip();
     $app.onclick = null; $app.oninput = null; $app.onchange = null;
-    if (params.get("edit") === "1") setOwner(true);
+    if (params.get("edit") === "1") { setOwner(true); setDesk(params.get("desk") || ""); }
     if (params.get("edit") === "0") setOwner(false);
     setTimeout(() => countView(parts), 0);   // 화면 제목이 정해진 뒤에 센다
     if (parts[0] === "deal" && parts[1]) return viewDeal(parts.slice(1).join("/"));
@@ -250,7 +255,7 @@
         <div class="deal-sub"><span class="status ${statusCls(d.status)}">${esc(d.status)}</span>
           <span>${esc(d.confidence)}</span><span>발표 ${esc(d.announced)}</span>
           ${d.is_updated ? `<span>업데이트 ${esc(d.updated)}<span class="badge up">업데이트</span></span>` : ""}
-          ${corr.length ? `<a class="badge fix" href="#/deal/${enc(d.id)}" data-jump="corrections">정정 ${corr.length}</a>` : ""}${recheck}</div>
+          ${corr.length ? `<a class="badge fix" href="#/deal/${enc(d.id)}" data-jump="corrections">정정 ${corr.length}</a>` : ""}${recheck}${memoLink(d)}</div>
         <div class="taglist">${tags}</div>
       </header>
       <div class="layout">
@@ -380,6 +385,8 @@
   }
 
   // ---------------------------------------------------------------- 면접 준비
+  const answersBox = (d) => (d.answers ? `<div class="iv-answers">${d.answers}</div>` : "");   // 빌드 때 안전하게 만든 HTML
+
   function viewInterview(params) {
     setNav("interview");
     document.title = "면접 준비 · Deal Archive";
@@ -404,7 +411,7 @@
       $app.innerHTML = head + list.map((d) => `<article class="iv">
         <h2><a href="#/deal/${enc(d.id)}">${esc(d.title)}</a></h2><div class="iv-facts">${facts(d)}</div>
         <p><b>한 줄</b> ${esc(d.summary)}</p>${d.why ? `<p><b>왜 중요한가</b> ${esc(d.why)}</p>` : ""}
-        <div class="iv-points"><b>면접 포인트</b> ${esc(d.points)}</div>
+        <div class="iv-points"><b>면접 포인트</b> ${esc(d.points)}</div>${answersBox(d)}
         ${isOwner() ? `<a class="editbtn" href="${recheckUrl(d)}" target="_blank" rel="noopener">면접 전에 다시 확인</a>` : ""}</article>`).join("");
       $app.querySelectorAll(".iv").forEach(annotate);
       return;
@@ -419,7 +426,7 @@
         <h2>${esc((d.names["인수자"] || []).join("·"))} → ${esc((d.names["대상"] || []).join("·"))}</h2>
         <div class="muted">${esc(d.sectors.join(", "))} · ${esc(d.regions.join(", "))}</div>
         ${open ? `<div class="flash-a"><div class="iv-facts">${facts(d)}</div><p>${esc(d.summary)}</p>${d.structure ? `<p><b>구조</b> ${esc(d.structure)}</p>` : ""}
-          <div class="iv-points"><b>면접 포인트</b> ${esc(d.points)}</div><a href="#/deal/${enc(d.id)}">노트 전체 보기 →</a></div>`
+          <div class="iv-points"><b>면접 포인트</b> ${esc(d.points)}</div>${answersBox(d)}<a href="#/deal/${enc(d.id)}">노트 전체 보기 →</a></div>`
           : `<button class="savebtn" data-f="open">답 보기</button>`}
         <div class="flash-nav"><button class="chip" data-f="prev"${i === 0 ? " disabled" : ""}>← 이전</button><button class="chip" data-f="shuffle">섞기</button>
           <button class="chip" data-f="next"${i >= list.length - 1 ? " disabled" : ""}>다음 →</button></div></div>` : `<div class="empty">연습할 딜이 없습니다.</div>`);

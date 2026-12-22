@@ -1,0 +1,63 @@
+name: answers
+
+# 새벽 Claude 단계가 새 딜 노트를 올리면 '면접 포인트'의 답을 Gemini로 써서 붙인다 (Claude 사용량 0).
+# Gemini 서버가 붐벼 실패한 날을 위해 아침에 한 번 더 돈다. 답이 이미 있는 노트는 다시 부르지 않는다.
+# 로봇(GITHUB_TOKEN)이 올린 변경은 build-site 를 깨우지 못하므로 여기서 사이트도 직접 다시 만든다.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "deals/**"
+  schedule:
+    - cron: "17 21 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "시험할 딜 노트 경로 (빈칸으로 구분). 답만 로그에 출력하고 저장하지 않음"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: answers
+  cancel-in-progress: false
+
+jobs:
+  answers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0   # 새로 생긴 노트를 가려내려면 이력이 필요
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Dry run
+        if: inputs.dry_run != ''
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NOTES: ${{ inputs.dry_run }}
+        run: |
+          set -f
+          python scripts/answers.py --dry-run $NOTES
+      - name: Write answers
+        if: inputs.dry_run == ''
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/answers.py
+      - name: Commit
+        if: inputs.dry_run == ''
+        run: |
+          if git diff --quiet -- deals; then echo "변경 없음"; exit 0; fi
+          python scripts/validate.py
+          python scripts/build_site.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deals docs
+          git commit -m "answers: $(TZ=Asia/Seoul date +%F)"
+          git pull --rebase -q origin main || { python scripts/build_site.py && git add docs && GIT_EDITOR=true git rebase --continue; }
+          git push

@@ -5,9 +5,9 @@ import sys
 
 import yaml
 
-from lib import (ACQUIRER_KIND, COMPARE_NUM_FIELDS, COMPARE_TEXT_FIELDS, CONSIDERATION, GLOSSARY_CATEGORIES, NAME_FIELDS, REQUIRED_FIELDS, ROOT, RUMOR_CRED, RUMOR_STATUSES, SECTIONS,
+from lib import (ACQUIRER_KIND, ANSWERS, ANSWER_LINE, COMPARE_NUM_FIELDS, COMPARE_TEXT_FIELDS, CONSIDERATION, GLOSSARY_CATEGORIES, NAME_FIELDS, REQUIRED_FIELDS, ROOT, RUMOR_CRED, RUMOR_STATUSES, SECTIONS,
                  body_names, briefing_files, deal_files, load_deal, load_entities, load_glossary, load_rumors,
-                 load_settings, load_tags, settings_errors, split_front)
+                 load_settings, load_tags, settings_errors, section, split_front)
 
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ENTITY_TYPES = {"기업", "PE·VC", "재무 자문사", "법률 자문사", "정부·기관"}
@@ -68,7 +68,12 @@ def main() -> int:
             if n not in entities:
                 errors.append(f"{rel}: 이름 '{n}' 이(가) entities.yml에 없음 (대표 이름으로 쓰거나 등록)")
         heads = re.findall(r"^## (.+?)\s*$", body, re.M)
-        if heads != SECTIONS:
+        want = list(SECTIONS)
+        if ANSWERS in heads:
+            want.insert(want.index("면접 포인트") + 1, ANSWERS)
+            if not ANSWER_LINE.search(section(body, ANSWERS)):
+                errors.append(f"{rel}: {ANSWERS} 은 '- **질문** 답' 줄로 쓴다")
+        if heads != want:
             errors.append(f"{rel}: 섹션 구성이 템플릿과 다름 → {heads}")
         hist = body.split("## 진행 이력", 1)[-1].split("## ", 1)[0]
         if not re.search(r"^- \d{4}-\d{2}-\d{2}: \S", hist, re.M):

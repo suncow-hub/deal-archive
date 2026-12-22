@@ -14,8 +14,8 @@ from datetime import datetime, timedelta, timezone
 
 import markdown
 
-from lib import (FX_CODES, INDEX_CATALOG, fx_summary, load_settings, tracked_codes, NAME_FIELDS, ROOT, alias_map, briefing_files, deal_files, load_deal, load_entities,
-                 load_glossary, load_rumors, load_tags, split_front)
+from lib import (ANSWERS, FX_CODES, INDEX_CATALOG, fx_summary, load_settings, tracked_codes, NAME_FIELDS, ROOT, alias_map, briefing_files, deal_files, load_deal, load_entities,
+                 load_glossary, load_rumors, load_tags, section, split_front)
 
 KST = timezone(timedelta(hours=9))
 OUT = ROOT / "docs"
@@ -82,6 +82,7 @@ def main() -> None:
             "corrections": [{k: str(v) for k, v in c.items()} for c in (m.get("정정") or [])],
             "why": sect("왜 중요한가"),
             "points": sect("면접 포인트"),
+            "answers": render(section(body, ANSWERS), aliases),
             "structure": sect("딜 구조"),
             "html": render(body, aliases),
         })

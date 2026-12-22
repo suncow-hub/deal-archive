@@ -15,6 +15,14 @@ LIST_FIELDS = ["지역", "유형", "업종", "테마", "출처"] + NAME_FIELDS
 REQUIRED_FIELDS = ["제목", "상태", "신뢰도", "발표일", "최종 업데이트", "지역", "규모 구간",
                    "규모(원화)", "규모(원 통화)", "유형", "업종", "테마"] + NAME_FIELDS + ["출처"]
 SECTIONS = ["한 줄 요약", "딜 구조", "밸류에이션", "왜 중요한가", "면접 포인트", "진행 이력", "관련 딜·뉴스"]
+ANSWERS = "면접 답"      # 있어도 되고 없어도 되는 섹션. 있으면 면접 포인트 바로 뒤에 온다
+ANSWER_LINE = re.compile(r"^- \*\*(.+?)\*\* (\S.*)$", re.M)
+
+
+def section(body: str, name: str) -> str:
+    """본문에서 한 섹션의 글만 꺼낸다. 없으면 빈 글자."""
+    m = re.search(rf"^## {re.escape(name)}\s*$\n(.*?)(?=^## |\Z)", body, re.S | re.M)
+    return m.group(1).strip() if m else ""
 
 
 def split_front(text: str) -> tuple[dict, str]:
