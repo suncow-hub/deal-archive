@@ -24,6 +24,7 @@ from lib import ANSWERS, ROOT, load_glossary, section
 START = "918ff7c52c6860e8456ae27a358834095eba241c"           # 이 커밋 뒤에 추가된 딜 노트만 대상
 MAX_DEALS = 10                 # 한 번에 처리할 딜 수 (하루 딜 상한과 같음)
 MAX_CALLS = 30                 # 한 번 실행에서 Gemini 호출 상한 (재시도 포함)
+TIME_LIMIT = 20 * 60           # 전체 시간 상한 (초). 작업 제한(40분) 전에 스스로 멈춰, 그때까지 쓴 답은 올라가게 한다
 MAX_ANSWER = 320               # 답 하나의 최대 글자 수
 WAITS = (60, 120, 240)         # 서버가 붐빌 때 쉬는 시간 (초)
 CREDIT = "*노트 내용만 보고 Gemini가 쓴 답. 틀릴 수 있음*"
@@ -110,16 +111,17 @@ def targets() -> list[Path]:
 class Gemini:
     def __init__(self) -> None:
         from google import genai
-        self.client = genai.Client(api_key=os.environ["GEMINI_API_KEY"], http_options={"timeout": 180_000})
+        self.client = genai.Client(api_key=os.environ["GEMINI_API_KEY"], http_options={"timeout": 90_000})
         m = pick_model(self.client)
         self.models = [m] if isinstance(m, str) else m[:4]
         self.calls, self.waits = 0, list(WAITS)
+        self.end = time.monotonic() + TIME_LIMIT
 
     def ask(self, prompt: str):
-        """JSON 응답. 호출 상한이나 대기 시간을 다 쓰면 None."""
+        """JSON 응답. 호출·시간 상한이나 대기 횟수를 다 쓰면 None."""
         while True:
             for model in list(self.models):
-                if self.calls >= MAX_CALLS:
+                if self.calls >= MAX_CALLS or time.monotonic() > self.end:
                     return None
                 self.calls += 1
                 try:
@@ -182,7 +184,11 @@ def main() -> int:
     done = 0
     for p in paths:
         note = p.read_text(encoding="utf-8")
-        pairs = answer(note, gem.ask, known)
+        try:
+            pairs = answer(note, gem.ask, known)
+        except Exception as e:  # noqa: BLE001  (한 노트의 문제로 나머지까지 멈추지 않게)
+            log(f"[답] {p.stem}: 건너뜀 ({type(e).__name__})")
+            continue
         if pairs is None:
             log("[답] Gemini가 응답하지 않아 멈춤. 남은 딜은 다음 실행 때 다시 시도")
             break
