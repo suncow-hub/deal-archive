@@ -47,3 +47,4 @@
 - [ICEYE, 이탈리아 로켓 제조사 Avio에 주당 41유로 현금 공개매수 제안…지분가치 약 20.5억 유로, 상장폐지 목표](../2026/2026-11-17-iceye-avio.md) — 유럽 방산 상장사를 공개매수로 상장폐지하려는 같은 시기 거래
 - 시장 소문으로 먼저 나왔던 건: 2026-12-03 'Safran, 야간투시 장비업체 Theon 인수 협상설'이 같은 날 회사 발표로 확인됐다
 - [Advent·Bain Capital, 항공부품사 Melrose에 주당 최대 705.4펜스 인수 제안](../2026/2026-12-09-advent-bain-melrose.md) — 같은 시기 유럽 항공·방산 인수
+- [Safran, Triumph Group의 항공 기어 부품사 Triumph Geared Solutions를 기업가치 5.7억 달러에 인수](../2026/2026-12-22-safran-triumph-geared-solutions.md) — 같은 달 Safran의 미국 항공 기어 부품사 인수(EBITDA 약 11배)

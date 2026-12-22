@@ -1423,3 +1423,42 @@
   deal: 2026-11-04-imm-pe-airfirst-continuation-fund
   related: ["인수금융"]
   memo: ""
+
+- id: dual-class-shares
+  term: 차등의결권
+  en: Dual-Class Shares
+  category: 딜 구조
+  match: ["차등의결권"]
+  aliases: ["복수의결권", "dual-class"]
+  short: "주식 종류에 따라 한 주가 갖는 투표권 수를 다르게 정한 제도. 적은 지분으로도 회사를 지배할 수 있다."
+  more: "창업자나 지배 가문이 투표권이 많은 주식을 갖고 일반 주주는 투표권이 적거나 없는 주식을 갖는 식이다. 이런 주식을 사고팔 때는 회사 지분보다 지배력의 값이 가격에 크게 반영된다."
+  example: "Access Industries는 Versant Media의 클래스B 주식만 사서 의결권 3분의 1을 확보한다."
+  deal: 2026-12-22-access-industries-versant-media
+  related: []
+  memo: ""
+
+- id: contract-for-difference
+  term: 차액계약 (CfD)
+  en: Contract for Difference
+  category: 공시·규제
+  match: ["차액계약"]
+  aliases: ["CfD"]
+  short: "발전사가 전기를 팔 가격을 정부와 미리 정해 두고, 시장 가격과의 차이를 서로 주고받는 계약. 발전소 수입이 안정된다."
+  more: "시장 가격이 약속한 가격보다 낮으면 정부가 차액을 채워 주고, 높으면 발전사가 차액을 돌려준다. 영국은 해상풍력 같은 재생에너지 사업을 입찰로 뽑아 이 계약을 준다. 수입이 예측 가능해져 투자자를 모으기 쉬워진다."
+  example: "SSE의 Berwick Bank B는 영국 7차 입찰에서 차액계약을 따낸 뒤 지분 50%를 CIP에 팔았다."
+  deal: 2026-12-22-cip-sse-berwick-bank-b
+  related: []
+  memo: ""
+
+- id: bolt-on
+  term: 볼트온 인수
+  en: Bolt-on Acquisition
+  category: 참여자·전략
+  match: ["볼트온"]
+  aliases: ["bolt-on", "애드온"]
+  short: "이미 가진 사업에 비슷하거나 이어지는 작은 회사를 사서 붙이는 인수."
+  more: "새 분야에 크게 들어가는 인수와 달리 기존 사업의 지역·제품을 넓히는 목적이라 통합이 쉽고 위험이 작다고 본다. 사모펀드가 인수한 회사의 덩치를 키울 때도 자주 쓴다."
+  example: "Chubb의 ASSA Seguros 인수는 중미 보험시장을 넓히는 볼트온 성격이다."
+  deal: 2026-12-22-chubb-assa-seguros
+  related: ["PE (사모펀드)"]
+  memo: ""

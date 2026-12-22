@@ -5734,3 +5734,249 @@ Piper Sandler:
     edge: "헬스케어·금융 분야 중견기업 거래"
     owner: "뉴욕증권거래소 상장사"
     as_of: "2026-12-22"
+SAP:
+  type: 기업
+  country: 유럽
+  aliases: [SAP SE, 에스에이피]
+  ticker: "XETR:SAP"
+  profile:
+    about: "독일의 기업용 소프트웨어 회사."
+    business: "전사적자원관리(ERP), 재무·인사·공급망 관리 클라우드 소프트웨어"
+    edge: "대기업 ERP 시장의 넓은 고객 기반"
+    owner: "프랑크푸르트·뉴욕 상장사"
+    points:
+      - "2026-12 프랑스 AI 기업계획 플랫폼 Pigment 인수 배타적 협상 발표"
+    as_of: "2026-12-23"
+Pigment:
+  type: 기업
+  country: 유럽
+  aliases: [피그먼트]
+  profile:
+    about: "파리에 본사를 둔 AI 기반 기업계획(예산·재무계획) 소프트웨어 회사. 2019년 설립."
+    business: "기업의 예산·매출 계획과 시나리오 분석을 돕는 클라우드 플랫폼"
+    edge: "AI를 활용한 자동 계획 기능"
+    owner: "비상장. 벤처캐피털 투자를 받은 신생 기업"
+    points:
+      - "2026-12 SAP와 인수 배타적 협상, 2027년 상반기 종결 목표"
+    as_of: "2026-12-23"
+Chubb:
+  type: 기업
+  country: 미국
+  aliases: [Chubb Limited, 처브]
+  ticker: "NYSE:CB"
+  profile:
+    about: "54개국에서 영업하는 글로벌 손해보험사."
+    business: "기업·개인 손해보험, 재보험, 생명보험"
+    edge: "기업 보험과 신흥시장 네트워크"
+    owner: "뉴욕증권거래소 상장사"
+    points:
+      - "2026-12 중미 보험사 ASSA Seguros를 약 12억 달러 현금에 인수 계약"
+    as_of: "2026-12-23"
+ASSA Seguros:
+  type: 기업
+  country: 기타
+  aliases: [ASSA Compañía Tenedora, ASSA]
+  profile:
+    about: "파나마시티에 본사를 둔 중미 최대 민영 보험사. 1937년 설립."
+    business: "파나마·코스타리카·니카라과 등 중미 6개국 보험"
+    edge: "파나마 1위, 중미 점유율 약 11.8%"
+    owner: "Grupo ASSA 보유. 2026-12 Chubb에 매각 계약"
+    as_of: "2026-12-23"
+Grupo ASSA:
+  type: 기업
+  country: 기타
+  aliases: []
+  profile:
+    about: "파나마의 금융 지주회사."
+    business: "보험사업(ASSA Seguros)과 기타 투자"
+    edge: "중미 보험 1위 사업자를 키운 지주회사"
+    points:
+      - "2026-12 보험사업을 Chubb에 매각하고 기타 투자는 유지"
+    as_of: "2026-12-23"
+Shell:
+  type: 기업
+  country: 유럽
+  aliases: [Shell plc, 쉘, 셸]
+  ticker: "LSE:SHEL"
+  profile:
+    about: "영국에 본사를 둔 글로벌 석유·가스 기업."
+    business: "원유·가스 생산, LNG, 정유·화학, 연료 판매"
+    edge: "세계 최대급 LNG 사업"
+    owner: "런던·뉴욕 상장사"
+    points:
+      - "2026-12 미국 태양광 개발사 Silicon Ranch 지분 전량을 Apollo 펀드에 14.6억 달러에 매각 계약"
+    as_of: "2026-12-23"
+Silicon Ranch:
+  type: 기업
+  country: 미국
+  aliases: [Silicon Ranch Corporation]
+  profile:
+    about: "미국의 태양광 발전소 개발·운영 회사. 2011년 설립."
+    business: "태양광 발전소 개발·소유·운영"
+    edge: "운영 설비 4.5GW, 추가 4GW 계약·건설 중"
+    owner: "비상장. Shell이 2018년부터 소수주주였으나 2026-12 Apollo 펀드에 매각 계약"
+    as_of: "2026-12-23"
+Triumph Geared Solutions:
+  type: 기업
+  country: 미국
+  aliases: [TGS]
+  profile:
+    about: "미국의 항공기 기어·변속 장치 부품 회사."
+    business: "항공기 엔진·기체용 기어박스와 동력 전달 부품, 주로 방산"
+    edge: "유타·미시간 2개 공장, 직원 약 400명"
+    owner: "Triumph Group 자회사. 2026-12 Safran에 매각 계약"
+    as_of: "2026-12-23"
+Triumph Group:
+  type: 기업
+  country: 미국
+  aliases: ["Triumph Group, Inc."]
+  profile:
+    about: "미국의 항공기 부품·정비 기업."
+    business: "항공기 구조물, 동력 전달 부품, 정비 서비스"
+    edge: "민항·방산 항공기 부품 공급 실적"
+    owner: "Warburg Pincus·Berkshire Partners 보유 비상장사"
+    points:
+      - "2026-12 Triumph Geared Solutions를 Safran에 매각 계약"
+    as_of: "2026-12-23"
+Warburg Pincus:
+  type: PE·VC
+  country: 미국
+  aliases: [워버그핀커스]
+  profile:
+    about: "미국 뉴욕의 사모투자 운용사."
+    business: "성장 투자와 바이아웃"
+    edge: "글로벌 성장 단계 기업 투자 경험"
+    owner: "비상장 파트너십"
+    as_of: "2026-12-23"
+Berkshire Partners:
+  type: PE·VC
+  country: 미국
+  aliases: []
+  profile:
+    about: "미국 보스턴의 사모투자 운용사."
+    business: "중견기업 바이아웃"
+    edge: "미국 중견기업 장기 투자"
+    owner: "비상장 파트너십"
+    as_of: "2026-12-23"
+Access Industries:
+  type: PE·VC
+  country: 미국
+  aliases: [AI Media Investments, 액세스 인더스트리즈]
+  profile:
+    about: "Len Blavatnik이 세운 미국의 민간 투자 그룹."
+    business: "미디어·음악, 기술, 부동산 등에 대한 장기 투자"
+    edge: "Warner Music Group 등 미디어 자산 보유"
+    owner: "Len Blavatnik 보유 비상장사"
+    points:
+      - "2026-12 Versant Media 클래스B 주식 전량 인수 계약(의결권 33⅓%)"
+    as_of: "2026-12-23"
+BRCC:
+  type: 기업
+  country: 미국
+  aliases: [BRCC LLC]
+  profile:
+    about: "Comcast 공동 CEO Brian Roberts가 지배하는 투자 법인."
+    business: "지분 보유"
+    edge: "Versant Media 클래스B 주식 보유(2026-12 매각 계약)"
+    owner: "Brian Roberts 지배"
+    as_of: "2026-12-23"
+Versant Media:
+  type: 기업
+  country: 미국
+  aliases: [Versant, Versant Media Group, 버산트]
+  ticker: "NASDAQ:VSNT"
+  profile:
+    about: "Comcast에서 분할돼 나스닥에 상장한 케이블 방송 회사."
+    business: "케이블 TV 채널 등 미디어 사업"
+    edge: "Comcast 케이블 네트워크 자산을 물려받은 독립 상장사"
+    owner: "나스닥 상장사. 클래스B 주식(의결권 33⅓%)은 2026-12 BRCC에서 Access Industries로 매각 계약"
+    as_of: "2026-12-23"
+Comcast:
+  type: 기업
+  country: 미국
+  aliases: [Comcast Corporation, 컴캐스트]
+  ticker: "NASDAQ:CMCSA"
+  profile:
+    about: "미국의 케이블·통신·미디어 기업."
+    business: "초고속인터넷·케이블 TV, NBCUniversal 미디어·테마파크"
+    edge: "미국 최대급 케이블·초고속인터넷 가입자 기반"
+    owner: "나스닥 상장사. Roberts 가문이 차등의결권 주식 보유"
+    as_of: "2026-12-23"
+Copenhagen Infrastructure Partners:
+  type: PE·VC
+  country: 유럽
+  aliases: [CIP, 코펜하겐 인프라스트럭처 파트너스]
+  profile:
+    about: "덴마크의 재생에너지 인프라 전문 운용사."
+    business: "해상풍력 등 재생에너지 프로젝트 개발·투자"
+    edge: "해상풍력 개발 단계 투자 경험"
+    owner: "비상장 운용사"
+    points:
+      - "2026-12 SSE의 Berwick Bank B 해상풍력 지분 50% 인수 계약"
+    as_of: "2026-12-23"
+SSE:
+  type: 기업
+  country: 유럽
+  aliases: [SSE plc, SSE Renewables]
+  ticker: "LSE:SSE"
+  profile:
+    about: "영국 스코틀랜드에 본사를 둔 전력·재생에너지 기업."
+    business: "풍력 등 발전, 송배전망"
+    edge: "영국 해상풍력 개발 경험"
+    owner: "런던 상장사"
+    points:
+      - "2026-12 Berwick Bank B 지분 50%를 CIP에 매각 계약"
+    as_of: "2026-12-23"
+Berwick Bank B:
+  type: 기업
+  country: 유럽
+  aliases: [Berwick Bank]
+  profile:
+    about: "스코틀랜드 동부 앞바다의 1.4GW 해상풍력 프로젝트 (4.3GW Berwick Bank 단지의 일부)."
+    business: "해상풍력 발전 (개발 단계)"
+    edge: "영국 7차 차액계약(CfD) 입찰 낙찰"
+    owner: "SSE 보유. 2026-12 지분 50% CIP에 매각 계약"
+    as_of: "2026-12-23"
+CMS:
+  type: 법률 자문사
+  country: 유럽
+  aliases: [CMS Cameron McKenna Nabarro Olswang]
+  profile:
+    about: "유럽계 국제 로펌."
+    business: "기업 인수합병·에너지·인프라 법률 자문"
+    edge: "유럽 에너지·인프라 거래 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-23"
+엔씨소프트:
+  type: 기업
+  country: 한국
+  aliases: [NC, 엔씨, NCSOFT, NCSoft]
+  krx: "036570"
+  profile:
+    about: "'리니지' 시리즈로 알려진 국내 게임 회사."
+    business: "PC·모바일 온라인 게임 개발·서비스"
+    edge: "대형 다중접속 역할수행게임(MMORPG) 개발력"
+    owner: "코스피 상장사. 창업자 김택진 대표가 최대주주"
+    points:
+      - "2026-12 이탈리아 모바일 리워드 플랫폼 Scrambly 지분 70% 인수 결정 (보도 기준)"
+    as_of: "2026-12-23"
+Veroplay:
+  type: 기업
+  country: 유럽
+  aliases: [Veroplay Limited]
+  profile:
+    about: "엔씨소프트가 2026년 3월 세운 키프로스 소재 자회사 관리 법인."
+    business: "해외 자회사 지분 보유·관리"
+    edge: "엔씨소프트 해외 인수의 중간 지주회사"
+    owner: "엔씨소프트 100% (2027-01 유상증자 후, 보도 기준)"
+    as_of: "2026-12-23"
+Scrambly:
+  type: 기업
+  country: 유럽
+  aliases: [SCRAMBLY S.R.L., 스크램블리]
+  profile:
+    about: "이탈리아 밀라노의 모바일 게임·걷기 보상(리워드) 앱 회사. 2022년 설립."
+    business: "앱 이용에 보상을 주는 모바일 캐주얼 플랫폼, 북미 중심"
+    edge: "북미 이용자 기반의 리워드 앱"
+    owner: "비상장. 2026-12 엔씨소프트(Veroplay)가 지분 70% 인수 결정 (보도 기준)"
+    as_of: "2026-12-23"
