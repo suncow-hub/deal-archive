@@ -51,3 +51,4 @@ Shell 미국 신에너지 자회사가 보유한 지분 전량을 Apollo 펀드�
 - [Apollo 펀드·CPP Investments, 캐나다 발전사 Capital Power를 주당 85캐나다달러 현금(지분가치 약 140억·EV 약 210억 캐나다달러)에 인수해 비상장화](../2026/2026-12-03-apollo-cpp-investments-capital-power.md) — Apollo 펀드의 같은 달 발전 자산 인수
 - [Copenhagen Infrastructure Partners, SSE의 1.4GW 스코틀랜드 해상풍력 Berwick Bank B 지분 50% 인수](../2026/2026-12-22-cip-sse-berwick-bank-b.md) — 같은 날 에너지 기업이 재생에너지 지분을 인프라 펀드에 판 거래
 - [EQT, 미국 동부 배터리 에너지저장장치(ESS) 개발사 Flatiron Energy를 Hull Street Energy로부터 인수](../2026/2026-11-17-eqt-flatiron-energy.md) — 인프라 PE의 미국 재생·저장 설비 개발사 인수
+- [ArcLight 운용 차량·노스캐롤라이나 투자청, Brookfield의 펜실베이니아 수력발전 포트폴리오(714MW) 지분 65% 인수 완료…기업가치 약 34억 달러](../2026/2026-12-22-arclight-ncia-brookfield-pennsylvania-hydro.md) — 같은 날 재생에너지 발전 지분을 기관 자금에 판 거래

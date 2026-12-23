@@ -5980,3 +5980,122 @@ Scrambly:
     edge: "북미 이용자 기반의 리워드 앱"
     owner: "비상장. 2026-12 엔씨소프트(Veroplay)가 지분 70% 인수 결정 (보도 기준)"
     as_of: "2026-12-23"
+포스코인터내셔널:
+  type: 기업
+  country: 한국
+  aliases: [POSCO International, 포스코인터]
+  krx: "047050"
+  profile:
+    about: "포스코그룹의 종합상사 겸 에너지 회사."
+    business: "철강·원자재 무역, 미얀마 등 해외 가스전 개발·생산, LNG 사업"
+    edge: "미얀마 가스전 운영 경험과 그룹 철강 무역망"
+    owner: "코스피 상장사. 포스코홀딩스가 최대주주"
+    points:
+      - "2026-12 인도네시아 안다만 해상 가스전 개발 지분 인수 결정 (보도 기준)"
+    as_of: "2026-12-24"
+Harbour Energy:
+  type: 기업
+  country: 유럽
+  aliases: [Harbour, 하버에너지]
+  ticker: "LSE:HBR"
+  profile:
+    about: "영국 런던증권거래소에 상장된 독립계 석유·가스 생산 회사."
+    business: "북해·동남아 등지의 석유·가스 탐사·생산"
+    edge: "북해 생산 자산 기반의 대형 독립계 생산자"
+    owner: "런던증권거래소 상장사"
+    points:
+      - "2026-05 인도네시아 Natuna Sea Block A·Tuna 지분을 매각했다 (보도 기준)"
+    as_of: "2026-12-24"
+Mubadala Energy:
+  type: 기업
+  country: 중동
+  aliases: [무바달라 에너지]
+  profile:
+    about: "아부다비 국부펀드 Mubadala 계열의 국제 석유·가스 회사."
+    business: "동남아·중동 등지의 가스 탐사·개발·생산"
+    edge: "인도네시아 안다만 해역 광구 운영 경험"
+    owner: "아부다비 국부펀드 Mubadala Investment Company 소유"
+    as_of: "2026-12-24"
+South Andaman 광구:
+  type: 기업
+  country: 동남아
+  aliases: [South Andaman PSC, 안다만 가스전, 사우스 안다만]
+  profile:
+    about: "인도네시아 북수마트라 앞바다 안다만 해역의 해상 가스 광구(생산물분배계약 구역)."
+    business: "심해 가스전(Tangkulo 등) 개발"
+    edge: "Mubadala Energy가 운영하며 2026-12 Tangkulo 가스전 최종투자결정"
+    owner: "운영사 Mubadala Energy 등 공동 보유. 포스코인터내셔널이 2026-12 지분 인수 결정 (보도 기준)"
+    as_of: "2026-12-24"
+ArcLight Capital Partners:
+  type: PE·VC
+  country: 미국
+  aliases: [ArcLight, 아크라이트]
+  profile:
+    about: "미국 보스턴에 본사를 둔 에너지·전력 인프라 전문 투자회사."
+    business: "발전소·송전 등 전력 인프라 자산 투자·운영"
+    edge: "북미 전력 인프라 투자 경험"
+    owner: "비상장 운용사"
+    as_of: "2026-12-24"
+North Carolina Investment Authority:
+  type: 정부·기관
+  country: 미국
+  aliases: [NCIA, 노스캐롤라이나 투자청]
+  profile:
+    about: "미국 노스캐롤라이나주의 공적 자금(연기금 등)을 운용하는 주 정부 투자기관."
+    business: "주 정부 자금의 자산 운용"
+    edge: "장기 투자 자금"
+    owner: "노스캐롤라이나 주 정부 기관"
+    as_of: "2026-12-24"
+Brookfield Renewable:
+  type: 기업
+  country: 기타
+  aliases: [Brookfield Renewable Partners, 브룩필드 리뉴어블]
+  ticker: "NYSE:BEP"
+  profile:
+    about: "Brookfield 그룹의 상장 재생에너지 발전 회사."
+    business: "수력·풍력·태양광 발전 자산 보유·운영"
+    edge: "대규모 수력발전 포트폴리오"
+    owner: "상장사. Brookfield 그룹이 대주주"
+    as_of: "2026-12-24"
+Brookfield 펜실베이니아 수력발전 포트폴리오:
+  type: 기업
+  country: 미국
+  aliases: [Safe Harbor·Holtwood·Wallenpaupack]
+  profile:
+    about: "미국 펜실베이니아주 수력발전소 3곳(Safe Harbor·Holtwood·Wallenpaupack, 합계 714MW) 묶음."
+    business: "수력 발전, 미국 PJM 전력시장"
+    edge: "670MW에 대형 클라우드 기업과의 20년 전력구매계약"
+    owner: "2026-12부터 ArcLight 운용 차량(노스캐롤라이나 투자청) 65%, 기관투자자 25%, Brookfield Renewable 10%"
+    as_of: "2026-12-24"
+Greenhill:
+  type: 재무 자문사
+  country: 미국
+  aliases: [Greenhill & Co., 그린힐]
+  profile:
+    about: "미국 인수합병 자문 전문 투자은행(부티크)."
+    business: "인수합병·구조조정 자문"
+    edge: "독립 자문 중심의 부티크 투자은행"
+    owner: "일본 Mizuho 그룹 계열"
+    as_of: "2026-12-24"
+카카오픽코마:
+  type: 기업
+  country: 일본
+  aliases: [Kakao Piccoma, 픽코마, Piccoma]
+  profile:
+    about: "일본에서 디지털 만화 앱 '픽코마'를 운영하는 카카오 그룹 계열사."
+    business: "웹툰·디지털 만화·웹소설 플랫폼"
+    edge: "일본 디지털 만화 앱 시장의 대표 서비스"
+    owner: "비상장. 카카오 그룹 계열"
+    points:
+      - "2026-12 카카오엔터테인먼트 스토리 사업을 3,100억 원에 인수하기로 함 (보도 기준)"
+    as_of: "2026-12-24"
+카카오엔터테인먼트 스토리 사업부문:
+  type: 기업
+  country: 한국
+  aliases: [카카오엔터 스토리 사업]
+  profile:
+    about: "카카오엔터테인먼트의 웹툰·웹소설 사업부문. 2027-03 물적분할로 신설 법인이 될 예정."
+    business: "웹툰·웹소설 플랫폼과 원작 IP"
+    edge: "다수의 오리지널 스토리 IP"
+    owner: "카카오엔터테인먼트 → 카카오픽코마에 매각 예정 (보도 기준)"
+    as_of: "2026-12-24"

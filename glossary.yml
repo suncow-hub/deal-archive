@@ -1044,6 +1044,32 @@
   related: [PE (사모펀드)]
   memo: ""
 
+- id: final-investment-decision
+  term: 최종투자결정 (FID)
+  en: Final Investment Decision
+  category: 참여자·전략
+  match: [최종투자결정]
+  aliases: [FID]
+  short: 큰 개발 사업(가스전, 발전소 등)에 실제로 돈을 쏟아붓기로 확정하는 결정. 이 결정 뒤에 본격적인 건설과 설비 발주가 시작된다.
+  more: FID 전에는 사업이 취소될 위험이 크고, FID 뒤에는 일정과 비용이 구체화된다. 그래서 자원·인프라 지분 거래에서는 FID 전후가 가격을 정하는 중요한 기준이 된다.
+  example: 포스코인터내셔널이 지분을 사기로 한 인도네시아 안다만 광구에서 운영사 Mubadala Energy가 2026-12 Tangkulo 가스전 FID를 내렸다.
+  deal: 2026-12-18-posco-international-south-andaman
+  related: []
+  memo: ""
+
+- id: power-purchase-agreement
+  term: 전력구매계약 (PPA)
+  en: Power Purchase Agreement
+  category: 참여자·전략
+  match: [전력구매계약]
+  aliases: [PPA]
+  short: 발전소가 만든 전기를 정해진 가격에 오랫동안 사 주기로 하는 계약. 발전소 입장에서는 미래 수입이 미리 정해진다.
+  more: 10~20년짜리 계약이 붙은 발전소는 수입이 안정적이라 연기금 같은 장기 투자자가 좋아한다. 최근에는 데이터센터 전기가 필요한 대형 클라우드 기업이 주요 구매자다.
+  example: Brookfield의 펜실베이니아 수력발전소 670MW에는 대형 클라우드 기업과의 20년 전력구매계약이 붙어 있다.
+  deal: 2026-12-22-arclight-ncia-brookfield-pennsylvania-hydro
+  related: []
+  memo: ""
+
 # ---------------- 공시·규제
 - id: major-report
   term: 주요사항보고서
@@ -1245,6 +1271,19 @@
   example: BT Group은 법정관리에 들어간 TalkTalk의 소비자 사업과 도매 사업을 관리인으로부터 사들였다.
   deal: 2026-10-05-bt-group-talktalk
   related: []
+  memo: ""
+
+- id: best-and-final-offer
+  term: 최종 제안 (best and final)
+  en: Best and Final Offer
+  category: 공시·규제
+  match: [best and final, 최종 제안]
+  aliases: [최종 인수 제안]
+  short: 인수자가 "이 가격에서 더 올리지 않겠다"고 공개적으로 못 박은 제안. 영국에서는 이렇게 밝히면 다른 경쟁자가 나타나지 않는 한 실제로 값을 올릴 수 없다.
+  more: 스스로 선택지를 줄여서 대상 회사 주주와 이사회에 "지금 받아들이지 않으면 기회가 없다"는 신호를 보내는 협상 전략이다. 영국 인수합병 규정은 이 말을 지키도록 강제한다.
+  example: Altria·Japan Tobacco는 2026-12-23 Imperial Brands에 주당 현금 40파운드를 최종 제안으로 내놨다.
+  deal: 2026-11-26-altria-imperial-brands
+  related: [PUSU (확정 제안 기한)]
   memo: ""
 
 # ---------------- 거시경제
