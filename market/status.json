@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-24T02:26:50+09:00",
+ "run_at": "2026-12-24T21:48:24+09:00",
  "items": {
   "KOSPI": "1일 추가",
   "KOSDAQ": "1일 추가",
@@ -22,9 +22,10 @@
   "207940": "삼성바이오로직스 1일 추가",
   "170900": "동아에스티 1일 추가",
   "000810": "삼성화재 1일 추가",
-  "247540": "에코프로비엠 2일 추가",
+  "247540": "에코프로비엠 1일 추가",
   "006800": "미래에셋증권 1일 추가",
-  "071050": "한국금융지주 1일 추가 (이름 다름: 목록 '한국투자금융지주' / 실제 '한국금융지주')",
+  "272450": "진에어 2일 추가",
+  "298690": "에어부산 2일 추가",
   "051910": "LG화학 1일 추가",
   "016360": "삼성증권 1일 추가",
   "051900": "LG생활건강 1일 추가",
@@ -35,11 +36,11 @@
   "012330": "현대모비스 1일 추가",
   "278470": "에이피알 1일 추가",
   "001200": "유진투자증권 1일 추가",
+  "030210": "다올투자증권 2일 추가",
   "003490": "대한항공 1일 추가",
   "020560": "아시아나항공 1일 추가",
   "011170": "롯데케미칼 1일 추가",
   "009830": "한화솔루션 1일 추가",
-  "383220": "F&F 1일 추가",
   "035720": "카카오 1일 추가",
   "323410": "카카오뱅크 1일 추가",
   "377300": "카카오페이 1일 추가",
@@ -47,19 +48,18 @@
   "120110": "코오롱인더 1일 추가",
   "452260": "한화갤러리아 1일 추가",
   "003240": "태광산업 1일 추가",
+  "017960": "한국카본 2일 추가",
+  "026890": "스틱인베스트먼트 2일 추가",
   "000700": "유수홀딩스 1일 추가",
   "265520": "AP시스템 1일 추가",
   "079160": "CJ CGV 1일 추가",
   "036570": "NC 1일 추가 (이름 다름: 목록 '엔씨소프트' / 실제 'NC')",
-  "047050": "포스코인터내셔널 244일 추가"
+  "047050": "포스코인터내셔널 1일 추가"
  },
  "errors": [
   "104700 한국철강: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "272450 진에어: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "298690 에어부산: HTTP 400: {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\",\n      \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\",\n      \"return",
-  "030210 다올투자증권: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "017960 한국카본: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "026890 스틱인베스트먼트: HTTP 400: {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\",\n      \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\",\n      \"return",
+  "071050 한국투자금융지주: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "383220 F&F: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
   "krx_list: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  ],
  "endpoints": {
