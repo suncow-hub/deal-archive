@@ -1,0 +1,379 @@
+{
+  "meta": {
+    "run_at": "2026-12-25T02:02:10.118963+09:00",
+    "window_start": "2026-12-23T20:02:10.118963+09:00",
+    "sources": {
+      "환율": "1일 추가 (최신 2026-12-24)",
+      "OpenDART 상세": "0건 성공, 5건 실패",
+      "OpenDART": "11건",
+      "WSJ Markets": "1/60",
+      "WSJ U.S. Business": "3/85",
+      "PR Newswire M&A": "14/20",
+      "한경 증권": "실패: HTTPError",
+      "인베스트조선": "9/50",
+      "연합뉴스 마켓+": "8/120",
+      "매일경제 증권": "0/50",
+      "조선비즈": "2/100",
+      "FT M&A": "4/25",
+      "CNBC Business": "0/30",
+      "WSJ World News": "5/73",
+      "WSJ Economy": "6/36",
+      "한경 경제": "실패: HTTPError",
+      "한경 국제": "실패: HTTPError"
+    },
+    "gemini_tries": 9,
+    "gemini_model": "gemini-3.6-flash",
+    "gemini": "성공 (46/46건 채점)",
+    "counts": {
+      "deal": 17,
+      "macro": 8,
+      "dropped": 21
+    }
+  },
+  "items": [
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "골드만삭스, 티맵모빌리티 경영권 인수…10년 만에 韓 바이아웃 성사",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480151.html",
+      "published": "2026-12-24T16:24:02+09:00",
+      "keywords": [
+        "인수",
+        "지분",
+        "경영권",
+        "바이아웃"
+      ],
+      "score": 10.0,
+      "score_by": "gemini",
+      "reason": "골드만삭스의 티맵모빌리티 경영권 인수 대형 바이아웃."
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+      "link": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
+      "published": "2026-12-24T19:44:00+09:00",
+      "keywords": [
+        "takeover"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "임페리얼 브랜즈 인수 제안에 따른 대형 M&A 이슈."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "Arnault Family Proposes Tender Offer for Outstanding Christian Dior Shares",
+      "link": "https://www.wsj.com/business/retail/arnault-family-proposes-tender-offer-for-outstanding-christian-dior-shares-ca50da99?mod=pls_whats_news_us_business_f",
+      "published": "2026-12-24T04:37:00+09:00",
+      "keywords": [
+        "merge"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "아르노 가문의 크리스챤 디올 공개매수 및 지배구조 개편."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+      "link": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
+      "published": "2026-12-24T16:17:24+09:00",
+      "keywords": [
+        "takeover"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "Imperial Brands의 300억 파운드 대형 인수합병 건."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Nissan turns to rivals Toyota and Honda in fight for survival",
+      "link": "https://www.ft.com/content/969f83e4-d13e-40aa-a983-566466e95b6f?syn-25a6b1a6=1",
+      "published": "2026-12-24T09:50:47+09:00",
+      "keywords": [
+        "merger"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "닛산의 경영 난국 타개를 위한 동맹 및 합병 논의."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "차일피일 밀리는 맘스터치 매각…높은 눈높이 맞춰줄 원매자 찾기 '분주'",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480108.html",
+      "published": "2026-12-24T14:48:23+09:00",
+      "keywords": [
+        "매각"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "맘스터치 매각 난항 및 원매자 물색 관련 딜 이슈."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "'시가+30%'로 굳어지는 주식매수청구권 가격…공정가액 첫 잣대로 부상",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380174.html",
+      "published": "2026-12-24T07:00:00+09:00",
+      "keywords": [
+        "합병"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "M&A 주식매수청구권 산정 기준 변화 시사점."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "한국 내수 떠나는 PEF들…조 단위 베팅의 결말은 '0원' 평가",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380172.html",
+      "published": "2026-12-24T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "경영권",
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "대형 PEF의 내수 소비재 투자 성과 부진 분석."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Bolt considers spinning out autonomous vehicle division",
+      "link": "https://www.ft.com/content/1cac8788-b88e-49f4-afcb-f7556a7bf1f6?syn-25a6b1a6=1",
+      "published": "2026-12-24T14:00:17+09:00",
+      "keywords": [
+        "IPO",
+        "IPO"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "Bolt의 자율주행 부문 스핀오프 및 자금 조달 검토."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(현대지에프홀딩스) [첨부정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000100",
+      "published": "2026-12-24T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "현대지에프홀딩스의 지주사 재편 관련 합병 정정 공시."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "빈 틈 없던 미래에셋도 뚫렸다…상장사면 다 겨누는 행동주의펀드",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480069.html",
+      "published": "2026-12-24T11:06:06+09:00",
+      "keywords": [
+        "지분",
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "상장 부동산펀드 대상 행동주의 펀드 캠페인 분석."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "이자도 풋옵션도 없는 현대건설 CB 투자자 '난감'…원전 기대 식고 주가 급락",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380173.html",
+      "published": "2026-12-24T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "매각"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "현대건설 CB 발행 이후 주가 급락과 메자닌 리스크."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "오픈AI에 상장 압박…\"내년 컴퓨팅 비용만 120조원\"",
+      "link": "https://www.yna.co.kr/view/AKR20261224046400009",
+      "published": "2026-12-24T09:53:21+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "오픈AI의 대규모 비용 지출과 IPO 압박 관련 보도."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(모바일어플라이언스) [기재정정]최대주주변경을수반하는주식양수도계약체결",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900352",
+      "published": "2026-12-24T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "모바일어플라이언스 최대주주 변경 주식양수도 정정 공시."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Conagra Brands Enters Into Definitive Agreement with Highbury Canco to Divest Its Canadian Tomato Business",
+      "link": "https://www.prnewswire.com/news-releases/conagra-brands-enters-into-definitive-agreement-with-highbury-canco-to-divest-its-canadian-tomato-business-302974632.html",
+      "published": "2026-12-24T22:05:00+09:00",
+      "keywords": [
+        "divest"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "코나그라 브랜드의 카나다 토마토 사업 부문 매각 거래."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
+      "link": "https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
+      "published": "2026-12-24T06:00:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "실리콘밸리 스팩(SPAC)과 EigenQ의 합병 승인."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "TransDigm's Extant Aerospace Completes Acquisition of Woodward Product Lines",
+      "link": "https://www.prnewswire.com/news-releases/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-302974384.html",
+      "published": "2026-12-23T23:02:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "트랜스다임 자회사의 우드워드 사업부문 인수 완료."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "매듭 안 난 자본시장 제도 개편…내년 주요 입법 과제 산더미",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380170.html",
+      "published": "2026-12-24T07:00:00+09:00",
+      "keywords": [
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "자본시장법 및 PEF 규제 법안 계류 상황 보도."
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-u-s-and-china-renew-trade-pause-for-six-months-8874101a?mod=rss_worldnews",
+      "published": "2026-12-24T21:43:00+09:00",
+      "keywords": [
+        "China",
+        "trade"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미중 무역 휴전 연장 및 반도체 규제 관련 거시 뉴스."
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "U.S., China Extend Trade Truce to July",
+      "link": "https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=rss_worldnews",
+      "published": "2026-12-24T20:56:00+09:00",
+      "keywords": [
+        "Fed",
+        "inflation",
+        "China",
+        "trade"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미중 무역 휴전 연장과 인플레이션 지표 관련 거시 흐름."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Major U.S. Stock Indexes Gain; Trump Puts Fate of Chip-Trade Bill in Question",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572?mod=rss_socialeconomyfeed",
+      "published": "2026-12-24T04:40:00+09:00",
+      "keywords": [
+        "China",
+        "trade"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국 증시 동향 및 반도체 수출 규제 법안 불확실성."
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "U.S. Extends Trade Truce With China to July",
+      "link": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews",
+      "published": "2026-12-24T16:08:00+09:00",
+      "keywords": [
+        "China",
+        "trade"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "미중 무역 휴전 연장 및 반도체 규제 동향."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "BOJ Governor Sees AI as Key Factor in Policymaking",
+      "link": "https://www.wsj.com/economy/central-banking/boj-governor-sees-ai-as-key-factor-in-policymaking-98739029?mod=rss_socialeconomyfeed",
+      "published": "2026-12-24T13:54:00+09:00",
+      "keywords": [
+        "central bank"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "일본은행 금리 인상 시기와 통화정책 관련 거시 소식."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Third-Quarter U.S. GDP Grew in Third Estimate",
+      "link": "https://www.wsj.com/economy/central-banking/third-quarter-u-s-gdp-grew-at-4-3-in-third-estimate-91ffdc1a?mod=rss_socialeconomyfeed",
+      "published": "2026-12-23T23:00:00+09:00",
+      "keywords": [
+        "inflation",
+        "GDP"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "미국 3분기 GDP 확정치 발표 관련 주요 거시 지표."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
+      "link": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_socialeconomyfeed",
+      "published": "2026-12-24T00:03:00+09:00",
+      "keywords": [
+        "yields",
+        "Treasury"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "미국 PCE 지표 발표 후 미·유럽 국채 금리 상승."
+    }
+  ]
+}
