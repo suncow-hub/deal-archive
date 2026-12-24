@@ -6099,3 +6099,96 @@ Greenhill:
     edge: "다수의 오리지널 스토리 IP"
     owner: "카카오엔터테인먼트 → 카카오픽코마에 매각 예정 (보도 기준)"
     as_of: "2026-12-24"
+티맵모빌리티:
+  type: 기업
+  country: 한국
+  aliases: [TMAP모빌리티, TMAP Mobility, Tmap Mobility, 티맵]
+  profile:
+    about: "국내 1위 내비게이션 앱 '티맵'을 운영하는 모빌리티 플랫폼 회사. SK텔레콤에서 분사했다."
+    business: "내비게이션, 차량용 소프트웨어, 대리운전·주차 등 모빌리티 서비스"
+    edge: "국내 최대 규모의 이동·교통 데이터"
+    owner: "비상장. 2026-12 SK스퀘어가 지분 81.5%를 골드만삭스에 매각하기로 함 (보도 기준)"
+    points:
+      - "2026-12 골드만삭스가 지분 81.5%를 약 6,000억 원에 인수하기로 함, SK스퀘어는 10% 보유 (보도 기준)"
+    as_of: "2026-12-25"
+SK스퀘어:
+  type: 기업
+  country: 한국
+  aliases: [SK Square, SK스퀘어㈜]
+  krx: "402340"
+  profile:
+    about: "SK텔레콤에서 인적분할해 세운 투자 전문 지주회사. SK하이닉스 지분을 가진 회사다."
+    business: "반도체·ICT 자회사 지분 보유와 투자"
+    edge: "SK하이닉스 최대주주로서의 지배력"
+    owner: "유가증권시장 상장사. SK㈜가 최대주주"
+    points:
+      - "2026-12 티맵모빌리티 지분 81.5%를 골드만삭스에 매각하기로 함 (보도 기준)"
+    as_of: "2026-12-25"
+이스트브릿지파트너스:
+  type: PE·VC
+  country: 한국
+  aliases: [EastBridge Partners, 이스트브릿지]
+  profile:
+    about: "국내 사모펀드 운용사."
+    business: "사모펀드(PE) 투자"
+    edge: "모빌리티 등 성장 기업 투자"
+    points:
+      - "2026-12 티맵모빌리티 보유 지분을 SK스퀘어에 넘김 (보도 기준)"
+    as_of: "2026-12-25"
+KB국민은행:
+  type: 기업
+  country: 한국
+  aliases: [국민은행, KB Kookmin Bank]
+  profile:
+    about: "KB금융그룹의 핵심 시중은행."
+    business: "예금·대출 등 은행업"
+    edge: "국내 최대 수준의 고객 기반"
+    owner: "KB금융지주 100% 자회사"
+    as_of: "2026-12-25"
+Uber:
+  type: 기업
+  country: 미국
+  aliases: [우버, Uber Technologies]
+  ticker: "NYSE:UBER"
+  profile:
+    about: "세계 최대 차량 호출·음식 배달 플랫폼 회사."
+    business: "차량 호출, 음식 배달(Uber Eats), 화물 중개"
+    edge: "전 세계 도시에 걸친 이동·배달 네트워크"
+    owner: "뉴욕증권거래소 상장사 (지분 분산)"
+    as_of: "2026-12-25"
+Agache:
+  type: 기업
+  country: 유럽
+  aliases: [Financière Agache, 아가쉬]
+  profile:
+    about: "Arnault 가문이 LVMH와 Christian Dior를 지배하는 데 쓰는 가족 지주회사."
+    business: "LVMH·Christian Dior 지분 보유"
+    edge: "LVMH 지배 지분"
+    owner: "Arnault 가문"
+    points:
+      - "2026-12 Christian Dior와 합병 추진, 존속회사가 Agache로 사명 변경 예정 (보도 기준)"
+    as_of: "2026-12-25"
+Christian Dior:
+  type: 기업
+  country: 유럽
+  aliases: [크리스챤 디올, Christian Dior SE, 디올]
+  ticker: "EURONEXT:CDI"
+  profile:
+    about: "LVMH 지분을 가진 파리 상장 지주회사. 패션 브랜드 Dior와는 별개 법인이다."
+    business: "LVMH 지분 보유"
+    edge: "LVMH 최대주주인 지주회사"
+    owner: "파리 상장사. Agache(Arnault 가문)가 지분 약 96% 보유 (보도 기준)"
+    points:
+      - "2026-12 Agache와 합병 뒤 잔여 지분 2.44%에 현금 공개매수 예정 (보도 기준)"
+    as_of: "2026-12-25"
+LVMH:
+  type: 기업
+  country: 유럽
+  aliases: [LVMH Moët Hennessy Louis Vuitton, 루이비통모에헤네시]
+  ticker: "EURONEXT:MC"
+  profile:
+    about: "Louis Vuitton·Dior·Moët 등을 거느린 세계 최대 명품 그룹."
+    business: "패션·가죽, 주류, 화장품, 시계·보석, 유통"
+    edge: "다수의 최고급 브랜드 포트폴리오"
+    owner: "파리 상장사. Arnault 가문이 지주사를 통해 지분 약 50% 보유 (보도 기준)"
+    as_of: "2026-12-25"

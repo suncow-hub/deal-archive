@@ -4,6 +4,42 @@
 # - status: 미확인 / 사실로 확인 / 부인 / 소멸
 #   (사실로 확인되면 deal 에 딜 노트 id, 30일간 새 소식이 없으면 소멸)
 # - credibility: 낮음 / 중간  (공신력 높은 출처로 확인되면 소문이 아니라 딜 노트로 간다)
+- id: 2026-12-25-nissan-toyota-honda-alliance
+  first_seen: 2026-12-25
+  last_seen: 2026-12-25
+  title: "닛산, 도요타·혼다와 협력 모색설"
+  claim: "경영난을 겪는 닛산이 경쟁사 도요타·혼다와 손잡는 방안을 찾고 있다는 보도가 나왔다. 구체적인 거래 형태와 회사 발표는 확인되지 않았다."
+  companies: ["Nissan", "Toyota", "Honda"]
+  sources:
+    - {name: "FT (제목 기준)", url: "https://www.ft.com/content/969f83e4-d13e-40aa-a983-566466e95b6f", credibility: 중간}
+  why_watch: "사실이면 일본 자동차 업계 재편이 다시 불붙는 계기가 된다."
+  status: 미확인
+  status_note: ""
+  deal: null
+- id: 2026-12-25-bolt-autonomous-spinout
+  first_seen: 2026-12-25
+  last_seen: 2026-12-25
+  title: "Bolt, 자율주행 사업 분사 검토설"
+  claim: "에스토니아 모빌리티 회사 Bolt가 자율주행 사업부를 별도 회사로 떼어내는 방안을 검토 중이라는 보도가 나왔다."
+  companies: ["Bolt"]
+  sources:
+    - {name: "FT (제목 기준)", url: "https://www.ft.com/content/1cac8788-b88e-49f4-afcb-f7556a7bf1f6", credibility: 중간}
+  why_watch: "사실이면 자율주행 사업을 분리해 외부 자금을 끌어오는 모빌리티 업계 흐름의 한 사례가 된다."
+  status: 미확인
+  status_note: ""
+  deal: null
+- id: 2026-12-25-moms-touch-sale-delay
+  first_seen: 2026-12-25
+  last_seen: 2026-12-25
+  title: "맘스터치 매각 지연설"
+  claim: "맘스터치 매각이 매도자의 높은 희망 가격 때문에 늦어지고 있고 원매자를 찾는 중이라는 보도가 나왔다. 매각 조건과 후보는 확인되지 않았다."
+  companies: ["맘스터치"]
+  sources:
+    - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480108.html", credibility: 중간}
+  why_watch: "사실이면 국내 외식 프랜차이즈 PE 엑시트에서 매도자와 원매자의 가격 눈높이 차이를 보여준다."
+  status: 미확인
+  status_note: ""
+  deal: null
 - id: 2026-12-22-diehl-tk-elevator
   first_seen: 2026-12-22
   last_seen: 2026-12-22
@@ -425,8 +461,8 @@
     - {name: "Financial Times (제목 기준)", url: "https://www.ft.com/content/dc7749dc-0f40-44a6-80bc-7f747d383616", credibility: 중간}
     - {name: "연합뉴스 (제목 기준)", url: "https://www.yna.co.kr/view/AKR20261123012400009", credibility: 중간}
   why_watch: "사실이면 빅테크가 AI 스타트업을 통째로 사들이는 10조 원 안팎의 대형 거래가 된다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2026-12-25: 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-11-24-mbk-wacom-acquisition
   first_seen: 2026-11-24
@@ -437,8 +473,8 @@
   sources:
     - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/11/22/2026112280045.html", credibility: 중간}
   why_watch: "사실이면 한국계 PE가 일본 상장 부품사를 인수하고 국내 대기업이 주요 고객 겸 주주로 남는 크로스보더 거래가 된다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2026-12-25: 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-11-21-sk-hynix-kioxia-cb-conversion
   first_seen: 2026-11-21

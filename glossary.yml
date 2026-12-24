@@ -194,6 +194,45 @@
   related: [포괄적 주식교환, 상장폐지 / 비상장화]
   memo: ""
 
+- id: asset-transfer
+  term: 사업양수도 (영업양수도)
+  en: Business Transfer
+  category: 딜 구조
+  match: [사업양수도, 영업양수도]
+  aliases: [Business Transfer, Asset Deal]
+  short: 회사 전체(주식)가 아니라 특정 사업에 딸린 자산·계약·인력을 통째로 사고파는 방식.
+  more: 주식을 사는 방식과 달리 필요한 사업만 골라 살 수 있지만, 계약·인허가·직원 고용을 하나하나 넘겨야 해 절차가 번거롭다. 그래서 먼저 물적분할로 새 회사를 만든 뒤 그 회사 주식을 파는 방식과 자주 비교된다.
+  example: 카카오가 픽코마 스토리 사업을 넘길 때 사업양수도 대신 물적분할 후 지분 매각 방식이 비교 대상으로 거론됐다.
+  deal: 2026-12-23-kakao-piccoma-kakao-entertainment-story
+  related: [물적분할 / 인적분할, 주식매수청구권]
+  memo: ""
+
+- id: squeeze-out
+  term: 스퀴즈아웃 (소수주주 강제매수)
+  en: Squeeze-out
+  category: 딜 구조
+  match: [스퀴즈아웃, 강제매수]
+  aliases: [Squeeze-out, squeeze-out]
+  short: 지분을 아주 많이 가진 대주주가 남은 소수주주의 주식을 정해진 값에 강제로 사들이는 절차.
+  more: 나라마다 필요한 지분 기준(예를 들어 90%나 95%)이 다르다. 공개매수 뒤 남은 주식을 정리해 상장폐지할 때 자주 쓰는데, 공개매수를 하면서도 스퀴즈아웃은 하지 않고 상장을 유지하는 경우도 있다.
+  example: Arnault 가문은 Christian Dior 잔여 지분에 공개매수를 하되 스퀴즈아웃과 상장폐지는 하지 않기로 했다.
+  deal: 2026-09-23-agache-christian-dior
+  related: [공개매수, 상장폐지 / 비상장화]
+  memo: ""
+
+- id: net-asset-value
+  term: 순자산가치 (NAV)
+  en: Net Asset Value
+  category: 밸류에이션
+  match: [순자산가치, Net Asset Value]
+  aliases: [NAV, 재평가 순자산가치]
+  short: 회사가 가진 자산의 값에서 빚을 뺀 값. 지주사나 펀드처럼 다른 회사 지분을 들고 있는 회사의 가치를 볼 때 자주 쓴다.
+  more: 지주사 주가가 들고 있는 지분 가치의 합보다 낮으면 '지주사 할인'이 있다고 말한다. 가진 상장 지분을 현재 주가로 다시 계산한 값을 재평가 순자산가치라고 한다.
+  example: Christian Dior 잔여 지분 공개매수 가격은 Dior 재평가 순자산가치의 95%로 정하는 공식이다.
+  deal: 2026-09-23-agache-christian-dior
+  related: [지주사]
+  memo: ""
+
 - id: share-exchange
   term: 포괄적 주식교환
   en: Comprehensive Share Exchange
