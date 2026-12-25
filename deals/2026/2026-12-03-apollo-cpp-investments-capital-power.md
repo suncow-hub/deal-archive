@@ -47,3 +47,4 @@
 - [NRG Energy, 가스발전소 6곳(4.9GW)을 LS Power에 현금 40억 달러에 매각](../2026/2026-11-09-ls-power-nrg-gas-plants.md) — 북미 가스발전 자산에 대한 재무적 투자자의 인수
 - [PSP Investments, Brookfield로부터 캐나다 주택 설비 서비스 업체 Enercare 지분 50%를 약 16억 캐나다달러에 인수](../2026/2026-11-09-psp-investments-enercare.md) — 캐나다 연기금의 인프라형 기업 투자
 - [Shell, 미국 태양광 개발사 Silicon Ranch 보유 지분 전량을 Apollo 펀드에 14.6억 달러에 매각](../2026/2026-12-22-apollo-silicon-ranch.md) — Apollo 펀드의 같은 달 재생에너지 지분 인수
+- [Ares 인프라 펀드, NextEra 계열 XPLR Infrastructure를 유닛당 11달러 현금에 인수](../2026/2026-12-24-ares-xplr-infrastructure.md) — 같은 달 대체투자 운용사가 상장 재생에너지 기업을 비상장화한 거래

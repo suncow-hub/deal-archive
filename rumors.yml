@@ -436,8 +436,8 @@
   sources:
     - {name: "매일경제 (제목 기준)", url: "https://www.mk.co.kr/news/stock/12217364", credibility: 중간}
   why_watch: "사실이면 인수 뒤 재무 부담을 덜기 위한 일부 지분 매각 사례가 된다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2026-12-26: 마지막 언급 후 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-11-25-apr-brand501-acquisition
   first_seen: 2026-11-25

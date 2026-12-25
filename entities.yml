@@ -6192,3 +6192,52 @@ LVMH:
     edge: "다수의 최고급 브랜드 포트폴리오"
     owner: "파리 상장사. Arnault 가문이 지주사를 통해 지분 약 50% 보유 (보도 기준)"
     as_of: "2026-12-25"
+Ares Management:
+  type: PE·VC
+  country: 미국
+  aliases: [Ares, 아레스, 아레스 매니지먼트, Ares Management Corporation]
+  ticker: "NYSE:ARES"
+  profile:
+    about: "사모 신용·사모펀드·부동산·인프라에 투자하는 미국 대체투자 운용사."
+    business: "사모 신용, 사모펀드, 부동산, 인프라 투자"
+    edge: "대규모 사모 신용 운용 역량"
+    owner: "뉴욕증권거래소 상장사"
+    points:
+      - "2026-12 인프라 펀드로 XPLR Infrastructure 공개 유닛을 유닛당 11달러 현금에 인수 계약"
+    as_of: "2026-12-26"
+XPLR Infrastructure:
+  type: 기업
+  country: 미국
+  aliases: [XPLR, XPLR Infrastructure LP, NextEra Energy Partners, 엑스플러 인프라스트럭처]
+  ticker: "NYSE:XIFR"
+  profile:
+    about: "미국 풍력·태양광 등 장기 계약형 청정에너지 자산을 보유한 상장 유한파트너십."
+    business: "풍력·태양광·배터리 저장 발전 자산 보유"
+    edge: "장기 전력구매계약 기반의 발전 포트폴리오"
+    owner: "뉴욕증권거래소 상장. NextEra Energy 계열이 특별 의결권 유닛 보유, 운용·관리 담당"
+    points:
+      - "2026-12 Ares 펀드가 공개 유닛을 유닛당 11달러에 인수 계약, NextEra는 OpCo 지분 약 30% 유지"
+    as_of: "2026-12-26"
+NextEra Energy:
+  type: 기업
+  country: 미국
+  aliases: [NextEra, 넥스트에라, 넥스트에라 에너지, NextEra Energy Inc., NEE]
+  ticker: "NYSE:NEE"
+  profile:
+    about: "플로리다 전력회사와 대형 재생에너지 개발사를 거느린 미국 전력 지주회사."
+    business: "전력 공급(규제 사업), 풍력·태양광 개발·운영"
+    edge: "미국 최대 규모의 재생에너지 개발 역량"
+    owner: "뉴욕증권거래소 상장사"
+    points:
+      - "2026-12 계열 XPLR Infrastructure를 Ares에 넘기되 OpCo 지분 약 30%와 운영권 유지"
+    as_of: "2026-12-26"
+"Richards, Layton & Finger":
+  type: 법률 자문사
+  country: 미국
+  aliases: [Richards Layton & Finger, RLF]
+  profile:
+    about: "미국 델라웨어주에 본사를 둔 로펌."
+    business: "델라웨어 회사법, 인수합병, 기업 소송"
+    edge: "델라웨어 회사법 자문"
+    owner: "파트너십 (로펌)"
+    as_of: "2026-12-26"
