@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "run_at": "2026-12-26T02:02:11.610590+09:00",
+    "window_start": "2026-12-24T20:02:11.610590+09:00",
+    "sources": {
+      "환율": "0일 추가 (최신 2026-12-24)",
+      "OpenDART 상세": "0건 성공, 2건 실패",
+      "OpenDART": "4건",
+      "WSJ Markets": "0/60",
+      "WSJ U.S. Business": "0/85",
+      "PR Newswire M&A": "5/20",
+      "한경 증권": "실패: HTTPError",
+      "인베스트조선": "0/50",
+      "연합뉴스 마켓+": "2/120",
+      "매일경제 증권": "3/50",
+      "조선비즈": "1/100",
+      "FT M&A": "0/25",
+      "CNBC Business": "0/30",
+      "WSJ World News": "4/73",
+      "WSJ Economy": "2/36",
+      "한경 경제": "실패: HTTPError",
+      "한경 국제": "실패: HTTPError"
+    },
+    "gemini_tries": 3,
+    "gemini_model": "gemini-3.6-flash",
+    "gemini": "성공 (16/16건 채점)",
+    "counts": {
+      "deal": 8,
+      "macro": 2,
+      "dropped": 6
+    }
+  },
+  "items": [
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "아레스, 美재생에너지 XPLR 인수 합의…XPLR 주가 96%↑",
+      "link": "https://www.yna.co.kr/view/AKR20261225010600009",
+      "published": "2026-12-25T07:18:01+09:00",
+      "keywords": [
+        "인수"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "글로벌 대체투자운용사 아레스의 재생에너지 업체 인수임."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "미래에셋 가상자산거래소 디지털X 300억 출자 취소",
+      "link": "https://www.mk.co.kr/news/stock/12242962",
+      "published": "2026-12-25T17:09:14+09:00",
+      "keywords": [
+        "지분",
+        "유상증자"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "미래에셋 계열사의 300억원 규모 유상증자 철회 소식임."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(피스피스스튜디오) [기재정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000264",
+      "published": "2026-12-24T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "국내 비상장 의류 기업 피스피스스튜디오의 합병 공시임."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
+      "link": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+      "published": "2026-12-25T03:05:00+09:00",
+      "keywords": [
+        "merger"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국 REITs 상장사 간의 M&A 종결 일정 공시임."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "몸값 낮아진 게 되레 약 됐나...코스닥 새내기株 일제히 급등",
+      "link": "https://www.mk.co.kr/news/stock/12242823",
+      "published": "2026-12-25T14:46:59+09:00",
+      "keywords": [
+        "IPO",
+        "IPO",
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "국내 코스닥 시장 신규 상장 주식들의 성과 분석 보도임."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(멤레이비티) [기재정정]최대주주변경을수반하는주식양수도계약체결",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900304",
+      "published": "2026-12-24T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "국내 상장사의 최대주주 변경 주식양수도 계약 공시임."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Quarterhill Completes Acquisition of Conduent Tolling Solutions Business",
+      "link": "https://www.prnewswire.com/news-releases/quarterhill-completes-acquisition-of-conduent-tolling-solutions-business-302974895.html",
+      "published": "2026-12-25T02:13:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "북미 톨링 솔루션 기업의 사업부 인수 완료 소식임."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of AeroTec Engines Ltd.",
+      "link": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aerotec-engines-ltd-302974855.html",
+      "published": "2026-12-25T00:30:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "PEF 포트폴리오 기업의 엔진 제조사 볼트온 인수임."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "U.S., China Extend Trade Truce to July",
+      "link": "https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=rss_socialeconomyfeed",
+      "published": "2026-12-24T20:56:00+09:00",
+      "keywords": [
+        "Fed",
+        "inflation",
+        "China",
+        "trade"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미중 무역 휴전 연장 및 미국 인플레이션 지표 발표임."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Some left-leaning cities are easing affordable-housing mandates for developers as high interest rates and rising construction costs stall projects",
+      "link": "https://www.wsj.com/real-estate/blue-cities-are-scaling-back-their-affordable-housing-mandates-a53bc98e?mod=rss_socialeconomyfeed",
+      "published": "2026-12-25T13:15:00+09:00",
+      "keywords": [
+        "interest rate"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "금리 상승과 건설비용 증가에 따른 미국 주택 정책 변화임."
+    }
+  ]
+}
