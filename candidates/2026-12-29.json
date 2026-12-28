@@ -1,0 +1,373 @@
+{
+  "meta": {
+    "run_at": "2026-12-29T02:01:48.393564+09:00",
+    "window_start": "2026-12-25T20:01:48.393564+09:00",
+    "sources": {
+      "환율": "1일 추가 (최신 2026-12-28)",
+      "OpenDART 상세": "1건 성공, 1건 실패",
+      "OpenDART": "3건",
+      "WSJ Markets": "1/61",
+      "WSJ U.S. Business": "1/85",
+      "PR Newswire M&A": "4/20",
+      "한경 증권": "0/50",
+      "인베스트조선": "8/50",
+      "연합뉴스 마켓+": "13/120",
+      "매일경제 증권": "13/50",
+      "조선비즈": "2/100",
+      "FT M&A": "1/25",
+      "CNBC Business": "0/30",
+      "WSJ World News": "11/70",
+      "WSJ Economy": "2/36",
+      "한경 경제": "1/50",
+      "한경 국제": "1/50"
+    },
+    "gemini_tries": 9,
+    "gemini_model": "gemini-3.6-flash",
+    "gemini": "성공 (58/58건 채점)",
+    "counts": {
+      "deal": 10,
+      "macro": 12,
+      "dropped": 36
+    }
+  },
+  "items": [
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "법원, 고려아연 이사 6명 직무정지 신청 기각…영풍·MBK 즉시항고 방침",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/28/2026122880167.html",
+      "published": "2026-12-28T20:07:56+09:00",
+      "keywords": [
+        "경영권"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "고려아연 경영권 분쟁 관련 법원 가처분 기각 뉴스입니다."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "코람코 컨소, 4조 규모 춘천 AI데이터센터 우선협상대상자 선정",
+      "link": "https://www.yna.co.kr/view/AKR20261228025900008",
+      "published": "2026-12-28T08:46:28+09:00",
+      "keywords": [
+        "우선협상대상자"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "4조 규모 데이터센터 딜 우선협상대상자 선정"
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "워크아웃 대신 회생…대동 M&A 험로 예고",
+      "link": "https://www.mk.co.kr/news/stock/12244385",
+      "published": "2026-12-28T17:36:10+09:00",
+      "keywords": [
+        "인수",
+        "매각"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "농기계 업체 대동의 법원 회생 및 M&A 추진"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "차일피일 밀리는 맘스터치 매각…높은 눈높이 맞춰줄 원매자 찾기 '분주'",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480136.html",
+      "published": "2026-12-28T07:00:00+09:00",
+      "keywords": [
+        "매각",
+        "사모펀드",
+        "PEF",
+        "예비입찰",
+        "본입찰"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "PEF의 맘스터치 매각 진행 지연 및 일정 관련 보도입니다."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "美 운용사 미리캐피털, 국내 증시 밸류업에 승부수",
+      "link": "https://www.mk.co.kr/news/stock/12244393",
+      "published": "2026-12-28T17:36:57+09:00",
+      "keywords": [
+        "지분",
+        "상장"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "미국계 운용사의 국내 상장사 전방위 지구 매수"
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "통합은 끝났지만 내부 불씨는 여전…'화학적 결합' 과제 안은 대한항공",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480144.html",
+      "published": "2026-12-28T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "합병"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "대한항공-아시아나 합병 후 기업통합(PMI) 과정 보도입니다."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "옅어진 모기업 지원 기대감…SK인천석화, 4128억 '독자 조달' 고비",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480106.html",
+      "published": "2026-12-28T07:00:00+09:00",
+      "keywords": [
+        "매각",
+        "지분"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "SK인천석유화학 지분 매각 영향 및 자금 조달 이슈입니다."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "대주주보다 소액주주에 43% 더…KKR의 日 카레집 인수법, 한국서도 통할까",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480079.html",
+      "published": "2026-12-28T07:00:00+09:00",
+      "keywords": [
+        "인수"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "KKR의 일본 기업 인수 구조 및 국내 적용 가능성 분석입니다."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "美 미리캐피탈 국내 전방위 투자 눈길…5% 이상 보유 국내 상장사만 14곳",
+      "link": "https://www.mk.co.kr/news/stock/12244161",
+      "published": "2026-12-28T15:15:25+09:00",
+      "keywords": [
+        "지분",
+        "사모펀드",
+        "PEF",
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국계 미리캐피탈의 국내 상장사 지분 투자"
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(한국정보인증) 주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000279",
+      "published": "2026-12-28T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details": {
+        "corp_name": "한국정보인증",
+        "bddd": "2026년 12월 28일",
+        "od_a_at_t": "2",
+        "adt_a_atn": "참석",
+        "rs_sm_atn": "아니오",
+        "ex_sm_r": "본 합병은 합병신주를 발행하지 않는 무증자합병 방식으로 진행하므로 본 합병의 과정에서 증권신고서 제출이 필요한 증권의 모집이나 매출이 이루어지지 않습니다.",
+        "exevl_atn": "미해당",
+        "exevl_bs_rs": "「자본시장과 금융투자업에 관한 법률 시행령」제176조의5 제10항 제1호에 의거하여, 다른 회사의 발행주식 총수를 소유하고 있는 회사가 그 다른 회사를 합병하면서 신주를 발행하지 않는 경우에는 합병가액의 적정성에 대한 외부평가기관의 평가를 요구하지 않는 것으로 규정하고 있는 바, 본 합병은 이에 해당하므로 위 규정에 따라 외부평가기관의 평가를 거치지 아니하였습니다.",
+        "bdlst_atn": "해당사항없음",
+        "otcpr_bdlst_sf_atn": "해당사항없음",
+        "popt_ctr_atn": "아니오",
+        "mg_mth": "한국정보인증(주)가 (주)아이앤텍을 흡수합병함\n- 존속회사(합병법인) : 한국정보인증(주) (코스닥시장 상장법인)\n- 소멸회사(피합병법인) : (주)아이앤텍 (비상장법인)",
+        "mg_stn": "소규모합병",
+        "mg_pp": "합병을 통한 사업 경쟁력 강화 및 경영의 효율성 제고",
+        "mg_rt": "한국정보인증(주): (주)아이앤텍 = 1.0000000 : 0.0000000",
+        "mg_rt_bs": "합병법인 한국정보인증(주)는 피합병법인 (주)아이앤텍 주식을 100% 소유하고 있으며, 합병 시 합병법인은 피합병법인의 주식에 대해 신주를 발행하지 않으므로 합병비율을 1:0 으로 산출하였습니다.",
+        "mgptncmp_cmpnm": "(주)아이앤텍",
+        "mgptncmp_mbsn": "전자증명서 발급, 전자고지 서비스 외",
+        "mgptncmp_rl_cmpn": "자회사",
+        "rbsnfdtl_tast": "11,600,951,650",
+        "rbsnfdtl_tdbt": "4,470,412,081",
+        "rbsnfdtl_teqt": "7,130,539,569",
+        "rbsnfdtl_cpt": "2,000,000,000",
+        "rbsnfdtl_sl": "6,992,441,159",
+        "rbsnfdtl_nic": "693,023,429",
+        "nmgcmp_rlst_atn": "해당사항없음",
+        "mgsc_mgctrd": "2026년 12월 29일",
+        "mgsc_shddstd": "2027년 01월 12일",
+        "mgsc_mgop_rcpd_bgd": "2027년 01월 12일",
+        "mgsc_mgop_rcpd_edd": "2027년 01월 29일",
+        "mgsc_cdobprpd_bgd": "2027년 02월 01일",
+        "mgsc_cdobprpd_edd": "2027년 03월 04일",
+        "mgsc_mgdt": "2027년 03월 05일",
+        "mgsc_ergmd": "2027년 03월 05일",
+        "mgsc_mgrgsprd": "2027년 03월 05일"
+      },
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "한국정보인증의 회사합병결정 공시입니다."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "macro",
+      "title": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
+      "link": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
+      "published": "2026-12-28T14:00:02+09:00",
+      "keywords": [
+        "merge"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "유럽 통신사 간 M&A 인수합병 필요성 촉구 관련 뉴스."
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
+      "link": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f?mod=rss_worldnews",
+      "published": "2026-12-28T21:33:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "미국 반도체 법안이 글로벌 공급망 및 미·중·대만 관계에 미치는 영향."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "macro",
+      "title": "[2026 증시 결산] ④ 9천피 찍고도 IPO '꽁꽁'…코스피 상장 1곳 그쳐",
+      "link": "https://www.yna.co.kr/view/AKR20261225032900008",
+      "published": "2026-12-27T07:02:09+09:00",
+      "keywords": [
+        "IPO",
+        "IPO",
+        "상장"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "연간 국내 IPO 시장 침체 현황 결산 보도"
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
+      "link": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews",
+      "published": "2026-12-28T14:43:00+09:00",
+      "keywords": [
+        "war"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "반도체 규제 관련 지정학적 리스크 언급."
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
+      "link": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_worldnews",
+      "published": "2026-12-28T14:12:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국의 반도체 수출 규제가 아시아 증시에 미치는 영향."
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "China Industrial Profit Growth Slows in November",
+      "link": "https://www.wsj.com/articles/china-industrial-profit-growth-slows-in-november-915ab46c?mod=rss_worldnews",
+      "published": "2026-12-27T10:53:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "중국 공업이익 증가세 둔화 등 거시경제 지표."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "Since President Trump returned to office, the U.S. has cranked up measures impeding global trade, according to specialists at the Global Trade Alert. History shows such rules can be hard to unwind.",
+      "link": "https://www.wsj.com/economy/trade/see-how-trumps-policies-are-remaking-global-business-ties-d9badd19?mod=rss_socialeconomyfeed",
+      "published": "2026-12-28T03:00:00+09:00",
+      "keywords": [
+        "trade"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국 트럼프 정부의 무역 장벽 강화 및 글로벌 무역 영향."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "트럼프, \"中·러 아닌 연준이 美 최대의 적\" 맹비난",
+      "link": "https://www.hankyung.com/article/202612285859i",
+      "published": "2026-12-28T14:46:51+09:00",
+      "keywords": [
+        "연준"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "트럼프의 연준 비판으로 인한 금리 및 통화정책 불확실성."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "AI·반도체에 로봇·헬스케어·보안까지…2027년 이끌 테마는",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480132.html",
+      "published": "2026-12-28T07:00:00+09:00",
+      "keywords": [
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "2027년 주요 투자 테마 및 VC/PEF 자금 집행 전망입니다."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "미리 보는 2027 주총 풍경…3%룰·전자투표, 경영권 공방과 행동주의",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480134.html",
+      "published": "2026-12-28T07:00:00+09:00",
+      "keywords": [
+        "경영권"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "주주총회 및 행동주의 펀드 이슈 전망 기사입니다."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "macro",
+      "title": "11월 외화예금 1천580억달러…다섯달 연속 역대 최대",
+      "link": "https://www.yna.co.kr/view/AKR20261228067000002",
+      "published": "2026-12-28T12:00:06+09:00",
+      "keywords": [
+        "인수",
+        "지분"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "해외기업 인수 자금 유입 등 외화예금 동향 보도"
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "Europe Hasn’t Made This Many Weapons Since the Cold War. It’s Still Not Enough.",
+      "link": "https://www.wsj.com/world/europe/europe-hasnt-made-this-many-weapons-since-the-cold-war-its-still-not-enough-79db3f63?mod=rss_worldnews",
+      "published": "2026-12-28T11:00:00+09:00",
+      "keywords": [
+        "war"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "유럽 방산 산업 생산량 증가 흐름."
+    }
+  ]
+}
