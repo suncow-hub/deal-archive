@@ -4,6 +4,18 @@
 # - status: 미확인 / 사실로 확인 / 부인 / 소멸
 #   (사실로 확인되면 deal 에 딜 노트 id, 30일간 새 소식이 없으면 소멸)
 # - credibility: 낮음 / 중간  (공신력 높은 출처로 확인되면 소문이 아니라 딜 노트로 간다)
+- id: 2026-12-29-daedong-rehabilitation-sale
+  first_seen: 2026-12-29
+  last_seen: 2026-12-29
+  title: "대동, 회생절차 속 M&A 추진 관측"
+  claim: "회생절차 개시를 신청한 농기계 업체 대동이 워크아웃 대신 회생을 택하면서, 회생 과정에서 매각(M&A)이 거론되지만 쉽지 않을 것이라는 관측 보도가 나왔다. 매각 주관사·일정·인수 후보는 확인되지 않았다."
+  companies: ["대동"]
+  sources:
+    - {name: "매일경제 (제목 기준)", url: "https://www.mk.co.kr/news/stock/12244385", credibility: 중간}
+  why_watch: "사실이면 국내 최대 농기계 업체가 회생 절차 안에서 새 주인을 찾는 대형 구조조정 M&A가 된다."
+  status: 미확인
+  status_note: ""
+  deal: null
 - id: 2026-12-25-nissan-toyota-honda-alliance
   first_seen: 2026-12-25
   last_seen: 2026-12-25
@@ -30,12 +42,13 @@
   deal: null
 - id: 2026-12-25-moms-touch-sale-delay
   first_seen: 2026-12-25
-  last_seen: 2026-12-25
+  last_seen: 2026-12-29
   title: "맘스터치 매각 지연설"
   claim: "맘스터치 매각이 매도자의 높은 희망 가격 때문에 늦어지고 있고 원매자를 찾는 중이라는 보도가 나왔다. 매각 조건과 후보는 확인되지 않았다."
   companies: ["맘스터치"]
   sources:
     - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480108.html", credibility: 중간}
+    - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480136.html", credibility: 중간}
   why_watch: "사실이면 국내 외식 프랜차이즈 PE 엑시트에서 매도자와 원매자의 가격 눈높이 차이를 보여준다."
   status: 미확인
   status_note: ""
@@ -395,8 +408,8 @@
   sources:
     - {name: "매일경제 (제목 기준)", url: "https://www.mk.co.kr/news/stock/12219648", credibility: 중간}
   why_watch: "사실이면 SK그룹 리밸런싱의 연장선에서 바이오 CDMO 자회사 지분으로 외부 자금을 끌어오는 거래가 된다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2026-12-29: 마지막 언급 후 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-11-26-samsung-display-osram-stake
   first_seen: 2026-11-26
@@ -407,8 +420,8 @@
   sources:
     - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/11/25/2026112580167.html", credibility: 중간}
   why_watch: "사실이면 국내 디스플레이 기업이 해외 조명·광반도체 기업의 최대주주가 되는 크로스보더 투자다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2026-12-29: 마지막 언급 후 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-11-25-daol-investment-securities-sale
   first_seen: 2026-11-25
