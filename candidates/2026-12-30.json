@@ -1,0 +1,397 @@
+{
+  "meta": {
+    "run_at": "2026-12-30T02:01:59.870697+09:00",
+    "window_start": "2026-12-28T20:01:59.870697+09:00",
+    "sources": {
+      "환율": "1일 추가 (최신 2026-12-29)",
+      "OpenDART 상세": "2건 성공, 2건 실패",
+      "OpenDART": "9건",
+      "WSJ Markets": "2/61",
+      "WSJ U.S. Business": "1/85",
+      "PR Newswire M&A": "10/20",
+      "한경 증권": "1/50",
+      "인베스트조선": "5/50",
+      "연합뉴스 마켓+": "11/120",
+      "매일경제 증권": "9/50",
+      "조선비즈": "0/100",
+      "FT M&A": "1/25",
+      "CNBC Business": "0/30",
+      "WSJ World News": "5/72",
+      "WSJ Economy": "0/36",
+      "한경 경제": "2/50",
+      "한경 국제": "0/50"
+    },
+    "gemini_tries": 6,
+    "gemini_model": "gemini-3.6-flash, gemini-3.8-flash",
+    "gemini": "성공 (50/50건 채점)",
+    "counts": {
+      "deal": 19,
+      "macro": 4,
+      "dropped": 27
+    }
+  },
+  "items": [
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "한화첨단소재 매각 본격화…해외 PEF만 관심, 2.5兆 눈높이 조율이 관건",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/29/2026122980099.html",
+      "published": "2026-12-29T16:01:37+09:00",
+      "keywords": [
+        "매각"
+      ],
+      "score": 9.0,
+      "score_by": "gemini",
+      "reason": "2.5조 원 규모의 한화첨단소재 매각 관련 주요 뉴스이다."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "대주주보다 소액주주에 43% 더…KKR의 日 카레집 인수법, 한국서도 통할까",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/28/2026122880163.html",
+      "published": "2026-12-29T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "지분",
+        "경영권",
+        "사모펀드",
+        "PEF"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "KKR의 일본 기업 인수 구조 및 주주간 차별화 전략 분석."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "무신사·구다이·소노에 공모 '재수생'들까지…연초부터 붐빌 IPO 시장",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/28/2026122880134.html",
+      "published": "2026-12-29T07:00:00+09:00",
+      "keywords": [
+        "IPO",
+        "IPO",
+        "상장"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "주요 대형 기업들의 연초 코스피 IPO 재도전 동향."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "삼성바이오 대규모 유증에 11월 주식발행 3조원 육박…올해 최대",
+      "link": "https://www.yna.co.kr/view/AKR20261228156500002",
+      "published": "2026-12-29T06:00:02+09:00",
+      "keywords": [
+        "유상증자"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "삼성바이오로직스 대규모 유상증자 등 국내 주식발행 동향."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "올해 코스닥 신규 상장 12년만 최저…AI·방산·우주 기업↑",
+      "link": "https://www.yna.co.kr/view/AKR20261229056500008",
+      "published": "2026-12-29T10:19:30+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "올해 코스닥 IPO 시장 위축 및 상장 기업 동향 분석."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "빅테크 재무건전성 우려 가중…오픈AI 매출 미달에 IPO 부담",
+      "link": "https://www.yna.co.kr/view/AKR20261229017200009",
+      "published": "2026-12-29T07:44:05+09:00",
+      "keywords": [
+        "IPO",
+        "IPO"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "오픈AI 등 해외 빅테크 재무건전성 우려 및 IPO 영향."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
+      "link": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
+      "published": "2026-12-29T22:28:09+09:00",
+      "keywords": [
+        "private equity",
+        "stake"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "Liberty Global 자회사 지분 매각"
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(강원에너지) 주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000625",
+      "published": "2026-12-29T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details": {
+        "corp_name": "강원에너지",
+        "bddd": "2026년 12월 29일",
+        "od_a_at_t": "1",
+        "adt_a_atn": "참석",
+        "rs_sm_atn": "아니오",
+        "ex_sm_r": "본건 합병에 따른 합병신주의 교부대상자는 피합병회사인 ㈜강원이솔루션의 주주인 ㈜평산파트너스 1개 법인입니다.\n자본시장법 제9조 및 동법 시행령 제11조에 따라 산정한 청약권유 대상자 수는 50인 미만으로, 모집에 해당하지 않습니다.\n또한 「증권의 발행 및 공시 등에 관한 규정」 제2-2조 제2항 제1호에 따라 합병신주 전량에 대하여 한국예탁결제원에 전자등록하고, 전자등록일로부터 1년간 인출 또는 매각하지 아니하는 의무보유등록 조치를 이행할 예정이므로 증권신고서 제출대상에 해당하지 않습니다.",
+        "exevl_atn": "예",
+        "exevl_bs_rs": "본 합병은 코스닥시장 상장법인인 ㈜강원에너지와 비상장 계열회사인 ㈜강원이솔루션 간의 합병으로, 자본시장법 제165조의4 및 관계 법령에 따라 합병가액 및 합병비율 등 합병조건의 적정성에 대하여 외부평가기관의 평가를 받았습니다.\n\n본 합병은 계열회사 간 합병으로서 같은 법 제165조의4 제4항에 따라 당사의 감사가 독립적인 검토 및 선정절차를 거쳐 2026년 11월 30일 이촌회계법인을 법정 외부평가기관으로 선정하였으며, 당사는 동일자로 외부평가업무계약을 체결하였습니다.\n\n이촌회계법인은 회사가 산정한 합병가액 및 합병비율의 적정성, 평가방법 및 주요 평가 가정, 합병 관련 거래조건의 적정성 등에 대한 독립적인 외부평가 업무를 수행하였습니다.",
+        "exevl_intn": "이촌회계법인",
+        "exevl_pd": "2026년 11월 30일 ~ 2026년 12월 29일",
+        "exevl_op": "적정\n외부평가기관이 산정한 합병비율 범위(1 : 157.0880004 ~ 1 : 235.7795049) 내에 합병당사회사가 합의한 합병비율 1 : 179.9767383이 위치하므로 동 합병비율은 적정한 것으로 판단됨(상세 내용은 하기 「19. 기타 투자판단과 관련한 중요사항」 사. 및 첨부된 외부평가기관의 평가의견서 참조)",
+        "aprskh_plnprc": "7,729",
+        "aprskh_pym_plpd_mth": "매수청구기간 종료일부터 1개월 이내(2027년 04월 02일 이내)에 지급하며, 실질주주는 거래 증권회사 계좌로 입금하고, 주주명부상 주주는 명의개서대리인을 통하여 지급 또는 계좌 이체",
+        "aprskh_ctref": "당사 주주가 매수를 청구한 주식 수에 매수예정가격을 곱한 금액이 일십억원(1,000,000,000원)을 초과하는 경우, 회사는 이사회 결의를 거쳐 행사기간 종료일부터 7영업일 이내에 소멸회사에 대한 서면 통지로써 합병계약을 해제할 수 있음",
+        "bdlst_atn": "아니오",
+        "otcpr_bdlst_sf_atn": "해당사항없음",
+        "popt_ctr_atn": "아니오",
+        "mg_mth": "(주)강원에너지가 (주)강원이솔루션을 흡수합병함\n- 존속회사 : (주)강원에너지\n- 소멸회사 : (주)강원이솔루션\n\n※ 합병 후 존속회사의 상호 : (주)강원에너지",
+        "mg_stn": "해당사항없음",
+        "mg_pp": "본 합병은 ㈜강원에너지와 ㈜강원이솔루션의 사업역량 및 경영자원을 통합하여 사업 경쟁력을 강화하고, 경영 효율성 제고 및 지배구조 단순화를 통해 중장기 기업가치와 주주가치를 제고하는 데 그 목적이 있습니다.\n㈜강원에너지가 보유한 산업설비의 설계·제작 및 엔지니어링 역량과 ㈜강원이솔루션이 보유한 이차전지 소재 생산 및 공정 운영 역량을 결합함으로써 생산공정의 효율화, 기술 경쟁력 강화 및 사업 간 시너지 확대를 도모하고자 합니다.\n또한 종속회사를 통해 영위하고 있는 이차전지 소재사업을 존속회사에 직접 편입함으로써 사업성과의 경제적 귀속구조를 일원화하고, 사업전략, 설비투자 및 경영 의사결정 체계의 통합을 통해 효율적인 경영자원 배분과 지속적인 성장 기반을 확보하고자 합니다.\n이를 통해 기존 사업의 경쟁력을 강화하고 중장기 성장동력을 확보함으로써 합병법인의 지속가능한 성장과 기업가치 및 주주가치 제고를 도모하고자 합니다.",
+        "mg_rt": "(주)강원에너지 : (주)강원이솔루션 = 1 : 179.9767383",
+        "mg_rt_bs": "코스닥시장 상장법인인 ㈜강원에너지의 합병가액은 최근 1개월간의 거래량 가중산술평균종가(7,729원)를, 비상장법인인 ㈜강원이솔루션의 합병가액은 현금흐름할인법에 따른 수익가치(1,391,114원)를 적용하였으며, 이에 따라 합병비율을 1 : 179.9767383으로 산정하였습니다. (세부 산정내역은 하단 【합병관련 주요사항 상세기재】 1. 합병의 개요 나. 참조)\n\n[평가방법별 반영 여부]\n주식가격 : ㈜강원에너지는 코스닥시장 상장법인으로서 최근 1개월간의 거래량 가중산술평균종가를 합병가액으로 반영하였으며, ㈜강원이솔루션은 주권비상장법인으로서 시장에서 형성된 주가가 없어 반영하지 않았습니다.\n\n자산가치 : 양사 모두 장부상 순자산이 수주 기반 또는 양산 이후의 수익창출능력을 충분히 반영하지 못하는 점을 고려하여 반영하지 않았습니다.\n\n수익가치 : ㈜강원이솔루션은 현금흐름할인법에 따른 수익가치를 합병가액으로 반영하였으며, ㈜강원에너지는 시장가격의 적정성을 확인하기 위한 보충적 비교지표로 활용하였습니다.\n\n기타 평가가치 : ㈜강원이솔루션의 유사회사 비교에 의한 시장가치는 흑자전환 초기 단계로 이익 기준 배수의 적용이 곤란하고 비교 가능한 국내 상장회사가 확인되지 않아 반영하지 않았습니다.",
+        "mgnstk_ostk_cnt": "7,199,069",
+        "mgptncmp_cmpnm": "주식회사 강원이솔루션 (Kangwon E-Solution)",
+        "mgptncmp_mbsn": "이차전지 소재(무수수산화리튬 외) 제조 및 판매",
+        "mgptncmp_rl_cmpn": "자회사",
+        "rbsnfdtl_tast": "83,323,148,681",
+        "rbsnfdtl_tdbt": "54,492,036,530",
+        "rbsnfdtl_teqt": "28,831,112,151",
+        "rbsnfdtl_cpt": "500,000,000",
+        "rbsnfdtl_sl": "119,497,685,284",
+        "rbsnfdtl_nic": "-5,882,963,749",
+        "eadtat_intn": "삼일회계법인",
+        "eadtat_op": "적정",
+        "nmgcmp_rlst_atn": "해당사항없음",
+        "mgsc_mgctrd": "2026년 12월 29일",
+        "mgsc_shddstd": "2027년 01월 13일",
+        "mgsc_mgop_rcpd_bgd": "2027년 01월 21일",
+        "mgsc_mgop_rcpd_edd": "2027년 02월 09일",
+        "mgsc_gmtsck_prd": "2027년 02월 10일",
+        "mgsc_aprskh_expd_bgd": "2027년 02월 10일",
+        "mgsc_aprskh_expd_edd": "2027년 03월 02일",
+        "mgsc_osprpd_bgd": "2027년 02월 11일",
+        "mgsc_osprpd_edd": "2027년 03월 11일",
+        "mgsc_cdobprpd_bgd": "2027년 02월 11일",
+        "mgsc_cdobprpd_edd": "2027년 03월 11일",
+        "mgsc_mgdt": "2027년 03월 12일",
+        "mgsc_ergmd": "2027년 03월 15일",
+        "mgsc_mgrgsprd": "2027년 03월 15일",
+        "mgsc_nstklstprd": "2027년 03월 29일"
+      },
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "국내 상장사의 회사합병 결정 공시이다."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(알테오젠) [기재정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000356",
+      "published": "2026-12-28T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "주요 바이오기업 알테오젠의 합병 관련 정정 공시이다."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(원) 최대주주변경을수반하는주식양수도계약체결",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900832",
+      "published": "2026-12-29T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "상장사 원의 경영권 수반 주식양수도 계약 공시이다."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(엘티씨) 최대주주변경을수반하는주식양수도계약체결",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900460",
+      "published": "2026-12-29T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "상장사 엘티씨의 경영권 수반 주식양수도 공시이다."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Great Outdoors Group Announces Commencement of Tender Offer to Acquire Sportsman's Warehouse Holdings, Inc.",
+      "link": "https://www.prnewswire.com/news-releases/great-outdoors-group-announces-commencement-of-tender-offer-to-acquire-sportsmans-warehouse-holdings-inc-302975530.html",
+      "published": "2026-12-29T22:45:00+09:00",
+      "keywords": [
+        "acquire"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국 상장사 대상 공개매수 인수 소식이다."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "EigenQ Completes Business Combination with Silicon Valley Acquisition Corp.; Announces Nasdaq Trading Commencement",
+      "link": "https://www.prnewswire.com/news-releases/eigenq-completes-business-combination-with-silicon-valley-acquisition-corp-announces-nasdaq-trading-commencement-302975456.html",
+      "published": "2026-12-29T06:05:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "SPAC 합병을 통한 나스닥 상장 완료 소식이다."
+    },
+    {
+      "source": "연합뉴스 마켓+",
+      "kind": "deal",
+      "title": "경남은행노조 \"BNK금융, 합병검토 중단해야\"…은행장 사퇴 촉구",
+      "link": "https://www.yna.co.kr/view/AKR20261229061400052",
+      "published": "2026-12-29T10:22:47+09:00",
+      "keywords": [
+        "합병"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "BNK금융그룹 내 경남은행 합병 검토 관련 노조 반발."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "하나증권 “포스코인터, 가스전 지분 인수로 밸류체인 강화”…투자의견 ‘매수’",
+      "link": "https://www.mk.co.kr/news/stock/12244722",
+      "published": "2026-12-29T07:52:26+09:00",
+      "keywords": [
+        "인수",
+        "지분"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "포스코인터 가스전 지분 인수 분석"
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(성우) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901062",
+      "published": "2026-12-29T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "상장사 성우의 최대주주 변경 공시이다."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(비트맥스) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900679",
+      "published": "2026-12-29T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "상장사 비트맥스의 최대주주 변경 공시이다."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(다보링크) [기재정정]최대주주변경을수반하는주식양수도계약체결",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900221",
+      "published": "2026-12-28T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "다보링크의 최대주주 변경 계약 정정 공시이다."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Wand AI Acquires Quantillium to Accelerate Autonomous Financial Intelligence and Expand Its AI Workforce Capabilities",
+      "link": "https://www.prnewswire.com/news-releases/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-intelligence-and-expand-its-ai-workforce-capabilities-302975555.html",
+      "published": "2026-12-29T23:30:00+09:00",
+      "keywords": [
+        "acquires",
+        "acquisition"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "AI 테크 기업의 인수합병 소식이다."
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "macro",
+      "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
+      "link": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac?mod=rss_markets_main",
+      "published": "2026-12-29T12:00:00+09:00",
+      "keywords": [
+        "private equity"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "사모펀드 시장 트렌드와 영구자본 출현을 다룬 뉴스이다."
+    },
+    {
+      "source": "한경 증권",
+      "kind": "macro",
+      "title": "올해 코스닥 신규상장 65곳…2014년 이후 최소",
+      "link": "https://www.hankyung.com/article/2026122976266",
+      "published": "2026-12-29T09:39:25+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "국내 IPO 시장 위축 및 코스닥 상장 동향 기사이다."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "해상풍력에 8800억 대는 국민성장펀드…보험은 해외 금융사에 기댄다",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/28/2026122880161.html",
+      "published": "2026-12-29T07:00:00+09:00",
+      "keywords": [
+        "인수"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "해상풍력 펀드 자금조달 및 금융사 위험 평가 구조 보도."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "macro",
+      "title": "임원 보수 공시에 퇴직금, 스톡옵션 차익 조정해 반영...기업공시 서식 개정",
+      "link": "https://www.mk.co.kr/news/stock/12245164",
+      "published": "2026-12-29T16:36:38+09:00",
+      "keywords": [
+        "상장"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "임원 보수 및 퇴직금 관련 기업공시서식 개정안 안내."
+    }
+  ]
+}
