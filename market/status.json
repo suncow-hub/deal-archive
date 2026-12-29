@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-28T23:51:44+09:00",
+ "run_at": "2026-12-29T22:58:38+09:00",
  "items": {
   "KOSPI": "1일 추가",
   "KOSDAQ": "1일 추가",
@@ -11,8 +11,9 @@
   "089860": "롯데렌탈 1일 추가",
   "034730": "SK 1일 추가",
   "260870": "SK시그넷 1일 추가",
-  "001940": "KISCO홀딩스 1일 추가",
   "104700": "한국철강 1일 추가",
+  "180640": "한진칼 2일 추가",
+  "035420": "NAVER 2일 추가 (이름 다름: 목록 '네이버' / 실제 'NAVER')",
   "005940": "NH투자증권 1일 추가",
   "023590": "다우기술 1일 추가",
   "143240": "사람인 1일 추가",
@@ -21,7 +22,7 @@
   "207940": "삼성바이오로직스 1일 추가",
   "170900": "동아에스티 1일 추가",
   "000810": "삼성화재 1일 추가",
-  "006800": "미래에셋증권 1일 추가",
+  "247540": "에코프로비엠 2일 추가",
   "071050": "한국금융지주 1일 추가 (이름 다름: 목록 '한국투자금융지주' / 실제 '한국금융지주')",
   "272450": "진에어 1일 추가",
   "298690": "에어부산 1일 추가",
@@ -33,6 +34,7 @@
   "096770": "SK이노베이션 1일 추가",
   "361610": "SK아이이테크놀로지 1일 추가",
   "012330": "현대모비스 1일 추가",
+  "278470": "에이피알 2일 추가",
   "030210": "다올투자증권 1일 추가",
   "003490": "대한항공 1일 추가",
   "020560": "아시아나항공 1일 추가",
@@ -51,20 +53,18 @@
   "265520": "AP시스템 1일 추가",
   "079160": "CJ CGV 1일 추가",
   "036570": "NC 1일 추가 (이름 다름: 목록 '엔씨소프트' / 실제 'NC')",
-  "047050": "포스코인터내셔널 1일 추가",
-  "402340": "SK스퀘어 1일 추가"
+  "047050": "포스코인터내셔널 1일 추가"
  },
  "errors": [
-  "180640 한진칼: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "035420 네이버: HTTP 400: {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\",\n      \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\",\n      \"return",
-  "247540 에코프로비엠: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "278470 에이피알: HTTP 400: {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\",\n      \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\",\n      \"return",
-  "001200 유진투자증권: HTTP 400: {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\",\n      \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\",\n      \"return",
+  "001940 KISCO홀딩스: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "006800 미래에셋증권: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "001200 유진투자증권: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
   "120110 코오롱인더스트리: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "krx_list: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "402340 SK스퀘어: ConnectTimeout: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1160100/service/GetStockSecuritiesInfoService/getStockPriceInfo?serviceKey=***&resultType=json&likeSrtnCd=402340&beginBasDt=20261225&endBasDt=20261229&numOfRows=1000&pageNo=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f0063f44380>, 'Connection to apis.data.go.kr timed out. (connect timeout=30)'))"
  ],
  "endpoints": {
   "index": "GetMarketIndexInfoService_V2/getStockMarketIndex_V2",
   "stock": "GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2"
- }
+ },
+ "krx_list": "2883종목 (기준일 2026-12-28)"
 }
