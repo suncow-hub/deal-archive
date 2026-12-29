@@ -194,6 +194,19 @@
   related: [포괄적 주식교환, 상장폐지 / 비상장화]
   memo: ""
 
+- id: share-consolidation
+  term: 주식병합
+  en: Share Consolidation
+  category: 딜 구조
+  match: [주식병합, Share Consolidation, share consolidation]
+  aliases: [주식 병합, 역분할, reverse stock split]
+  short: 여러 주를 한 주로 합쳐 주식 수를 줄이는 것. 병합 비율을 아주 크게 잡으면 작은 지분을 가진 주주는 1주가 안 돼 돈으로 정산받고 빠지게 된다.
+  more: 일본에서는 공개매수 뒤 남은 소수주주를 정리해 비상장화할 때 자주 쓰는 절차다. 1주 미만으로 남은 몫은 회사가 팔아 현금으로 나눠 준다.
+  example: KKR은 Ichibanya 공개매수가 성공하면 주식병합으로 남은 주주를 정리할 계획이다.
+  deal: 2026-11-29-kkr-ichibanya
+  related: [공개매수, 스퀴즈아웃 (소수주주 강제매수), 상장폐지 / 비상장화]
+  memo: ""
+
 - id: asset-transfer
   term: 사업양수도 (영업양수도)
   en: Business Transfer

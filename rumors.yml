@@ -4,6 +4,30 @@
 # - status: 미확인 / 사실로 확인 / 부인 / 소멸
 #   (사실로 확인되면 deal 에 딜 노트 id, 30일간 새 소식이 없으면 소멸)
 # - credibility: 낮음 / 중간  (공신력 높은 출처로 확인되면 소문이 아니라 딜 노트로 간다)
+- id: 2026-12-30-hanwha-solutions-hanwha-advanced-materials-sale
+  first_seen: 2026-12-30
+  last_seen: 2026-12-30
+  title: "한화솔루션, 한화첨단소재 매각 추진설"
+  claim: "한화첨단소재 매각 작업이 본격화돼 해외 PEF가 관심을 보이고 있으며 약 2.5조 원 수준의 가격 눈높이 조율이 과제라는 보도가 나왔다. 회사의 공식 발표는 확인되지 않았다."
+  companies: ["한화첨단소재", "한화솔루션"]
+  sources:
+    - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/12/29/2026122980099.html", credibility: 중간}
+  why_watch: "사실이면 조 단위 국내 소재 기업 매각으로, 한화그룹의 재무 구조 정리 흐름을 보여준다."
+  status: 미확인
+  status_note: ""
+  deal: null
+- id: 2026-12-30-liberty-global-belgian-unit-stake-sale
+  first_seen: 2026-12-30
+  last_seen: 2026-12-30
+  title: "Liberty Global, 벨기에 자회사 지분 매각 추진설"
+  claim: "Liberty Global이 네덜란드 Ziggo 상장을 앞두고 벨기에 자회사 지분 일부를 팔 계획이라는 FT 보도가 나왔다. 대상 지분·가격·회사 발표는 확인되지 않았다."
+  companies: ["Liberty Global", "Telenet"]
+  sources:
+    - {name: "FT (제목 기준)", url: "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84", credibility: 중간}
+  why_watch: "사실이면 유럽 케이블 통신 자산을 나눠 팔거나 상장해 가치를 실현하는 Liberty Global의 전략이 이어지는 것이다."
+  status: 미확인
+  status_note: ""
+  deal: null
 - id: 2026-12-29-daedong-rehabilitation-sale
   first_seen: 2026-12-29
   last_seen: 2026-12-29
@@ -325,12 +349,13 @@
   deal: 2026-12-03-safran-theon
 - id: 2026-12-03-bnk-busan-kyongnam-bank-merger
   first_seen: 2026-12-03
-  last_seen: 2026-12-03
+  last_seen: 2026-12-30
   title: "BNK금융, 부산·경남은행 통합 검토설"
   claim: "BNK금융지주가 중복 운영 비효율을 이유로 자회사 부산은행과 경남은행의 통합을 검토하고 있다는 보도가 나왔다. 회사의 공식 결정은 확인되지 않았다."
   companies: ["BNK금융지주", "부산은행", "경남은행"]
   sources:
     - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/12/02/2026120280222.html", credibility: 중간}
+    - {name: "연합뉴스 (제목 기준)", url: "https://www.yna.co.kr/view/AKR20261229061400052", credibility: 중간}
   why_watch: "사실이면 한 금융지주 아래 두 지방은행을 합치는 첫 사례급 재편으로, 지역 반발(경남 정치권의 중단 요구 보도)이 변수다."
   status: 미확인
   status_note: ""

@@ -44,3 +44,4 @@ EQT의 아시아 펀드(BPEA IX)와 Digital Garage가 세운 Kamgras 1이 공개
 ## 관련 딜·뉴스
 - [Mitsui Chemicals·일본정책투자은행, JIC로부터 반도체 소재사 JSR 인수](../2026/2026-11-09-mitsui-chemicals-jsr.md) — 같은 시기 일본의 조 단위 인수
 - [TPG·Corpay, BILL을 인수해 비상장화](../2026/2026-11-19-tpg-bill-holdings.md) — PE가 주도하는 플랫폼 기업 비상장화
+- [KKR, 일본 카레 체인 CoCo이치방야 공개매수로 비상장화 추진…주당 1,250엔](../2026/2026-11-29-kkr-ichibanya.md) — 같은 시기 PE의 일본 상장사 공개매수·비상장화

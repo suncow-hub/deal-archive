@@ -6241,3 +6241,27 @@ NextEra Energy:
     edge: "델라웨어 회사법 자문"
     owner: "파트너십 (로펌)"
     as_of: "2026-12-26"
+Ichibanya:
+  type: 기업
+  country: 일본
+  aliases: [ICHIBANYA, CoCo Ichibanya, CoCo이치방야, 이치방야, 코코이찌방야]
+  ticker: "TSE:7630"
+  profile:
+    about: "일본 카레 전문점 체인 'CoCo이치방야'를 운영하는 회사."
+    business: "카레 전문 외식 프랜차이즈 (일본·해외 매장)"
+    edge: "일본 최대급 카레 전문점 브랜드"
+    owner: "도쿄증권거래소 상장사. House Foods Group이 약 51% 보유 (KKR 공개매수 진행 전)"
+    points:
+      - "2026-11 KKR이 주당 1,250엔 공개매수로 비상장화 추진, 모회사 지분은 회사가 자기주식으로 매입하는 구조"
+    as_of: "2026-12-30"
+House Foods Group:
+  type: 기업
+  country: 일본
+  aliases: [House Foods, 하우스식품, 하우스푸드]
+  profile:
+    about: "카레 루 등 가공식품을 만드는 일본 식품 회사."
+    business: "카레·향신료 등 가공식품"
+    edge: "일본 가정용 카레 제품 브랜드"
+    points:
+      - "2026-11 보유 중인 Ichibanya 지분 약 51%를 KKR 비상장화 거래로 넘기기로 함"
+    as_of: "2026-12-30"
