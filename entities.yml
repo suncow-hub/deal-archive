@@ -224,6 +224,7 @@ Monte dei Paschi di Siena:
   profile:
     about: "1472년 설립된 세계에서 가장 오래된 은행 (이탈리아 시에나)."
     business: "소매·기업 금융"
+    edge: "인도 전국 지점망을 가진 민간은행"
     edge: "2017년 정부 구제금융 뒤 정상화했고, 2025년 Mediobanca 경영권을 인수"
     owner: "밀라노 상장사. Delfin(약 10%), 칼타지로네 그룹(약 9%), 이탈리아 재무부가 주요 주주 (보도 기준)"
     points:
@@ -6265,3 +6266,125 @@ House Foods Group:
     points:
       - "2026-11 보유 중인 Ichibanya 지분 약 51%를 KKR 비상장화 거래로 넘기기로 함"
     as_of: "2026-12-30"
+삼성SDI:
+  type: 기업
+  country: 한국
+  aliases: [Samsung SDI, 삼성에스디아이]
+  krx: "006400"
+  profile:
+    about: "삼성그룹의 배터리·전자재료 회사. 전기차·ESS·소형 배터리를 만든다."
+    business: "전기차·ESS·IT 기기용 2차전지, 전자재료"
+    edge: "각형 배터리 기술과 완성차 합작 생산 경험"
+    owner: "유가증권시장 상장사. 삼성전자가 최대주주"
+    points:
+      - "2026-12 Stellantis 보유 StarPlus Energy 지분 49%를 약 1조 821억 원에 인수하기로 함 (보도 기준)"
+    as_of: "2026-12-31"
+Stellantis:
+  type: 기업
+  country: 유럽
+  aliases: [스텔란티스, Stellantis N.V.]
+  ticker: "NYSE:STLA"
+  profile:
+    about: "Fiat Chrysler와 PSA가 합쳐 만든 다국적 완성차 그룹."
+    business: "승용차·상용차 (Jeep, Peugeot, Fiat, Ram 등 브랜드)"
+    edge: "유럽·북미에 걸친 여러 대중 브랜드"
+    owner: "뉴욕·밀라노·파리 상장사"
+    points:
+      - "2026-12 미국 배터리 합작사 StarPlus Energy 지분 49%를 삼성SDI에 넘기고 합작에서 빠지기로 함"
+    as_of: "2026-12-31"
+StarPlus Energy:
+  type: 기업
+  country: 미국
+  aliases: [스타플러스에너지, 스타플러스 에너지]
+  profile:
+    about: "삼성SDI와 Stellantis가 2022년 미국 인디애나주 코코모에 세운 배터리 합작사."
+    business: "미국 내 배터리 셀·모듈 생산 (일부 라인 ESS용으로 전환 중)"
+    edge: "북미 현지 배터리 생산 거점"
+    owner: "비상장. 삼성SDI 51%·Stellantis 49% (Stellantis 지분은 삼성SDI가 인수 예정, 보도 기준)"
+    as_of: "2026-12-31"
+네이버파이낸셜:
+  type: 기업
+  country: 한국
+  aliases: [Naver Financial, 네이버페이]
+  profile:
+    about: "네이버에서 분사한 간편결제(네이버페이)·금융 서비스 회사."
+    business: "간편결제, 금융상품 중개"
+    edge: "네이버 검색·쇼핑과 연결된 결제 이용자 기반"
+    owner: "비상장. 네이버가 최대주주"
+    points:
+      - "2026-12 두나무와의 주식교환 결합이 공정위에서 불허됨"
+    as_of: "2026-12-31"
+두나무:
+  type: 기업
+  country: 한국
+  aliases: [Dunamu, 업비트, Upbit]
+  profile:
+    about: "국내 최대 가상자산 거래소 업비트를 운영하는 회사."
+    business: "가상자산 거래소, 비상장주식 거래 플랫폼"
+    edge: "국내 가상자산 거래량 1위 거래소 운영"
+    owner: "비상장"
+    points:
+      - "2026-12 네이버파이낸셜과의 주식교환 결합이 공정위에서 불허됨"
+    as_of: "2026-12-31"
+Sumitomo Mitsui Financial Group:
+  type: 기업
+  country: 일본
+  aliases: [SMFG, 미쓰이스미토모파이낸셜그룹, 스미토모미쓰이파이낸셜그룹, Sumitomo Mitsui]
+  ticker: "NYSE:SMFG"
+  profile:
+    about: "일본 3대 금융그룹 중 하나. SMBC 은행을 거느린 금융지주회사."
+    business: "은행, 증권, 카드·소비자금융, 리스"
+    edge: "일본 대형 은행 네트워크와 아시아 해외 은행 투자"
+    owner: "도쿄·뉴욕 상장사"
+    points:
+      - "2026-12 인도 Yes Bank 경영권을 약 57억 달러에 확보하기로 했다는 보도가 나옴"
+    as_of: "2026-12-31"
+Yes Bank:
+  type: 기업
+  country: 기타
+  aliases: [예스뱅크, YES Bank]
+  ticker: "NSE:YESBANK"
+  profile:
+    about: "인도 뭄바이에 본사를 둔 민간 상업은행."
+    business: "소매·기업 금융"
+    edge: "인도 전국 지점망을 가진 민간은행"
+    owner: "인도 상장사. SMBC가 24.99%를 가진 최대주주 (보도 기준)"
+    points:
+      - "2020년 부실로 인도 중앙은행 주도 구조조정을 거침"
+      - "2026-12 SMFG가 경영권을 확보하기로 했다는 보도가 나옴"
+    as_of: "2026-12-31"
+위메이드:
+  type: 기업
+  country: 한국
+  aliases: [Wemade, 위메이드㈜]
+  krx: "112040"
+  profile:
+    about: "'미르의 전설' 시리즈로 알려진 국내 게임사."
+    business: "온라인·모바일 게임 개발, 블록체인 게임 플랫폼"
+    edge: "미르 IP와 그 라이선스 사업"
+    owner: "코스닥 상장사. 창업자 박관호 의장이 최대주주 (네오펄스로 최대주주 변경 예정, 보도 기준)"
+    points:
+      - "2026-06 창업자 지분 39.33%를 네오펄스 컨소시엄에 9,200억 원에 팔기로 함 (잔금 2027-01로 연기)"
+    as_of: "2026-12-31"
+네오펄스:
+  type: 기업
+  country: 중국
+  aliases: [Neopulse, 네오펄스 컨소시엄]
+  profile:
+    about: "위메이드 경영권 인수를 위해 세운 국내 법인."
+    business: "위메이드 지분 인수용 특수목적법인"
+    edge: "킹넷 등과 컨소시엄을 이뤄 인수 자금 마련"
+    owner: "홍콩 기업이 지분 100% 보유 (보도 기준)"
+    as_of: "2026-12-31"
+킹넷:
+  type: 기업
+  country: 중국
+  aliases: [Kingnet, 킹넷네트워크]
+  profile:
+    about: "중국 게임사. 위메이드와 '미르' IP를 두고 분쟁을 벌였던 회사다."
+    business: "온라인·모바일 게임 개발·퍼블리싱"
+    edge: "중국 내 게임 퍼블리싱 역량"
+    owner: "중국 상장사"
+    points:
+      - "2026 네오펄스 컨소시엄에 참여해 위메이드 인수 구조에 들어감 (보도 기준)"
+    as_of: "2026-12-31"

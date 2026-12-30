@@ -1553,3 +1553,29 @@
   deal: 2026-12-22-chubb-assa-seguros
   related: ["PE (사모펀드)"]
   memo: ""
+
+- id: stablecoin
+  term: 스테이블코인
+  en: Stablecoin
+  category: 거시경제
+  match: ["스테이블코인"]
+  aliases: ["stablecoin"]
+  short: "가치가 달러나 원화 같은 법정화폐 1단위에 맞춰 움직이도록 만든 가상자산. 가격 변동이 작아 결제·송금에 쓰려는 목적이다."
+  more: "발행사가 받은 돈을 예금·국채 같은 안전자산으로 보관하고 그만큼 코인을 발행하는 방식이 흔하다. 결제 플랫폼과 가상자산 거래소가 함께 발행·유통을 맡으면 시장을 한쪽이 지배할 수 있어 경쟁당국이 주목한다."
+  example: "공정위는 네이버파이낸셜·두나무 결합을 불허하면서 원화 스테이블코인 시장의 경쟁 제한을 이유 중 하나로 들었다."
+  deal: 2025-11-26-naver-financial-dunamu
+  related: ["반독점 심사"]
+  memo: ""
+
+- id: installment-payment
+  term: 계약금·중도금·잔금
+  en: Deposit, Interim Payment and Balance
+  category: 딜 구조
+  match: ["중도금", "잔금"]
+  aliases: ["계약금"]
+  short: "인수 대금을 한 번에 내지 않고 계약할 때, 중간에, 마지막에 나눠 내는 방식. 마지막 잔금을 낼 때 주식 소유권이 넘어가는 경우가 많다."
+  more: "매도자는 계약금을 먼저 받아 인수자가 쉽게 발을 빼지 못하게 하고, 인수자는 승인·자금 조달이 끝날 때까지 큰돈을 늦게 낼 수 있다. 잔금 지급이 자꾸 미뤄지면 인수자의 자금 사정이나 승인 절차에 문제가 있다는 신호로 읽힌다."
+  example: "위메이드 지분 매각은 계약금 920억 원, 중도금 3,441억 원을 낸 뒤 잔금 4,839억 원 지급이 2027년 1월로 미뤄졌다."
+  deal: 2026-06-30-neopulse-wemade
+  related: []
+  memo: ""
