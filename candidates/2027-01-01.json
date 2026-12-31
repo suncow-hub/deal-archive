@@ -1,0 +1,434 @@
+{
+  "meta": {
+    "run_at": "2027-01-01T02:01:53.134299+09:00",
+    "window_start": "2026-12-30T20:01:53.134299+09:00",
+    "sources": {
+      "환율": "1일 추가 (최신 2026-12-31)",
+      "OpenDART 상세": "0건 성공, 6건 실패",
+      "OpenDART": "14건",
+      "WSJ Markets": "4/61",
+      "WSJ U.S. Business": "2/85",
+      "PR Newswire M&A": "8/20",
+      "한경 증권": "1/50",
+      "인베스트조선": "8/50",
+      "연합뉴스 마켓+": "5/120",
+      "매일경제 증권": "2/50",
+      "조선비즈": "0/100",
+      "FT M&A": "2/25",
+      "CNBC Business": "0/30",
+      "WSJ World News": "3/73",
+      "WSJ Economy": "4/36",
+      "한경 경제": "4/50",
+      "한경 국제": "5/50"
+    },
+    "gemini_tries": 5,
+    "gemini_model": "gemini-3.6-flash, gemini-3.8-flash",
+    "gemini": "성공 (54/54건 채점)",
+    "counts": {
+      "deal": 19,
+      "macro": 10,
+      "dropped": 25
+    }
+  },
+  "items": [
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(SK) [기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000462",
+      "published": "2026-12-31T00:00:00+09:00",
+      "keywords": [
+        "주식교환ㆍ이전결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "대기업 SK의 주요 주식교환 관련 정정 공시."
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "deal",
+      "title": "Oura Removes Pricing, Size from IPO Filing",
+      "link": "https://www.wsj.com/business/oura-removes-pricing-size-from-ipo-filing-2b14c0cc?mod=rss_markets_main",
+      "published": "2026-12-31T03:39:00+09:00",
+      "keywords": [
+        "IPO",
+        "IPO"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "대형 스마트링 기업 Oura의 상장 신청 수정."
+    },
+    {
+      "source": "한경 증권",
+      "kind": "deal",
+      "title": "미쓰이스미토모, 12조원에 인도 은행 인수…역대 최대 베팅",
+      "link": "https://www.hankyung.com/article/202612312544i",
+      "published": "2026-12-31T08:01:13+09:00",
+      "keywords": [
+        "인수"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "12조원 규모 일본 대형 금융사의 인도 은행 메가딜."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "'백상 주관' HLL중앙, 하이브가 품는다",
+      "link": "https://www.mk.co.kr/news/stock/12247140",
+      "published": "2026-12-31T16:54:25+09:00",
+      "keywords": [
+        "매각",
+        "우선협상대상자"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "하이브의 중앙그룹 미디어 계열사 HLL중앙 인수 추진."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I",
+      "link": "https://www.prnewswire.com/news-releases/american-industrial-technologies-executes-definitive-merger-agreement-to-go-public-on-nasdaq-through-450-million-merger-with-sim-acquisition-corp-i-302976632.html",
+      "published": "2026-12-31T06:45:00+09:00",
+      "keywords": [
+        "acquisition",
+        "merger"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "4.5억 달러 규모 SPAC 합병 통한 나스닥 상장."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "두나무 놓친 네이버, 코빗 지분 줄여야 할 미래에셋…다시 부각되는 금융 혈맹",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/31/2026123180074.html",
+      "published": "2026-12-31T13:34:06+09:00",
+      "keywords": [
+        "지분"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "가상자산 거래소 지분 재편과 플랫폼 금융 동맹 분석."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "빗썸, 삼성증권서 KB증권으로 주관사 교체한다…IPO 속도",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/31/2026123180041.html",
+      "published": "2026-12-31T10:51:45+09:00",
+      "keywords": [
+        "IPO",
+        "IPO",
+        "상장"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "빗썸의 IPO 주관사 교체 및 상장 본격화 추진."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Sixth Street and Bayview frontrunners for Aldermore acquisition",
+      "link": "https://www.ft.com/content/bdc7ea55-daa6-40e7-9bc5-787de51f641d?syn-25a6b1a6=1",
+      "published": "2026-12-31T14:00:36+09:00",
+      "keywords": [
+        "acquisition",
+        "to buy"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "글로벌 PE 컨소시엄의 영국 대출 금융사 인수 협상."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(샘표식품) [기재정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000334",
+      "published": "2026-12-31T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "샘표식품의 계열사 회사합병 정정 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(샘표) [기재정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000349",
+      "published": "2026-12-31T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "샘표의 회사합병 관련 정정 공시."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination",
+      "link": "https://www.prnewswire.com/news-releases/blueport-acquisition-ltd-and-singauto-inc-announce-shareholder-approval-of-business-combination-302976778.html",
+      "published": "2026-12-31T18:00:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "SPAC과의 결합을 통한 NeoCryo의 나스닥 상장."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Valvoline™ Global Operations Completes Acquisition of Luval S.A.",
+      "link": "https://www.prnewswire.com/news-releases/valvoline-global-operations-completes-acquisition-of-luval-sa-302976495.html",
+      "published": "2026-12-31T02:00:00+09:00",
+      "keywords": [
+        "acquisition"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "Valvoline Global의 Luval S.A. 인수 완료."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "deal",
+      "title": "국민성장펀드 붙어도 안 팔린 LIG D&A 우선주…신한은 영구채부터",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/30/2026123080114.html",
+      "published": "2026-12-31T07:00:00+09:00",
+      "keywords": [
+        "인수",
+        "유상증자"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "방산 계열사의 5000억원 영구채 소화 및 투자 구조."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(NH농우바이오) [기재정정]주요사항보고서(영업양수결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000184",
+      "published": "2026-12-31T00:00:00+09:00",
+      "keywords": [
+        "영업양수결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "NH농우바이오의 영업양수결정 정정 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(키움제11호스팩) [기재정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000146",
+      "published": "2026-12-31T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "키움제11호스팩의 회사합병 정정 공시."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(아리바이오LAB) 최대주주변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901569",
+      "published": "2026-12-30T00:00:00+09:00",
+      "keywords": [
+        "최대주주변경"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "아리바이오LAB의 최대주주 변경 공시."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "BNCCORP and OppFi Mutually Terminate Acquisition Agreement",
+      "link": "https://www.prnewswire.com/news-releases/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-302976697.html",
+      "published": "2026-12-31T08:01:00+09:00",
+      "keywords": [
+        "acquisition",
+        "merger"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "BNCCORP와 OppFi의 인수 계약 상호 해제."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
+      "link": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
+      "published": "2026-12-31T07:45:00+09:00",
+      "keywords": [
+        "acquire"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "Luminate Bank의 주택담보대출업체 자산 인수."
+    },
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "‘회생절차 대동’ 협력사 연쇄도산 위기인데…회장은 보유지분 매각중",
+      "link": "https://www.mk.co.kr/news/stock/12246830",
+      "published": "2026-12-31T12:43:45+09:00",
+      "keywords": [
+        "매각",
+        "지분"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "회생절차 진행 기업 대주주의 지분 매각 논란."
+    },
+    {
+      "source": "WSJ Markets",
+      "kind": "macro",
+      "title": "Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder",
+      "link": "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main",
+      "published": "2026-12-31T12:45:00+09:00",
+      "keywords": [
+        "IPO",
+        "IPO"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "홍콩 IPO 시장 동향 및 규제·변동성 여파 분석."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "The Fed wrapped up its final policy meeting of the year this month with officials firmly focused on stubborn inflation and committed to raising rates further to bring it under control, the minutes say",
+      "link": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e?mod=rss_socialeconomyfeed",
+      "published": "2026-12-31T04:54:00+09:00",
+      "keywords": [
+        "Fed",
+        "inflation",
+        "central bank"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "연준 의사록의 추가 금리 인상 시그널."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "트럼프 이란 다시 때리나…유가 5% 폭등, 금리인상 공포",
+      "link": "https://www.hankyung.com/article/202612314221i",
+      "published": "2026-12-31T19:07:32+09:00",
+      "keywords": [
+        "금리"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "유가 급등에 따른 금리 인상 우려 확대."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "새해 15%, 내후년엔 30%…트럼프 기습 관세에 시장 '발칵'",
+      "link": "https://www.hankyung.com/article/2026123140751",
+      "published": "2026-12-31T17:11:25+09:00",
+      "keywords": [
+        "관세"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "미국발 관세 충격으로 글로벌 교역 위축."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "매파 색 더 드러낸 Fed 의사록…장기채 10거래일째 상승",
+      "link": "https://www.hankyung.com/article/2026123140151",
+      "published": "2026-12-31T16:50:10+09:00",
+      "keywords": [
+        "Fed"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "Fed 매파 기조로 채권 금리 상승 지속."
+    },
+    {
+      "source": "인베스트조선",
+      "kind": "macro",
+      "title": "글로벌은 '메가딜의 해'…삼성·SK에 쏠린 한국의 2026년",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/30/2026123080097.html",
+      "published": "2026-12-31T07:00:00+09:00",
+      "keywords": [
+        "IPO",
+        "deal",
+        "인수",
+        "합병",
+        "경영권"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "2026년 국내외 대형 M&A 트렌드 결산."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "South Korea’s Annual Inflation Accelerates in 2026",
+      "link": "https://www.wsj.com/economy/south-koreas-annual-inflation-accelerates-in-2026-e8149107?mod=rss_socialeconomyfeed",
+      "published": "2026-12-31T08:40:00+09:00",
+      "keywords": [
+        "inflation",
+        "central bank"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "한국 인플레이션 및 금리 영향 지표."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "트럼프 구리관세 확정에 뉴욕구리 18% 폭등…세계 공급난 비상",
+      "link": "https://www.hankyung.com/article/202612314231i",
+      "published": "2026-12-31T19:22:53+09:00",
+      "keywords": [
+        "관세"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "원자재 관세로 공급망 및 제조업 부담."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "작년 물가 2.7%↑…3년래 최고",
+      "link": "https://www.hankyung.com/article/2026123140781",
+      "published": "2026-12-31T17:28:59+09:00",
+      "keywords": [
+        "물가"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "국내 물가 상승에 따른 한은 긴축 영향."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "The U.S. economy grew briskly in 2026, despite obstacles such as halted labor-force growth and increased interest rates, and is heading into the new year looking resilient, writes @greg.ip",
+      "link": "https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1?mod=rss_socialeconomyfeed",
+      "published": "2026-12-31T19:30:00+09:00",
+      "keywords": [
+        "interest rate"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "미국 거시경제 성장세 전망 기사."
+    }
+  ]
+}
