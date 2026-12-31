@@ -930,6 +930,20 @@
   memo: ""
 
 # ---------------- 참여자·전략
+
+- id: toehold-stake
+  term: 발판 지분 (Toehold)
+  en: Toehold Stake
+  category: 참여자·전략
+  match: [발판 지분, toehold]
+  aliases: [토홀드]
+  short: 회사를 통째로 사기 전에 먼저 사 두는 작은 지분. 회사를 가까이서 알아보고, 나중에 경영권을 살 때 유리한 자리를 잡으려는 목적이다.
+  more: 발판 지분이 있으면 이사회에 사람을 보내 회사를 미리 파악할 수 있고, 다른 인수 후보보다 앞선 위치에 선다. 대신 최종 인수까지 시간이 걸리고, 그사이 주가가 오르면 나머지 지분을 더 비싸게 사야 할 수 있다.
+  example: SMFG는 2025년 Yes Bank 지분 약 25%를 먼저 산 뒤 2026년 12월 신주 인수와 공개매수로 지분을 약 62%까지 늘리는 경영권 인수에 나섰다.
+  deal: 2026-12-30-smfg-yes-bank
+  related: [공개매수]
+  memo: ""
+
 - id: private-equity
   term: PE (사모펀드)
   en: Private Equity

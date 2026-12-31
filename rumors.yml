@@ -4,6 +4,31 @@
 # - status: 미확인 / 사실로 확인 / 부인 / 소멸
 #   (사실로 확인되면 deal 에 딜 노트 id, 30일간 새 소식이 없으면 소멸)
 # - credibility: 낮음 / 중간  (공신력 높은 출처로 확인되면 소문이 아니라 딜 노트로 간다)
+- id: 2027-01-01-hybe-hll-joongang-preferred-bidder
+  first_seen: 2027-01-01
+  last_seen: 2027-01-01
+  title: "하이브, HLL중앙 인수 우선협상대상자 선정설"
+  claim: "회생절차 중인 콘텐트리중앙이 파는 HLL중앙(백상예술대상·골든디스크 주관, 패션 잡지 발행) 인수 우선협상대상자로 하이브가 정해졌다는 IB업계 소식통 기반 보도가 나왔다. 하이브는 확인하지 않았고 가격·지분 조건도 확인되지 않았다."
+  companies: ["하이브", "HLL중앙", "콘텐트리중앙"]
+  sources:
+    - {name: "매일경제", url: "https://www.mk.co.kr/news/stock/12247140", credibility: 중간}
+    - {name: "시사저널", url: "https://www.sisajournal.com/news/articleView.html?idxno=399407", credibility: 중간}
+  why_watch: "사실이면 K팝 기획사가 시상식·잡지 미디어 사업까지 품는 사례이자 중앙그룹 회생 매각의 한 갈래가 된다."
+  status: 미확인
+  status_note: ""
+  deal: null
+- id: 2027-01-01-sixth-street-bayview-aldermore
+  first_seen: 2027-01-01
+  last_seen: 2027-01-01
+  title: "Sixth Street·Bayview, 영국 Aldermore 인수 유력 후보설"
+  claim: "영국 대출 은행 Aldermore 매각에서 Sixth Street와 Bayview가 가장 앞선 인수 후보라는 FT 보도가 나왔다. 매도자 발표나 다른 매체 확인은 찾지 못했다."
+  companies: ["Sixth Street", "Bayview", "Aldermore"]
+  sources:
+    - {name: "Financial Times", url: "https://www.ft.com/content/bdc7ea55-daa6-40e7-9bc5-787de51f641d", credibility: 중간}
+  why_watch: "사실이면 사모 신용 펀드가 영국 은행을 통째로 사들이는 사례가 된다."
+  status: 미확인
+  status_note: ""
+  deal: null
 - id: 2026-12-31-kyobo-life-new-investor
   first_seen: 2026-12-31
   last_seen: 2026-12-31
