@@ -1,0 +1,273 @@
+{
+  "meta": {
+    "run_at": "2027-01-02T02:01:48.007265+09:00",
+    "window_start": "2026-12-31T20:01:48.007265+09:00",
+    "sources": {
+      "환율": "0일 추가 (최신 2026-12-31)",
+      "OpenDART 상세": "0건 성공, 6건 실패",
+      "OpenDART": "6건",
+      "WSJ Markets": "0/60",
+      "WSJ U.S. Business": "1/85",
+      "PR Newswire M&A": "1/20",
+      "한경 증권": "0/50",
+      "인베스트조선": "0/50",
+      "연합뉴스 마켓+": "1/120",
+      "매일경제 증권": "1/50",
+      "조선비즈": "1/100",
+      "FT M&A": "1/25",
+      "CNBC Business": "1/30",
+      "WSJ World News": "7/72",
+      "WSJ Economy": "1/36",
+      "한경 경제": "10/50",
+      "한경 국제": "5/50"
+    },
+    "gemini_tries": 5,
+    "gemini_model": "gemini-3.6-flash",
+    "gemini": "성공 (31/31건 채점)",
+    "counts": {
+      "deal": 6,
+      "macro": 12,
+      "dropped": 13
+    }
+  },
+  "items": [
+    {
+      "source": "매일경제 증권",
+      "kind": "deal",
+      "title": "두나무 합병 무산에 '불똥' … 미래에셋, 8000억 묶일 판",
+      "link": "https://www.mk.co.kr/news/stock/12247790",
+      "published": "2027-01-01T17:10:13+09:00",
+      "keywords": [
+        "합병",
+        "상장"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "국내 대형 딜 무산에 따른 8천억원 자금 묶임 영향 다룸."
+    },
+    {
+      "source": "FT M&A",
+      "kind": "deal",
+      "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
+      "link": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+      "published": "2027-01-01T02:32:38+09:00",
+      "keywords": [
+        "deal"
+      ],
+      "score": 8.0,
+      "score_by": "gemini",
+      "reason": "엔비디아 관련 200억 달러 대형 라이선스 딜 소송건임."
+    },
+    {
+      "source": "PR Newswire M&A",
+      "kind": "deal",
+      "title": "American Water and Essential Utilities Proposed Merger Progresses with Approval from the North Carolina Utilities Commission",
+      "link": "https://www.prnewswire.com/news-releases/american-water-and-essential-utilities-proposed-merger-progresses-with-approval-from-the-north-carolina-utilities-commission-302977135.html",
+      "published": "2027-01-01T06:15:00+09:00",
+      "keywords": [
+        "merger"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "미국 유틸리티 대기업 간 대형 M&A 진행 소식임."
+    },
+    {
+      "source": "OpenDART",
+      "kind": "deal",
+      "title": "(샘표식품) [첨부정정]주요사항보고서(회사합병결정)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000344",
+      "published": "2026-12-31T00:00:00+09:00",
+      "keywords": [
+        "회사합병결정"
+      ],
+      "dart_details_status": "013 조회된 데이타가 없습니다.",
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "국내 상장사의 주요사항보고서 공시로 M&A 관련 정보임."
+    },
+    {
+      "source": "WSJ U.S. Business",
+      "kind": "deal",
+      "title": "FAA Inks Deal for Stake in AI Technology Contractor",
+      "link": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
+      "published": "2027-01-01T04:00:00+09:00",
+      "keywords": [
+        "stake",
+        "deal"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "미 정부 기관의 AI 스타트업 지분 취득 계약 건임."
+    },
+    {
+      "source": "CNBC Business",
+      "kind": "deal",
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "published": "2027-01-01T06:18:13+09:00",
+      "keywords": [
+        "stake",
+        "deal"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "FAA의 AI 스타트업 지분 투자 계약 중복 보도임."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "트럼프, 캐나다산 자동차 관세 35%로 인상…美 공장 지으면 10%로 낮춘다",
+      "link": "https://www.hankyung.com/article/202701014656i",
+      "published": "2027-01-01T08:06:31+09:00",
+      "keywords": [
+        "관세"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "미국 관세 정책 변화가 자동차 산업 및 M&A에 미치는 영향."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "트럼프, 한국 콕 집어 언급 \"관세를 무기로 막대한 흑자\"",
+      "link": "https://www.hankyung.com/article/2027010148487",
+      "published": "2027-01-01T11:30:19+09:00",
+      "keywords": [
+        "관세"
+      ],
+      "score": 7.0,
+      "score_by": "gemini",
+      "reason": "미국의 한국 대상 관세 압박 등 통상 리스크 가중."
+    },
+    {
+      "source": "WSJ Economy",
+      "kind": "macro",
+      "title": "President Trump moved to increase U.S. tariffs on Canadian automobiles to 35%—a step back from previous tariff threats that nevertheless risks major disruption to the highly integrated North American automotive sector",
+      "link": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_socialeconomyfeed",
+      "published": "2027-01-01T08:16:00+09:00",
+      "keywords": [
+        "tariff"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국 관세 인상이 자동차 산업 및 거시경제에 미칠 영향."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+      "link": "https://www.hankyung.com/article/2027010152391",
+      "published": "2027-01-01T18:02:16+09:00",
+      "keywords": [
+        "금리"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "원자재 가격 및 금리 상승에 따른 인플레이션 우려 다룸."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "트럼프 \"미국 내 공장 더 지으면 車 수입관세 10%로 낮춰주겠다\"",
+      "link": "https://www.hankyung.com/article/2027010152321",
+      "published": "2027-01-01T17:44:12+09:00",
+      "keywords": [
+        "관세"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국 무역 관세 정책 변화가 기업에 미치는 영향 다룸."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞",
+      "link": "https://www.hankyung.com/article/2027010152331",
+      "published": "2027-01-01T17:43:19+09:00",
+      "keywords": [
+        "수출"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "한국 반도체 수출 성장 및 국가 무역 순위 상승 소식."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "[속보] 작년 무역수지 역대 최대…4048억달러 흑자",
+      "link": "https://www.hankyung.com/article/2027010147377",
+      "published": "2027-01-01T09:07:20+09:00",
+      "keywords": [
+        "무역"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "국내 거시 경제 지표로 무역 수지 흐름을 보여줌."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "광산업체에 60% 부담금·수출 규제까지…인니 자원업계 비상",
+      "link": "https://www.hankyung.com/article/202701015059i",
+      "published": "2027-01-01T15:40:34+09:00",
+      "keywords": [
+        "수출"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "인도네시아 자원 규제 및 수출 제약에 따른 공급망 영향."
+    },
+    {
+      "source": "한경 국제",
+      "kind": "macro",
+      "title": "美 구리 제련소 단 두 곳뿐…트럼프 관세에 12% 급등",
+      "link": "https://www.hankyung.com/article/202701014655i",
+      "published": "2027-01-01T08:08:19+09:00",
+      "keywords": [
+        "관세"
+      ],
+      "score": 6.0,
+      "score_by": "gemini",
+      "reason": "미국 관세 정책에 따른 원자재 가격 급등 및 시장 변동성."
+    },
+    {
+      "source": "WSJ World News",
+      "kind": "macro",
+      "title": "The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground",
+      "link": "https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85?mod=rss_worldnews",
+      "published": "2027-01-01T12:00:00+09:00",
+      "keywords": [
+        "China"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "중국 부동산 위기가 경제 전반에 미친 영향 다룸."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "작년 1조1931억달러…'수출 4강' 확실시",
+      "link": "https://www.hankyung.com/article/2027010152641",
+      "published": "2027-01-01T17:42:15+09:00",
+      "keywords": [
+        "수출"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "한국 수출실적 달성 관련 거시 무역 통계 보도임."
+    },
+    {
+      "source": "한경 경제",
+      "kind": "macro",
+      "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700달러 돌파",
+      "link": "https://www.hankyung.com/article/2027010147367",
+      "published": "2027-01-01T09:06:41+09:00",
+      "keywords": [
+        "수출"
+      ],
+      "score": 5.0,
+      "score_by": "gemini",
+      "reason": "주요 산업인 반도체 수출 실적 보도."
+    }
+  ]
+}
