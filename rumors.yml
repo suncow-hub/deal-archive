@@ -419,8 +419,8 @@
   sources:
     - {name: "조선비즈 (제목 기준)", url: "https://biz.chosun.com/international/international_general/2026/12/02/UTNFJ733VNEE3DQKZZNQAEPFYY/", credibility: 중간}
   why_watch: "사실이면 정부가 대형 반도체 기업의 주주가 되는 이례적인 사례로, 반도체 기업 지배구조와 수출 통제 정책에 영향을 줄 수 있다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2027-01-02: 마지막 언급 후 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-12-02-bain-tanabe-pharma-asia-sale
   first_seen: 2026-12-02
@@ -431,8 +431,8 @@
   sources:
     - {name: "매일경제 (제목 기준)", url: "https://www.mk.co.kr/news/stock/12223139", credibility: 중간}
   why_watch: "사실이면 대형 PE가 일본 제약사를 인수한 뒤 지역 사업을 떼어 파는 카브아웃으로, 한국 법인도 매물에 포함될 수 있다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2027-01-02: 마지막 언급 후 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-12-02-igis-asset-management-restructuring
   first_seen: 2026-12-02
@@ -443,8 +443,8 @@
   sources:
     - {name: "인베스트조선 (제목 기준)", url: "https://www.investchosun.com/site/data/html_dir/2026/11/30/2026113080155.html", credibility: 중간}
   why_watch: "사실이면 국내 대형 부동산 운용사 매각 절차가 경영권 통매각에서 지분 재편으로 방향을 바꾸는 것이다."
-  status: 미확인
-  status_note: ""
+  status: 소멸
+  status_note: "2027-01-02: 마지막 언급 후 30일 넘게 새 소식 없음"
   deal: null
 - id: 2026-12-01-spacex-tesla-merger
   first_seen: 2026-12-01

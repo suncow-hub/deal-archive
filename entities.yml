@@ -6388,3 +6388,39 @@ Yes Bank:
     points:
       - "2026 네오펄스 컨소시엄에 참여해 위메이드 인수 구조에 들어감 (보도 기준)"
     as_of: "2026-12-31"
+American Water:
+  type: 기업
+  country: 미국
+  aliases: [American Water Works, 아메리칸워터]
+  ticker: "NYSE:AWK"
+  profile:
+    about: "미국 최대 상장 상수도·하수도 유틸리티."
+    business: "여러 주에서 규제 요금을 받는 상수도·하수도 서비스, 군기지 등 위탁 운영"
+    edge: "여러 주에 걸친 규제 수도 사업 기반과 설비투자 경험"
+    owner: "뉴욕증권거래소 상장사"
+    points:
+      - "2025-10 Essential Utilities와 전액 주식 합병 계약 (합병 후 기존 주주 약 69%)"
+    as_of: "2027-01-02"
+Essential Utilities:
+  type: 기업
+  country: 미국
+  aliases: [Essential, 에센셜유틸리티스]
+  ticker: "NYSE:WTRG"
+  profile:
+    about: "펜실베이니아에 본사를 둔 미국 상수도·가스 유틸리티."
+    business: "여러 주의 규제 상수도·하수도 서비스와 천연가스 배급(Peoples)"
+    edge: "펜실베이니아 중심의 수도·가스 규제 사업"
+    owner: "뉴욕증권거래소 상장사"
+    points:
+      - "2025-10 American Water와 전액 주식 합병 계약 (1주당 American Water 0.305주)"
+    as_of: "2027-01-02"
+North Carolina Utilities Commission:
+  type: 정부·기관
+  country: 미국
+  aliases: [NCUC, 노스캐롤라이나 유틸리티위원회]
+  profile:
+    about: "미국 노스캐롤라이나주의 전기·가스·수도 요금과 사업을 규제하는 주 정부 위원회."
+    business: "공익사업 요금 승인, 유틸리티 합병 심사"
+    edge: "주 안의 규제 유틸리티 거래에 대한 승인 권한"
+    owner: "노스캐롤라이나 주 정부 기관"
+    as_of: "2027-01-02"

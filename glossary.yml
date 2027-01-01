@@ -1593,3 +1593,16 @@
   deal: 2026-06-30-neopulse-wemade
   related: []
   memo: ""
+
+- id: regulated-utility
+  term: 규제 유틸리티
+  en: Regulated Utility
+  category: 공시·규제
+  match: [규제 유틸리티, Regulated Utility]
+  aliases: [유틸리티]
+  short: 전기·가스·수도처럼 꼭 필요한 서비스를 파는 회사 중, 받을 수 있는 요금을 정부 위원회가 정해 주는 회사.
+  more: 요금이 정해져 있어 이익이 안정적인 대신, 회사를 사고팔 때도 사업하는 지역의 규제기관 승인을 받아야 한다. 여러 주에서 사업하는 미국 유틸리티는 주마다 따로 승인을 받느라 종결까지 1년 넘게 걸리기도 한다.
+  example: American Water·Essential Utilities 합병은 사업하는 여러 주의 규제위원회 승인을 차례로 받고 있다.
+  deal: 2025-10-27-american-water-essential-utilities
+  related: [합병]
+  memo: ""
